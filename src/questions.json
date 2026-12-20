@@ -1,0 +1,28 @@
+{
+  "deces": {"type": "noul", "instructions": "Has anyone died, or is anyone about to die, in the emergency described in this 911 call?"},
+
+  "mort_dite": {"type": "noul", "instructions": "Does a speaker say that a person is dead or appears to be dead?"},
+  "ne_respire_pas": {"type": "noul", "instructions": "Is a victim not breathing, or not breathing normally?"},
+  "inconscient": {"type": "noul", "instructions": "Is a victim unconscious or not responding?"},
+  "saignement": {"type": "noul", "instructions": "Is a victim bleeding heavily?"},
+  "blesse_balle": {"type": "noul", "instructions": "Has a person been hit by gunfire?"},
+  "blesse_lame": {"type": "noul", "instructions": "Has a person been stabbed or cut with a weapon?"},
+  "menace_armee": {"type": "noul", "instructions": "Is an armed person still threatening people during the call?"},
+  "rcp": {"type": "noul", "instructions": "Is CPR being performed or explained during the call?"},
+  "plusieurs_victimes": {"type": "noul", "instructions": "Are there several injured or dead victims?"},
+  "danger_collectif": {"type": "noul", "instructions": "Are people trapped in or exposed to a fire, a crash, an explosion or deep water?"},
+  "aveu": {"type": "noul", "instructions": "Does the caller say that they themselves hurt or killed someone?"},
+  "victime_parle": {"type": "noul", "instructions": "Is the victim awake and able to talk?"},
+  "non_urgent": {"type": "noul", "instructions": "Is this call a prank, a mistake or a matter that is not an emergency?"},
+
+  "gravite": {"type": "score", "instructions": "How severe is the worst injury or medical condition described in the call?",
+    "criteria": ["nobody is hurt", "minor injury or illness", "serious injury or illness", "life-threatening condition", "a person is dead or in cardiac arrest"]},
+  "type": {"type": "choice", "instructions": "What kind of emergency is this 911 call about?",
+    "criteria": {"violence": "shooting, stabbing, murder, assault or armed threat",
+                 "medical": "illness, cardiac arrest, choking, overdose, childbirth",
+                 "accident": "vehicle, plane or train crash, fall, work accident",
+                 "fire": "fire, explosion, gas or smoke",
+                 "water": "drowning or person in the water",
+                 "crime": "burglary, robbery, kidnapping or missing person",
+                 "other": "anything else or not an emergency"}}
+}

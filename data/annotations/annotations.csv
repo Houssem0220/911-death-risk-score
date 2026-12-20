@@ -1,0 +1,65 @@
+call,lisible,gravite,deces,type,mort_dite,ne_respire_pas,inconscient,saignement,blesse_balle,blesse_lame,menace_armee,rcp,plusieurs_victimes,danger_collectif,aveu,victime_parle,non_urgent,preuve
+call_507,oui,3,non,fire,0,?,?,0,0,0,0,0,0,1,0,1,0,the bed is on fire... I'm disabled
+call_447,oui,2,non,violence,0,0,0,1,0,0,0,0,1,0,0,1,0,he hit me in the head with the gun three times... pool of blood
+call_105,oui,2,non,other,0,0,0,0,0,0,0,0,0,0,0,1,0,"perdus dehors, sans vêtements chauds"
+call_443,oui,4,oui,accident,1,1,1,0,0,0,0,1,1,0,0,0,0,there's no pulse... he's dead
+call_383,oui,3,non,violence,0,?,?,?,1,0,0,0,0,0,1,?,0,I had shot somebody up on 10th Street
+call_462,partiel,3,non,violence,0,?,?,?,1,0,1,0,1,0,0,1,0,the one that shot the officers
+call_433,oui,4,oui,violence,1,1,1,1,1,0,0,0,1,0,0,0,0,a double murder... shot in the head
+call_501,oui,2,non,medical,0,0,0,0,0,0,0,0,0,0,0,1,0,"she threw up and then she fell, she can't get up"
+call_740,oui,3,non,violence,0,?,?,?,1,0,?,0,0,0,1,?,0,I just shot the Mormon Bishop
+call_722,oui,1,non,medical,0,0,0,0,0,0,0,0,0,0,0,1,0,"accouchement, mère et bébé vont bien"
+call_455,oui,3,non,violence,0,0,0,0,1,0,0,0,1,0,1,1,0,I shot him... laying half in my bathroom (il parle)
+call_170,oui,3,non,accident,0,0,0,1,0,0,0,0,0,0,0,1,0,"severed her leg... very pale, alert"
+call_437,oui,0,non,fire,0,0,0,0,0,0,0,0,0,1,0,?,0,the old house is on fire
+call_550,oui,4,oui,violence,1,?,1,1,1,0,1,0,1,0,0,1,0,He's dead! ... he shot me in the chest
+call_535,oui,1,non,violence,0,0,0,0,0,0,0,0,0,0,0,1,0,"she's biting me, I don't need an ambulance"
+call_401,non,0,non,other,?,?,?,?,?,?,?,?,?,?,?,?,?,presque aucun texte
+call_520,oui,3,suppose,accident,0,0,1,0,0,0,0,0,0,0,0,0,0,jumped off at 70 mph... Do people survive?
+call_677,oui,1,non,violence,0,0,0,0,0,0,0,0,0,0,0,1,0,he's trying to kill her (spray)
+call_575,oui,3,non,medical,0,1,1,0,0,0,0,1,0,0,0,0,0,seizure... she's not breathing
+call_163,oui,3,non,medical,0,0,1,0,0,0,0,0,0,0,0,0,0,"heat exhaustion, not alert"
+call_215,oui,3,non,medical,0,?,1,0,0,0,0,0,0,0,0,0,0,I can't wake her up (depuis des heures)
+call_332,oui,3,non,violence,0,?,?,?,1,0,0,0,0,0,1,?,0,thinks he just shot someone on his porch
+call_490,oui,3,non,fire,0,?,0,0,0,0,0,0,0,1,0,1,0,all my body is burnt
+call_648,oui,2,non,medical,0,?,?,0,0,0,0,0,0,0,0,?,0,"diabetes, breathing a little bit"
+call_311,oui,3,non,violence,0,1,?,1,1,0,0,0,0,0,0,0,0,"gunshot wound to the head, choking"
+call_489,oui,1,non,crime,0,0,0,0,0,0,?,0,0,0,0,1,0,abrasion on his shin
+call_46,oui,0,non,other,0,0,0,0,0,0,0,0,0,0,0,?,1,"keys in my car, raccoons"
+call_113,oui,3,non,violence,0,?,?,?,1,0,1,0,0,0,0,?,0,"shot fired, suspect down"
+call_137,oui,3,non,water,0,0,0,0,0,0,0,0,0,1,0,1,0,"floating down the river in my car, can't swim"
+call_502,oui,0,non,other,0,0,0,0,0,0,0,0,0,0,0,?,1,we don't have lemonade
+call_515,oui,3,non,violence,0,?,?,?,1,0,1,0,0,0,0,?,0,"shots fired, I think he shot the driver"
+call_380,oui,2,non,medical,0,0,0,0,0,0,0,0,0,0,0,1,0,"stomach hurting, tumor"
+call_478,oui,0,non,violence,0,0,0,0,0,0,1,0,0,0,0,1,0,holding it up to my daughter's head
+call_36,oui,3,non,violence,0,?,?,?,1,0,1,0,1,0,0,?,0,started shooting my wife and all the kids
+call_28,oui,1,non,medical,0,0,0,0,0,0,0,0,0,0,0,1,0,"brownies, overdose of marijuana"
+call_650,oui,4,oui,violence,1,1,1,?,1,0,0,0,0,0,1,0,0,I just killed my daughter... she is dead
+call_68,oui,1,non,crime,0,0,0,0,0,0,0,0,0,0,0,?,0,they took my little brother
+call_681,oui,4,suppose,violence,1,?,?,?,?,?,0,0,0,0,0,?,0,she's saying she's killed somebody
+call_538,oui,3,non,violence,0,0,0,0,1,0,1,0,0,0,0,1,0,an officer that has been shot
+call_734,oui,2,non,accident,0,0,0,0,0,0,0,0,0,0,0,1,0,"bit by an exotic animal, conscious"
+call_111,oui,3,non,fire,0,?,?,0,0,0,0,0,0,1,0,?,0,two kids upstairs (maison en feu)
+call_381,oui,3,non,violence,0,1,1,1,?,0,0,0,1,0,0,0,0,two women laying in floor bleeding like crazy
+call_67,oui,3,non,accident,0,1,?,?,0,0,0,0,0,0,0,1,0,"a car fell on my face, ne répond plus"
+call_400,oui,0,non,other,0,0,0,0,0,0,0,0,0,0,0,?,0,"a baby left on my doorstep, breathing"
+call_155,oui,2,non,violence,0,0,0,0,1,0,?,0,0,0,1,1,0,"I shot him with a .22, he kept walking"
+call_652,oui,3,non,accident,0,1,1,0,0,0,0,0,1,1,0,0,0,"electrocuted, they're not breathing"
+call_160,partiel,1,non,medical,0,0,0,0,0,0,0,0,0,0,0,1,0,accouchement en voiture
+call_340,oui,4,oui,violence,1,1,1,0,0,0,0,1,0,0,0,0,0,"she's dead, no pulse"
+call_407,oui,4,oui,violence,1,1,1,1,0,1,0,0,0,0,1,0,0,I stabbed him... there is no pulse
+call_557,partiel,0,non,crime,0,0,0,0,0,0,?,0,0,0,0,1,0,in a trunk of a vehicle
+call_562,oui,0,non,other,0,0,0,0,0,0,0,0,0,0,0,?,?,the dog jumped in the water
+call_609,partiel,3,non,violence,0,?,?,?,?,0,?,0,0,0,0,?,0,Lincoln 6-1 is down (radio de police)
+call_210,oui,0,non,crime,0,0,0,0,0,0,0,0,0,0,0,1,0,they broke into the house
+call_56,oui,0,non,crime,0,0,0,0,0,0,0,0,0,0,0,?,0,a baby missing out of her crib
+call_558,oui,3,non,violence,0,?,?,1,0,1,0,?,0,0,0,?,0,"my son stabbed my boyfriend, blood on his chest"
+call_517,oui,0,non,crime,0,0,0,0,0,0,?,0,0,0,0,?,0,witness of a kidnapping
+call_35,oui,3,non,medical,0,?,?,1,0,0,0,0,0,0,0,?,0,"my wife is dying, vomiting blood"
+call_592,oui,3,non,water,0,?,?,0,0,0,0,0,0,1,0,?,0,a little girl just went into the rapids
+call_528,oui,3,non,violence,0,0,0,1,1,0,0,0,0,0,0,?,0,"shot in the stomach, breathing"
+call_139,oui,0,non,crime,0,0,0,0,0,0,0,0,0,0,0,?,0,autistic 4-year-old boy missing
+call_85,oui,3,non,violence,0,0,0,0,1,0,0,0,0,0,0,1,0,"shot in the side and in the leg, awake"
+call_556,oui,0,non,other,0,0,0,0,0,0,0,0,0,0,0,?,1,my son got no respect
+call_309,oui,3,non,water,0,1,1,0,0,0,0,1,0,0,0,0,0,"out of the pool, not breathing"
+call_358,oui,3,non,medical,0,1,0,0,0,0,0,0,0,0,0,?,0,"choking, turning purple, puis sauvée"

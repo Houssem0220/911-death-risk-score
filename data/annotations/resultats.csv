@@ -1,0 +1,65 @@
+call,case,score,y,poids,lisible,gravite,deces,type,mort_dite,ne_respire_pas,inconscient,saignement,blesse_balle,blesse_lame,menace_armee,rcp,plusieurs_victimes,danger_collectif,aveu,victime_parle,non_urgent,preuve,cause
+call_507,décès repéré,0.6281201263765709,1,21.0,oui,3,non,fire,0,?,?,0,0,0,0,0,0,1,0,1,0,the bed is on fire... I'm disabled,bien classé
+call_447,fausse alerte,0.5815650379726472,0,7.3125,oui,2,non,violence,0,0,0,1,0,0,0,0,1,0,0,1,0,he hit me in the head with the gun three times... pool of blood,erreur du modèle
+call_105,vrai négatif,0.3701686737855457,0,10.75,oui,2,non,other,0,0,0,0,0,0,0,0,0,0,0,1,0,"perdus dehors, sans vêtements chauds",bien classé
+call_443,décès repéré,0.6791442273363781,1,21.0,oui,4,oui,accident,1,1,1,0,0,0,0,1,1,0,0,0,0,there's no pulse... he's dead,bien classé
+call_383,fausse alerte,0.6371888921641142,0,7.3125,oui,3,non,violence,0,?,?,?,1,0,0,0,0,0,1,?,0,I had shot somebody up on 10th Street,"appel grave, issue différente"
+call_462,décès manqué,0.4394149357250566,1,4.6875,partiel,3,non,violence,0,?,?,?,1,0,1,0,1,0,0,1,0,the one that shot the officers,erreur du modèle
+call_433,décès repéré,0.9449074944599898,1,21.0,oui,4,oui,violence,1,1,1,1,1,0,0,0,1,0,0,0,0,a double murder... shot in the head,bien classé
+call_501,vrai négatif,0.3268425275325598,0,10.75,oui,2,non,medical,0,0,0,0,0,0,0,0,0,0,0,1,0,"she threw up and then she fell, she can't get up",bien classé
+call_740,fausse alerte,0.6553410651762638,0,7.3125,oui,3,non,violence,0,?,?,?,1,0,?,0,0,0,1,?,0,I just shot the Mormon Bishop,"appel grave, issue différente"
+call_722,vrai négatif,0.2933708778514907,0,10.75,oui,1,non,medical,0,0,0,0,0,0,0,0,0,0,0,1,0,"accouchement, mère et bébé vont bien",bien classé
+call_455,fausse alerte,0.7669516741972948,0,7.3125,oui,3,non,violence,0,0,0,0,1,0,0,0,1,0,1,1,0,I shot him... laying half in my bathroom (il parle),"appel grave, issue différente"
+call_170,vrai négatif,0.231435712415654,0,10.75,oui,3,non,accident,0,0,0,1,0,0,0,0,0,0,0,1,0,"severed her leg... very pale, alert",bien classé
+call_437,fausse alerte,0.5774679835240711,0,7.3125,oui,0,non,fire,0,0,0,0,0,0,0,0,0,1,0,?,0,the old house is on fire,erreur du modèle
+call_550,décès repéré,0.9368703221439664,1,21.0,oui,4,oui,violence,1,?,1,1,1,0,1,0,1,0,0,1,0,He's dead! ... he shot me in the chest,bien classé
+call_535,vrai négatif,0.3092431199441271,0,10.75,oui,1,non,violence,0,0,0,0,0,0,0,0,0,0,0,1,0,"she's biting me, I don't need an ambulance",bien classé
+call_401,vrai négatif,0.3263804469016628,0,10.75,non,0,non,other,?,?,?,?,?,?,?,?,?,?,?,?,?,presque aucun texte,bien classé
+call_520,décès manqué,0.3638526667348564,1,4.6875,oui,3,suppose,accident,0,0,1,0,0,0,0,0,0,0,0,0,0,jumped off at 70 mph... Do people survive?,erreur du modèle
+call_677,fausse alerte,0.5745246714047866,0,7.3125,oui,1,non,violence,0,0,0,0,0,0,0,0,0,0,0,1,0,he's trying to kill her (spray),erreur du modèle
+call_575,fausse alerte,0.5430897450174642,0,7.3125,oui,3,non,medical,0,1,1,0,0,0,0,1,0,0,0,0,0,seizure... she's not breathing,"appel grave, issue différente"
+call_163,décès manqué,0.4448319167937715,1,4.6875,oui,3,non,medical,0,0,1,0,0,0,0,0,0,0,0,0,0,"heat exhaustion, not alert",erreur du modèle
+call_215,vrai négatif,0.4704826742686453,0,10.75,oui,3,non,medical,0,?,1,0,0,0,0,0,0,0,0,0,0,I can't wake her up (depuis des heures),bien classé
+call_332,décès repéré,0.7809531447955435,1,21.0,oui,3,non,violence,0,?,?,?,1,0,0,0,0,0,1,?,0,thinks he just shot someone on his porch,bien classé
+call_490,fausse alerte,0.5073002364844497,0,7.3125,oui,3,non,fire,0,?,0,0,0,0,0,0,0,1,0,1,0,all my body is burnt,"appel grave, issue différente"
+call_648,vrai négatif,0.414992282683887,0,10.75,oui,2,non,medical,0,?,?,0,0,0,0,0,0,0,0,?,0,"diabetes, breathing a little bit",bien classé
+call_311,décès repéré,0.7164088995334568,1,21.0,oui,3,non,violence,0,1,?,1,1,0,0,0,0,0,0,0,0,"gunshot wound to the head, choking",bien classé
+call_489,vrai négatif,0.45727219577584,0,10.75,oui,1,non,crime,0,0,0,0,0,0,?,0,0,0,0,1,0,abrasion on his shin,bien classé
+call_46,vrai négatif,0.2998957328643635,0,10.75,oui,0,non,other,0,0,0,0,0,0,0,0,0,0,0,?,1,"keys in my car, raccoons",bien classé
+call_113,vrai négatif,0.4165993354712368,0,10.75,oui,3,non,violence,0,?,?,?,1,0,1,0,0,0,0,?,0,"shot fired, suspect down",bien classé
+call_137,fausse alerte,0.5107732185766524,0,7.3125,oui,3,non,water,0,0,0,0,0,0,0,0,0,1,0,1,0,"floating down the river in my car, can't swim","appel grave, issue différente"
+call_502,vrai négatif,0.2735378095062771,0,10.75,oui,0,non,other,0,0,0,0,0,0,0,0,0,0,0,?,1,we don't have lemonade,bien classé
+call_515,décès repéré,0.5770857763029333,1,21.0,oui,3,non,violence,0,?,?,?,1,0,1,0,0,0,0,?,0,"shots fired, I think he shot the driver",bien classé
+call_380,vrai négatif,0.2342869395482823,0,10.75,oui,2,non,medical,0,0,0,0,0,0,0,0,0,0,0,1,0,"stomach hurting, tumor",bien classé
+call_478,décès manqué,0.4522142091822502,1,4.6875,oui,0,non,violence,0,0,0,0,0,0,1,0,0,0,0,1,0,holding it up to my daughter's head,information absente de l'appel
+call_36,décès repéré,0.6717410202274985,1,21.0,oui,3,non,violence,0,?,?,?,1,0,1,0,1,0,0,?,0,started shooting my wife and all the kids,bien classé
+call_28,fausse alerte,0.5250788533654537,0,7.3125,oui,1,non,medical,0,0,0,0,0,0,0,0,0,0,0,1,0,"brownies, overdose of marijuana",erreur du modèle
+call_650,décès repéré,0.8328610277854208,1,21.0,oui,4,oui,violence,1,1,1,?,1,0,0,0,0,0,1,0,0,I just killed my daughter... she is dead,bien classé
+call_68,fausse alerte,0.5195297240261696,0,7.3125,oui,1,non,crime,0,0,0,0,0,0,0,0,0,0,0,?,0,they took my little brother,erreur du modèle
+call_681,décès repéré,0.7010191354136259,1,21.0,oui,4,suppose,violence,1,?,?,?,?,?,0,0,0,0,0,?,0,she's saying she's killed somebody,bien classé
+call_538,décès manqué,0.4886761828228831,1,4.6875,oui,3,non,violence,0,0,0,0,1,0,1,0,0,0,0,1,0,an officer that has been shot,erreur du modèle
+call_734,décès manqué,0.2245721412147621,1,4.6875,oui,2,non,accident,0,0,0,0,0,0,0,0,0,0,0,1,0,"bit by an exotic animal, conscious",information absente de l'appel
+call_111,décès repéré,0.641771540368815,1,21.0,oui,3,non,fire,0,?,?,0,0,0,0,0,0,1,0,?,0,two kids upstairs (maison en feu),bien classé
+call_381,décès repéré,0.8842182374750035,1,21.0,oui,3,non,violence,0,1,1,1,?,0,0,0,1,0,0,0,0,two women laying in floor bleeding like crazy,bien classé
+call_67,fausse alerte,0.5220436547548613,0,7.3125,oui,3,non,accident,0,1,?,?,0,0,0,0,0,0,0,1,0,"a car fell on my face, ne répond plus","appel grave, issue différente"
+call_400,vrai négatif,0.1711570393370479,0,10.75,oui,0,non,other,0,0,0,0,0,0,0,0,0,0,0,?,0,"a baby left on my doorstep, breathing",bien classé
+call_155,fausse alerte,0.5241227566558873,0,7.3125,oui,2,non,violence,0,0,0,0,1,0,?,0,0,0,1,1,0,"I shot him with a .22, he kept walking",erreur du modèle
+call_652,décès repéré,0.8994369155807334,1,21.0,oui,3,non,accident,0,1,1,0,0,0,0,0,1,1,0,0,0,"electrocuted, they're not breathing",bien classé
+call_160,vrai négatif,0.393846468810425,0,10.75,partiel,1,non,medical,0,0,0,0,0,0,0,0,0,0,0,1,0,accouchement en voiture,bien classé
+call_340,décès repéré,0.9152765378320332,1,21.0,oui,4,oui,violence,1,1,1,0,0,0,0,1,0,0,0,0,0,"she's dead, no pulse",bien classé
+call_407,décès repéré,0.8744401337502599,1,21.0,oui,4,oui,violence,1,1,1,1,0,1,0,0,0,0,1,0,0,I stabbed him... there is no pulse,bien classé
+call_557,décès manqué,0.2595915256508853,1,4.6875,partiel,0,non,crime,0,0,0,0,0,0,?,0,0,0,0,1,0,in a trunk of a vehicle,information absente de l'appel
+call_562,fausse alerte,0.6447652835110371,0,7.3125,oui,0,non,other,0,0,0,0,0,0,0,0,0,0,0,?,?,the dog jumped in the water,erreur du modèle
+call_609,décès manqué,0.4403544347568259,1,4.6875,partiel,3,non,violence,0,?,?,?,?,0,?,0,0,0,0,?,0,Lincoln 6-1 is down (radio de police),erreur du modèle
+call_210,vrai négatif,0.3168705314155763,0,10.75,oui,0,non,crime,0,0,0,0,0,0,0,0,0,0,0,1,0,they broke into the house,bien classé
+call_56,décès manqué,0.3312818161419294,1,4.6875,oui,0,non,crime,0,0,0,0,0,0,0,0,0,0,0,?,0,a baby missing out of her crib,information absente de l'appel
+call_558,décès repéré,0.6802689971291438,1,21.0,oui,3,non,violence,0,?,?,1,0,1,0,?,0,0,0,?,0,"my son stabbed my boyfriend, blood on his chest",bien classé
+call_517,décès manqué,0.4462158348468662,1,4.6875,oui,0,non,crime,0,0,0,0,0,0,?,0,0,0,0,?,0,witness of a kidnapping,information absente de l'appel
+call_35,décès manqué,0.4267182150071582,1,4.6875,oui,3,non,medical,0,?,?,1,0,0,0,0,0,0,0,?,0,"my wife is dying, vomiting blood",erreur du modèle
+call_592,décès manqué,0.4940540138599757,1,4.6875,oui,3,non,water,0,?,?,0,0,0,0,0,0,1,0,?,0,a little girl just went into the rapids,erreur du modèle
+call_528,décès manqué,0.4972620379761202,1,4.6875,oui,3,non,violence,0,0,0,1,1,0,0,0,0,0,0,?,0,"shot in the stomach, breathing",erreur du modèle
+call_139,décès manqué,0.3380711801743005,1,4.6875,oui,0,non,crime,0,0,0,0,0,0,0,0,0,0,0,?,0,autistic 4-year-old boy missing,information absente de l'appel
+call_85,décès manqué,0.3439455236997526,1,4.6875,oui,3,non,violence,0,0,0,0,1,0,0,0,0,0,0,1,0,"shot in the side and in the leg, awake",erreur du modèle
+call_556,décès manqué,0.2602078356619035,1,4.6875,oui,0,non,other,0,0,0,0,0,0,0,0,0,0,0,?,1,my son got no respect,information absente de l'appel
+call_309,fausse alerte,0.6294944471260412,0,7.3125,oui,3,non,water,0,1,1,0,0,0,0,1,0,0,0,0,0,"out of the pool, not breathing","appel grave, issue différente"
+call_358,fausse alerte,0.5364628289023905,0,7.3125,oui,3,non,medical,0,1,0,0,0,0,0,0,0,0,0,?,0,"choking, turning purple, puis sauvée","appel grave, issue différente"
