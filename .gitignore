@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+models/
+sorties/
+data/processed/_lots/
+data/processed/audio_90s/
+data/raw/kaggle/
+data/raw/*.zip
