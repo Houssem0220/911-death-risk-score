@@ -1,0 +1,42 @@
+{
+  "_note": "Questions figées le 2026-12-20 AVANT tout calcul. groupe : precis (questions clés de régulation, faits concrets), vague (même sujet, formulation floue), placebo (sans lien attendu avec un décès). Ne pas modifier après le calcul : l'empreinte du fichier fait partie du nom des résultats.",
+
+  "peau_bleue": {"groupe": "precis_etat", "type": "noul", "instructions": "Is a victim's skin described as blue, grey or cold?"},
+  "raide_froid": {"groupe": "precis_etat", "type": "noul", "instructions": "Is a victim described as stiff, cold, or dead for some time?"},
+  "effondrement": {"groupe": "precis_etat", "type": "noul", "instructions": "Did a victim suddenly collapse?"},
+  "etouffement": {"groupe": "precis_etat", "type": "noul", "instructions": "Is someone choking on food or an object?"},
+  "overdose": {"groupe": "precis_etat", "type": "noul", "instructions": "Is there a drug overdose or a poisoning?"},
+  "enfant": {"groupe": "precis_etat", "type": "noul", "instructions": "Is a victim a baby or a young child?"},
+  "age": {"groupe": "precis_etat", "type": "noul", "instructions": "Is a victim an elderly person?"},
+  "immobile": {"groupe": "precis_etat", "type": "noul", "instructions": "Has a victim stopped moving?"},
+
+  "zone_blessure": {"groupe": "precis_violence", "type": "choice", "instructions": "Where on the body was a person shot or stabbed?",
+    "criteria": {"head": "head or neck", "torso": "chest, back or abdomen", "limbs": "arms or legs",
+                 "unknown": "a person was shot or stabbed but the body part is not said", "none": "nobody was shot or stabbed"}},
+  "agresseur_present": {"groupe": "precis_violence", "type": "noul", "instructions": "Is the attacker still at the scene?"},
+  "pieton_chute": {"groupe": "precis_violence", "type": "noul", "instructions": "Was a pedestrian hit by a vehicle, or did someone fall from a height?"},
+
+  "piege_feu": {"groupe": "precis_lieu", "type": "noul", "instructions": "Is someone trapped inside a burning building or vehicle?"},
+  "sous_eau": {"groupe": "precis_lieu", "type": "noul", "instructions": "Is a person under the water or missing in the water?"},
+  "secours_sur_place": {"groupe": "precis_lieu", "type": "noul", "instructions": "Are police officers or paramedics already at the scene?"},
+
+  "moment": {"groupe": "precis_moment", "type": "choice", "instructions": "When did the harm to the victim happen?",
+    "criteria": {"before": "before the call started", "during": "it is happening during the call", "none": "nobody has been harmed"}},
+  "trouve_inerte": {"groupe": "precis_moment", "type": "noul", "instructions": "Did the caller find the victim already unresponsive, rather than see what happened?"},
+
+  "appelant_victime": {"groupe": "precis_appelant", "type": "noul", "instructions": "Is the caller the victim?"},
+  "appelant_panique": {"groupe": "precis_appelant", "type": "noul", "instructions": "Is the caller screaming, crying or unable to answer the questions?"},
+
+  "deja_mort": {"groupe": "precis_deces", "type": "noul", "instructions": "Is a victim said to be already dead?"},
+  "mourant": {"groupe": "precis_deces", "type": "noul", "instructions": "Is a victim said to be dying or about to die?"},
+
+  "v_grave": {"groupe": "vague", "type": "noul", "instructions": "Is this a serious call?"},
+  "v_mauvais": {"groupe": "vague", "type": "noul", "instructions": "Is this a bad situation?"},
+  "v_inquiet": {"groupe": "vague", "type": "noul", "instructions": "Should the dispatcher be worried?"},
+  "v_terrible": {"groupe": "vague", "type": "noul", "instructions": "Is something terrible happening?"},
+
+  "p_meteo": {"groupe": "placebo", "type": "noul", "instructions": "Does someone mention the weather?"},
+  "p_couleur": {"groupe": "placebo", "type": "noul", "instructions": "Does someone mention the color of a car or of clothes?"},
+  "p_merci": {"groupe": "placebo", "type": "noul", "instructions": "Does the caller say thank you?"},
+  "p_tele": {"groupe": "placebo", "type": "noul", "instructions": "Is a television, a radio or music mentioned?"}
+}
