@@ -1,0 +1,5204 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 0.34,
+   "text": " Help.",
+   "avg_logprob": -0.499108754671537,
+   "no_speech_prob": 0.07093549519777298,
+   "compression_ratio": 1.238532110091743
+  },
+  {
+   "start": 1.3,
+   "end": 3.12,
+   "text": " 911, where's your emergency?",
+   "avg_logprob": -0.499108754671537,
+   "no_speech_prob": 0.07093549519777298,
+   "compression_ratio": 1.238532110091743
+  },
+  {
+   "start": 5.5,
+   "end": 7.16,
+   "text": " I need some help.",
+   "avg_logprob": -0.499108754671537,
+   "no_speech_prob": 0.07093549519777298,
+   "compression_ratio": 1.238532110091743
+  },
+  {
+   "start": 8.74,
+   "end": 10.04,
+   "text": " What's going on?",
+   "avg_logprob": -0.499108754671537,
+   "no_speech_prob": 0.07093549519777298,
+   "compression_ratio": 1.238532110091743
+  },
+  {
+   "start": 10.8,
+   "end": 11.9,
+   "text": " Mommy hurts.",
+   "avg_logprob": -0.499108754671537,
+   "no_speech_prob": 0.07093549519777298,
+   "compression_ratio": 1.238532110091743
+  },
+  {
+   "start": 13.86,
+   "end": 15.22,
+   "text": " Do you know your address?",
+   "avg_logprob": -0.499108754671537,
+   "no_speech_prob": 0.07093549519777298,
+   "compression_ratio": 1.238532110091743
+  },
+  {
+   "start": 15.92,
+   "end": 16.66,
+   "text": " Yeah.",
+   "avg_logprob": -0.499108754671537,
+   "no_speech_prob": 0.07093549519777298,
+   "compression_ratio": 1.238532110091743
+  },
+  {
+   "start": 17.72,
+   "end": 18.84,
+   "text": " What's your address?",
+   "avg_logprob": -0.499108754671537,
+   "no_speech_prob": 0.07093549519777298,
+   "compression_ratio": 1.238532110091743
+  },
+  {
+   "start": 30.0,
+   "end": 31.36,
+   "text": " Your arm hurts?",
+   "avg_logprob": -0.6098096168647378,
+   "no_speech_prob": 0.0006356935482472181,
+   "compression_ratio": 1.3773584905660377
+  },
+  {
+   "start": 31.98,
+   "end": 32.72,
+   "text": " Yeah.",
+   "avg_logprob": -0.6098096168647378,
+   "no_speech_prob": 0.0006356935482472181,
+   "compression_ratio": 1.3773584905660377
+  },
+  {
+   "start": 33.3,
+   "end": 34.04,
+   "text": " No.",
+   "avg_logprob": -0.6098096168647378,
+   "no_speech_prob": 0.0006356935482472181,
+   "compression_ratio": 1.3773584905660377
+  },
+  {
+   "start": 34.26,
+   "end": 34.56,
+   "text": " What happened?",
+   "avg_logprob": -0.6098096168647378,
+   "no_speech_prob": 0.0006356935482472181,
+   "compression_ratio": 1.3773584905660377
+  },
+  {
+   "start": 37.3,
+   "end": 38.66,
+   "text": " Okay, what happened?",
+   "avg_logprob": -0.6098096168647378,
+   "no_speech_prob": 0.0006356935482472181,
+   "compression_ratio": 1.3773584905660377
+  },
+  {
+   "start": 42.02,
+   "end": 42.76,
+   "text": " Hello?",
+   "avg_logprob": -0.6098096168647378,
+   "no_speech_prob": 0.0006356935482472181,
+   "compression_ratio": 1.3773584905660377
+  },
+  {
+   "start": 48.6,
+   "end": 50.22,
+   "text": " Hello, what happened?",
+   "avg_logprob": -0.6098096168647378,
+   "no_speech_prob": 0.0006356935482472181,
+   "compression_ratio": 1.3773584905660377
+  },
+  {
+   "start": 51.86,
+   "end": 53.48,
+   "text": " Mommy got hurt.",
+   "avg_logprob": -0.6098096168647378,
+   "no_speech_prob": 0.0006356935482472181,
+   "compression_ratio": 1.3773584905660377
+  },
+  {
+   "start": 54.58,
+   "end": 55.62,
+   "text": " How did she get hurt?",
+   "avg_logprob": -0.6098096168647378,
+   "no_speech_prob": 0.0006356935482472181,
+   "compression_ratio": 1.3773584905660377
+  },
+  {
+   "start": 57.38,
+   "end": 59.14,
+   "text": " The thing got me.",
+   "avg_logprob": -0.6098096168647378,
+   "no_speech_prob": 0.0006356935482472181,
+   "compression_ratio": 1.3773584905660377
+  },
+  {
+   "start": 60.26,
+   "end": 62.12,
+   "text": " Mommy fell down.",
+   "avg_logprob": -0.6349666459219796,
+   "no_speech_prob": 0.0010560347000136971,
+   "compression_ratio": 1.1538461538461537
+  },
+  {
+   "start": 63.66,
+   "end": 64.18,
+   "text": " She fell?",
+   "avg_logprob": -0.6349666459219796,
+   "no_speech_prob": 0.0010560347000136971,
+   "compression_ratio": 1.1538461538461537
+  },
+  {
+   "start": 64.72,
+   "end": 65.46,
+   "text": " Yeah.",
+   "avg_logprob": -0.6349666459219796,
+   "no_speech_prob": 0.0010560347000136971,
+   "compression_ratio": 1.1538461538461537
+  },
+  {
+   "start": 66.66000000000001,
+   "end": 68.06,
+   "text": " Where'd she fall at?",
+   "avg_logprob": -0.6349666459219796,
+   "no_speech_prob": 0.0010560347000136971,
+   "compression_ratio": 1.1538461538461537
+  },
+  {
+   "start": 68.76,
+   "end": 70.28,
+   "text": " Right here.",
+   "avg_logprob": -0.6349666459219796,
+   "no_speech_prob": 0.0010560347000136971,
+   "compression_ratio": 1.1538461538461537
+  },
+  {
+   "start": 73.56,
+   "end": 75.18,
+   "text": " Can I talk to her?",
+   "avg_logprob": -0.6349666459219796,
+   "no_speech_prob": 0.0010560347000136971,
+   "compression_ratio": 1.1538461538461537
+  },
+  {
+   "start": 75.76,
+   "end": 76.5,
+   "text": " Yeah.",
+   "avg_logprob": -0.6349666459219796,
+   "no_speech_prob": 0.0010560347000136971,
+   "compression_ratio": 1.1538461538461537
+  },
+  {
+   "start": 78.96000000000001,
+   "end": 79.7,
+   "text": " Yeah.",
+   "avg_logprob": -0.6349666459219796,
+   "no_speech_prob": 0.0010560347000136971,
+   "compression_ratio": 1.1538461538461537
+  },
+  {
+   "start": 86.64000000000001,
+   "end": 88.8,
+   "text": " Ma'am, what's going on?",
+   "avg_logprob": -0.6349666459219796,
+   "no_speech_prob": 0.0010560347000136971,
+   "compression_ratio": 1.1538461538461537
+  },
+  {
+   "start": 90.0,
+   "end": 101.14,
+   "text": " She's like, uh, okay, in a good way.",
+   "avg_logprob": -3.8886383056640623,
+   "no_speech_prob": 0.019649412482976913,
+   "compression_ratio": 1.24
+  },
+  {
+   "start": 101.14,
+   "end": 101.14,
+   "text": "",
+   "avg_logprob": -3.8886383056640623,
+   "no_speech_prob": 0.019649412482976913,
+   "compression_ratio": 1.24
+  },
+  {
+   "start": 101.14,
+   "end": 101.14,
+   "text": "",
+   "avg_logprob": -3.8886383056640623,
+   "no_speech_prob": 0.019649412482976913,
+   "compression_ratio": 1.24
+  },
+  {
+   "start": 101.14,
+   "end": 106.54,
+   "text": " You know just like to go head over and aşk it?",
+   "avg_logprob": -3.8886383056640623,
+   "no_speech_prob": 0.019649412482976913,
+   "compression_ratio": 1.24
+  },
+  {
+   "start": 107.92,
+   "end": 111.16,
+   "text": " When I say your mom like that.",
+   "avg_logprob": -3.8886383056640623,
+   "no_speech_prob": 0.019649412482976913,
+   "compression_ratio": 1.24
+  },
+  {
+   "start": 111.32,
+   "end": 113.04,
+   "text": " You areツ",
+   "avg_logprob": -3.8886383056640623,
+   "no_speech_prob": 0.019649412482976913,
+   "compression_ratio": 1.24
+  },
+  {
+   "start": 113.04,
+   "end": 115.48,
+   "text": " You are when?",
+   "avg_logprob": -3.8886383056640623,
+   "no_speech_prob": 0.019649412482976913,
+   "compression_ratio": 1.24
+  },
+  {
+   "start": 119.70000000000002,
+   "end": 120.4,
+   "text": " Hello?",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 123.48000000000002,
+   "end": 124.18,
+   "text": " Hello?",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 124.88,
+   "end": 126.52,
+   "text": " I'm being healthier.",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 127.88000000000002,
+   "end": 128.58,
+   "text": " Okay.",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 128.82,
+   "end": 130.18,
+   "text": " Sweetie, are you on the phone?",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 130.84,
+   "end": 131.54,
+   "text": " Yes.",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 132.52,
+   "end": 133.22,
+   "text": " Okay.",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 133.3,
+   "end": 133.94,
+   "text": " How old are you?",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 135.70000000000002,
+   "end": 136.4,
+   "text": " Seven.",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 137.98000000000002,
+   "end": 139.02,
+   "text": " What's your name?",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 141.74,
+   "end": 142.44,
+   "text": " Okay.",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 142.52,
+   "end": 143.64,
+   "text": " Is Mommy bleeding?",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 144.44,
+   "end": 145.14,
+   "text": " Yes.",
+   "avg_logprob": -0.5237535288636114,
+   "no_speech_prob": 0.2403150349855423,
+   "compression_ratio": 1.2727272727272727
+  },
+  {
+   "start": 146.11999999999998,
+   "end": 147.36,
+   "text": " Where's she bleeding at?",
+   "avg_logprob": -0.37897551814212077,
+   "no_speech_prob": 0.000382880651159212,
+   "compression_ratio": 1.4415584415584415
+  },
+  {
+   "start": 149.32,
+   "end": 152.18,
+   "text": " Right there next to the window.",
+   "avg_logprob": -0.37897551814212077,
+   "no_speech_prob": 0.000382880651159212,
+   "compression_ratio": 1.4415584415584415
+  },
+  {
+   "start": 153.72,
+   "end": 155.4,
+   "text": " Is she bleeding on her head?",
+   "avg_logprob": -0.37897551814212077,
+   "no_speech_prob": 0.000382880651159212,
+   "compression_ratio": 1.4415584415584415
+  },
+  {
+   "start": 156.42,
+   "end": 157.0,
+   "text": " Yes.",
+   "avg_logprob": -0.37897551814212077,
+   "no_speech_prob": 0.000382880651159212,
+   "compression_ratio": 1.4415584415584415
+  },
+  {
+   "start": 158.82,
+   "end": 160.12,
+   "text": " What'd she fall on?",
+   "avg_logprob": -0.37897551814212077,
+   "no_speech_prob": 0.000382880651159212,
+   "compression_ratio": 1.4415584415584415
+  },
+  {
+   "start": 162.08,
+   "end": 163.76,
+   "text": " Next to the dog.",
+   "avg_logprob": -0.37897551814212077,
+   "no_speech_prob": 0.000382880651159212,
+   "compression_ratio": 1.4415584415584415
+  },
+  {
+   "start": 164.84,
+   "end": 166.66,
+   "text": " Did she trip over the dog?",
+   "avg_logprob": -0.37897551814212077,
+   "no_speech_prob": 0.000382880651159212,
+   "compression_ratio": 1.4415584415584415
+  },
+  {
+   "start": 167.98,
+   "end": 168.56,
+   "text": " Yes.",
+   "avg_logprob": -0.37897551814212077,
+   "no_speech_prob": 0.000382880651159212,
+   "compression_ratio": 1.4415584415584415
+  },
+  {
+   "start": 170.0,
+   "end": 170.58,
+   "text": " Okay.",
+   "avg_logprob": -0.37897551814212077,
+   "no_speech_prob": 0.000382880651159212,
+   "compression_ratio": 1.4415584415584415
+  },
+  {
+   "start": 170.68,
+   "end": 173.54,
+   "text": " Can you stay on the phone with me and get Mommy a towel?",
+   "avg_logprob": -0.37897551814212077,
+   "no_speech_prob": 0.000382880651159212,
+   "compression_ratio": 1.4415584415584415
+  },
+  {
+   "start": 179.57999999999998,
+   "end": 180.78,
+   "text": " Yes.",
+   "avg_logprob": -4.833279777975643,
+   "no_speech_prob": 0.002542959526181221,
+   "compression_ratio": 1.381578947368421
+  },
+  {
+   "start": 191.04000000000002,
+   "end": 193.44,
+   "text": " Mom, I'm wrong.",
+   "avg_logprob": -4.833279777975643,
+   "no_speech_prob": 0.002542959526181221,
+   "compression_ratio": 1.381578947368421
+  },
+  {
+   "start": 195.04000000000002,
+   "end": 197.02,
+   "text": " VItal Moreover.",
+   "avg_logprob": -4.833279777975643,
+   "no_speech_prob": 0.002542959526181221,
+   "compression_ratio": 1.381578947368421
+  },
+  {
+   "start": 197.06,
+   "end": 197.06,
+   "text": "",
+   "avg_logprob": -4.833279777975643,
+   "no_speech_prob": 0.002542959526181221,
+   "compression_ratio": 1.381578947368421
+  },
+  {
+   "start": 197.06,
+   "end": 200.38,
+   "text": " Yes.",
+   "avg_logprob": -4.833279777975643,
+   "no_speech_prob": 0.002542959526181221,
+   "compression_ratio": 1.381578947368421
+  },
+  {
+   "start": 200.38,
+   "end": 200.38,
+   "text": "",
+   "avg_logprob": -4.833279777975643,
+   "no_speech_prob": 0.002542959526181221,
+   "compression_ratio": 1.381578947368421
+  },
+  {
+   "start": 200.38,
+   "end": 200.38,
+   "text": "",
+   "avg_logprob": -4.833279777975643,
+   "no_speech_prob": 0.002542959526181221,
+   "compression_ratio": 1.381578947368421
+  },
+  {
+   "start": 200.38,
+   "end": 203.96,
+   "text": " If you were once a child, you could all of the settings in that name is to appear as",
+   "avg_logprob": -4.833279777975643,
+   "no_speech_prob": 0.002542959526181221,
+   "compression_ratio": 1.381578947368421
+  },
+  {
+   "start": 203.96,
+   "end": 205.46,
+   "text": " монo, nally and nurna.",
+   "avg_logprob": -4.833279777975643,
+   "no_speech_prob": 0.002542959526181221,
+   "compression_ratio": 1.381578947368421
+  },
+  {
+   "start": 204.72,
+   "end": 205.32,
+   "text": "mondney.com.",
+   "avg_logprob": -4.833279777975643,
+   "no_speech_prob": 0.002542959526181221,
+   "compression_ratio": 1.381578947368421
+  },
+  {
+   "start": 206.04000000000002,
+   "end": 208.44,
+   "text": " Okay. Is it just you and mommy there?",
+   "avg_logprob": -0.6140527725219727,
+   "no_speech_prob": 0.0849333256483078,
+   "compression_ratio": 1.3418803418803418
+  },
+  {
+   "start": 209.72,
+   "end": 210.2,
+   "text": " Yeah.",
+   "avg_logprob": -0.6140527725219727,
+   "no_speech_prob": 0.0849333256483078,
+   "compression_ratio": 1.3418803418803418
+  },
+  {
+   "start": 213.44,
+   "end": 215.32,
+   "text": " Is she bleeding anywhere else?",
+   "avg_logprob": -0.6140527725219727,
+   "no_speech_prob": 0.0849333256483078,
+   "compression_ratio": 1.3418803418803418
+  },
+  {
+   "start": 216.08,
+   "end": 216.56,
+   "text": " Yeah.",
+   "avg_logprob": -0.6140527725219727,
+   "no_speech_prob": 0.0849333256483078,
+   "compression_ratio": 1.3418803418803418
+  },
+  {
+   "start": 220.4,
+   "end": 221.12,
+   "text": " You're at...",
+   "avg_logprob": -0.6140527725219727,
+   "no_speech_prob": 0.0849333256483078,
+   "compression_ratio": 1.3418803418803418
+  },
+  {
+   "start": 224.20000000000002,
+   "end": 224.9,
+   "text": " You're at...",
+   "avg_logprob": -0.6140527725219727,
+   "no_speech_prob": 0.0849333256483078,
+   "compression_ratio": 1.3418803418803418
+  },
+  {
+   "start": 227.72,
+   "end": 228.2,
+   "text": " Yeah.",
+   "avg_logprob": -0.6140527725219727,
+   "no_speech_prob": 0.0849333256483078,
+   "compression_ratio": 1.3418803418803418
+  },
+  {
+   "start": 230.36,
+   "end": 230.84,
+   "text": " Okay.",
+   "avg_logprob": -0.6140527725219727,
+   "no_speech_prob": 0.0849333256483078,
+   "compression_ratio": 1.3418803418803418
+  },
+  {
+   "start": 230.92,
+   "end": 231.38,
+   "text": " Okay.",
+   "avg_logprob": -0.6140527725219727,
+   "no_speech_prob": 0.0849333256483078,
+   "compression_ratio": 1.3418803418803418
+  },
+  {
+   "start": 232.48000000000002,
+   "end": 233.96,
+   "text": " Stay on the phone with me, okay?",
+   "avg_logprob": -0.6140527725219727,
+   "no_speech_prob": 0.0849333256483078,
+   "compression_ratio": 1.3418803418803418
+  },
+  {
+   "start": 238.32,
+   "end": 240.44,
+   "text": " Do you know how old your mommy is?",
+   "avg_logprob": -0.5236753380816915,
+   "no_speech_prob": 0.0008825023542158306,
+   "compression_ratio": 1.1759259259259258
+  },
+  {
+   "start": 241.64,
+   "end": 243.0,
+   "text": " That's his mom.",
+   "avg_logprob": -0.5236753380816915,
+   "no_speech_prob": 0.0008825023542158306,
+   "compression_ratio": 1.1759259259259258
+  },
+  {
+   "start": 250.42,
+   "end": 255.36,
+   "text": " Can you hear me?",
+   "avg_logprob": -0.5236753380816915,
+   "no_speech_prob": 0.0008825023542158306,
+   "compression_ratio": 1.1759259259259258
+  },
+  {
+   "start": 255.78,
+   "end": 256.44,
+   "text": " Yeah.",
+   "avg_logprob": -0.5236753380816915,
+   "no_speech_prob": 0.0008825023542158306,
+   "compression_ratio": 1.1759259259259258
+  },
+  {
+   "start": 257.8,
+   "end": 259.3,
+   "text": " Is she bleeding anywhere else?",
+   "avg_logprob": -0.5236753380816915,
+   "no_speech_prob": 0.0008825023542158306,
+   "compression_ratio": 1.1759259259259258
+  },
+  {
+   "start": 260.82000000000005,
+   "end": 263.5,
+   "text": " Her head's right here.",
+   "avg_logprob": -0.5236753380816915,
+   "no_speech_prob": 0.0008825023542158306,
+   "compression_ratio": 1.1759259259259258
+  },
+  {
+   "start": 265.48,
+   "end": 267.12,
+   "text": " Where's right here? On her head and where?",
+   "avg_logprob": -0.3318135239357172,
+   "no_speech_prob": 0.0016312752850353718,
+   "compression_ratio": 1.4397590361445782
+  },
+  {
+   "start": 273.22,
+   "end": 273.78,
+   "text": " Yeah.",
+   "avg_logprob": -0.3318135239357172,
+   "no_speech_prob": 0.0016312752850353718,
+   "compression_ratio": 1.4397590361445782
+  },
+  {
+   "start": 274.8,
+   "end": 276.36,
+   "text": " She's bleeding now.",
+   "avg_logprob": -0.3318135239357172,
+   "no_speech_prob": 0.0016312752850353718,
+   "compression_ratio": 1.4397590361445782
+  },
+  {
+   "start": 277.34,
+   "end": 278.58,
+   "text": " Just on her head?",
+   "avg_logprob": -0.3318135239357172,
+   "no_speech_prob": 0.0016312752850353718,
+   "compression_ratio": 1.4397590361445782
+  },
+  {
+   "start": 279.2,
+   "end": 279.76,
+   "text": " Yeah.",
+   "avg_logprob": -0.3318135239357172,
+   "no_speech_prob": 0.0016312752850353718,
+   "compression_ratio": 1.4397590361445782
+  },
+  {
+   "start": 280.64,
+   "end": 282.9,
+   "text": " Okay. Can you unlock the door?",
+   "avg_logprob": -0.3318135239357172,
+   "no_speech_prob": 0.0016312752850353718,
+   "compression_ratio": 1.4397590361445782
+  },
+  {
+   "start": 284.52,
+   "end": 285.96,
+   "text": " I already did.",
+   "avg_logprob": -0.3318135239357172,
+   "no_speech_prob": 0.0016312752850353718,
+   "compression_ratio": 1.4397590361445782
+  },
+  {
+   "start": 286.9,
+   "end": 287.46,
+   "text": " Okay.",
+   "avg_logprob": -0.3318135239357172,
+   "no_speech_prob": 0.0016312752850353718,
+   "compression_ratio": 1.4397590361445782
+  },
+  {
+   "start": 287.5,
+   "end": 287.84,
+   "text": " Okay.",
+   "avg_logprob": -0.3318135239357172,
+   "no_speech_prob": 0.0016312752850353718,
+   "compression_ratio": 1.4397590361445782
+  },
+  {
+   "start": 289.8,
+   "end": 291.32,
+   "text": " Just stay on the phone with me",
+   "avg_logprob": -0.3318135239357172,
+   "no_speech_prob": 0.0016312752850353718,
+   "compression_ratio": 1.4397590361445782
+  },
+  {
+   "start": 291.32,
+   "end": 292.84,
+   "text": " until the ambulance gets there, okay?",
+   "avg_logprob": -0.3318135239357172,
+   "no_speech_prob": 0.0016312752850353718,
+   "compression_ratio": 1.4397590361445782
+  },
+  {
+   "start": 294.44,
+   "end": 295.46,
+   "text": " What kind of dog...",
+   "avg_logprob": -0.3318135239357172,
+   "no_speech_prob": 0.0016312752850353718,
+   "compression_ratio": 1.4397590361445782
+  },
+  {
+   "start": 295.48,
+   "end": 296.06,
+   "text": " What kind of dog do you have?",
+   "avg_logprob": -0.6514169573783875,
+   "no_speech_prob": 0.006462349556386471,
+   "compression_ratio": 1.3181818181818181
+  },
+  {
+   "start": 297.66,
+   "end": 297.84,
+   "text": " Apollo.",
+   "avg_logprob": -0.6514169573783875,
+   "no_speech_prob": 0.006462349556386471,
+   "compression_ratio": 1.3181818181818181
+  },
+  {
+   "start": 299.86,
+   "end": 301.04,
+   "text": " Is he mean?",
+   "avg_logprob": -0.6514169573783875,
+   "no_speech_prob": 0.006462349556386471,
+   "compression_ratio": 1.3181818181818181
+  },
+  {
+   "start": 301.90000000000003,
+   "end": 302.6,
+   "text": " Yeah.",
+   "avg_logprob": -0.6514169573783875,
+   "no_speech_prob": 0.006462349556386471,
+   "compression_ratio": 1.3181818181818181
+  },
+  {
+   "start": 303.86,
+   "end": 305.86,
+   "text": " Can you put the dog in the room?",
+   "avg_logprob": -0.6514169573783875,
+   "no_speech_prob": 0.006462349556386471,
+   "compression_ratio": 1.3181818181818181
+  },
+  {
+   "start": 306.78000000000003,
+   "end": 307.48,
+   "text": " Okay.",
+   "avg_logprob": -0.6514169573783875,
+   "no_speech_prob": 0.006462349556386471,
+   "compression_ratio": 1.3181818181818181
+  },
+  {
+   "start": 308.14000000000004,
+   "end": 308.98,
+   "text": " Come on, Apollo.",
+   "avg_logprob": -0.6514169573783875,
+   "no_speech_prob": 0.006462349556386471,
+   "compression_ratio": 1.3181818181818181
+  },
+  {
+   "start": 311.5,
+   "end": 312.7,
+   "text": " Come on.",
+   "avg_logprob": -0.6514169573783875,
+   "no_speech_prob": 0.006462349556386471,
+   "compression_ratio": 1.3181818181818181
+  },
+  {
+   "start": 320.38,
+   "end": 322.3,
+   "text": " Come on, puppy.",
+   "avg_logprob": -0.6514169573783875,
+   "no_speech_prob": 0.006462349556386471,
+   "compression_ratio": 1.3181818181818181
+  },
+  {
+   "start": 323.58000000000004,
+   "end": 324.22,
+   "text": " Come on.",
+   "avg_logprob": -0.6514169573783875,
+   "no_speech_prob": 0.006462349556386471,
+   "compression_ratio": 1.3181818181818181
+  },
+  {
+   "start": 325.48,
+   "end": 325.66,
+   "text": " Okay.",
+   "avg_logprob": -0.3763213779615319,
+   "no_speech_prob": 0.2598573863506317,
+   "compression_ratio": 1.141304347826087
+  },
+  {
+   "start": 326.26,
+   "end": 327.78,
+   "text": " I'll step over mom.",
+   "avg_logprob": -0.3763213779615319,
+   "no_speech_prob": 0.2598573863506317,
+   "compression_ratio": 1.141304347826087
+  },
+  {
+   "start": 328.74,
+   "end": 329.5,
+   "text": " Okay.",
+   "avg_logprob": -0.3763213779615319,
+   "no_speech_prob": 0.2598573863506317,
+   "compression_ratio": 1.141304347826087
+  },
+  {
+   "start": 344.58000000000004,
+   "end": 346.94,
+   "text": " Did you put the puppy up?",
+   "avg_logprob": -0.3763213779615319,
+   "no_speech_prob": 0.2598573863506317,
+   "compression_ratio": 1.141304347826087
+  },
+  {
+   "start": 347.74,
+   "end": 349.1,
+   "text": " I already did.",
+   "avg_logprob": -0.3763213779615319,
+   "no_speech_prob": 0.2598573863506317,
+   "compression_ratio": 1.141304347826087
+  },
+  {
+   "start": 349.7,
+   "end": 350.46,
+   "text": " Okay.",
+   "avg_logprob": -0.3763213779615319,
+   "no_speech_prob": 0.2598573863506317,
+   "compression_ratio": 1.141304347826087
+  },
+  {
+   "start": 351.92,
+   "end": 353.86,
+   "text": " Is she in the living room?",
+   "avg_logprob": -0.3763213779615319,
+   "no_speech_prob": 0.2598573863506317,
+   "compression_ratio": 1.141304347826087
+  },
+  {
+   "start": 356.26,
+   "end": 356.82,
+   "text": " No.",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 357.48,
+   "end": 358.64,
+   "text": " Is she in the kitchen?",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 359.74,
+   "end": 360.86,
+   "text": " And, uh...",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 362.66,
+   "end": 363.6,
+   "text": " Where's your mommy?",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 363.72,
+   "end": 364.62,
+   "text": " Where's your mommy at?",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 365.3,
+   "end": 366.26,
+   "text": " Right there.",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 367.76,
+   "end": 369.18,
+   "text": " Is she in the living room?",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 369.22,
+   "end": 370.36,
+   "text": " Is your mommy in the living room?",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 370.86,
+   "end": 371.42,
+   "text": " No.",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 372.06,
+   "end": 373.54,
+   "text": " Is your mommy in the kitchen?",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 376.38,
+   "end": 376.94,
+   "text": " Yes.",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 378.02,
+   "end": 378.58,
+   "text": " Okay.",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 379.64,
+   "end": 381.44,
+   "text": " Tell her the ambulance is coming.",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 381.66,
+   "end": 382.64,
+   "text": " Stop it, mommy.",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 383.28,
+   "end": 383.84,
+   "text": " Okay.",
+   "avg_logprob": -0.12359544965955946,
+   "no_speech_prob": 0.0028928329702466726,
+   "compression_ratio": 1.7346938775510203
+  },
+  {
+   "start": 383.86,
+   "end": 384.58,
+   "text": " Stop it.",
+   "avg_logprob": -0.13819961036954606,
+   "no_speech_prob": 0.0018329538870602846,
+   "compression_ratio": 1.3934426229508197
+  },
+  {
+   "start": 390.02,
+   "end": 392.44,
+   "text": " Tell mommy that the ambulance is coming.",
+   "avg_logprob": -0.13819961036954606,
+   "no_speech_prob": 0.0018329538870602846,
+   "compression_ratio": 1.3934426229508197
+  },
+  {
+   "start": 393.58,
+   "end": 395.92,
+   "text": " The ambulance is coming over.",
+   "avg_logprob": -0.13819961036954606,
+   "no_speech_prob": 0.0018329538870602846,
+   "compression_ratio": 1.3934426229508197
+  },
+  {
+   "start": 400.98,
+   "end": 403.2,
+   "text": " Does she still have the towel on her head?",
+   "avg_logprob": -0.13819961036954606,
+   "no_speech_prob": 0.0018329538870602846,
+   "compression_ratio": 1.3934426229508197
+  },
+  {
+   "start": 403.92,
+   "end": 404.48,
+   "text": " Yeah.",
+   "avg_logprob": -0.13819961036954606,
+   "no_speech_prob": 0.0018329538870602846,
+   "compression_ratio": 1.3934426229508197
+  },
+  {
+   "start": 405.54,
+   "end": 406.1,
+   "text": " Okay.",
+   "avg_logprob": -0.13819961036954606,
+   "no_speech_prob": 0.0018329538870602846,
+   "compression_ratio": 1.3934426229508197
+  },
+  {
+   "start": 406.82,
+   "end": 408.66,
+   "text": " Can you see the blood on the towel?",
+   "avg_logprob": -0.13819961036954606,
+   "no_speech_prob": 0.0018329538870602846,
+   "compression_ratio": 1.3934426229508197
+  },
+  {
+   "start": 411.78,
+   "end": 413.58,
+   "text": " I already did.",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 414.3,
+   "end": 415.96,
+   "text": " I know, but can you...",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 415.96,
+   "end": 417.24,
+   "text": " Is the blood on the towel?",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 419.74,
+   "end": 420.46,
+   "text": " No.",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 421.70000000000005,
+   "end": 422.42,
+   "text": " No.",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 422.76,
+   "end": 423.02,
+   "text": " No.",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 423.02,
+   "end": 423.74,
+   "text": " No.",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 425.64,
+   "end": 426.36,
+   "text": " No.",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 427.5,
+   "end": 428.22,
+   "text": " No.",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 430.42,
+   "end": 431.14,
+   "text": " No.",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 431.14,
+   "end": 431.2,
+   "text": " No.",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 431.84,
+   "end": 432.56,
+   "text": " No.",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 432.72,
+   "end": 432.76,
+   "text": " No.",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 432.98,
+   "end": 433.7,
+   "text": " No.",
+   "avg_logprob": -0.1872537476675851,
+   "no_speech_prob": 0.003924856428056955,
+   "compression_ratio": 1.4794520547945205
+  },
+  {
+   "start": 433.7,
+   "end": 434.7,
+   "text": " They're so sad.",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 446.42,
+   "end": 447.8,
+   "text": " She needs somebody else's help.",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 447.8,
+   "end": 447.8,
+   "text": "",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 447.8,
+   "end": 447.8,
+   "text": "",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 447.8,
+   "end": 450.9,
+   "text": " We need someone else's help.",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 451.2,
+   "end": 453.3,
+   "text": " You need someone else's help.",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 454.48,
+   "end": 455.12,
+   "text": " No.",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 455.12,
+   "end": 455.12,
+   "text": "",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 455.12,
+   "end": 455.12,
+   "text": "",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 455.12,
+   "end": 455.34,
+   "text": " Oh, she was born again.",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 455.34,
+   "end": 456.06,
+   "text": " We need someone to wake her up.",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 456.06,
+   "end": 456.06,
+   "text": "",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 461.24,
+   "end": 462.28,
+   "text": " You have to go.",
+   "avg_logprob": -1.564671205670646,
+   "no_speech_prob": 0.006201597861945629,
+   "compression_ratio": 1.7355371900826446
+  },
+  {
+   "start": 462.28,
+   "end": 487.78,
+   "text": " laughing? Fish. Who? Fish. Fish? Yeah. Who's that? Who's that? Is there somebody else there",
+   "avg_logprob": -0.12525811688653354,
+   "no_speech_prob": 0.408953994512558,
+   "compression_ratio": 1.338235294117647
+  },
+  {
+   "start": 487.78,
+   "end": 512.62,
+   "text": " with you? Yeah. Who? Police. Who's laughing? My mommy. Your front door is unlocked. Call",
+   "avg_logprob": -0.31415729522705077,
+   "no_speech_prob": 0.0026146064046770334,
+   "compression_ratio": 1.2547169811320755
+  },
+  {
+   "start": 512.62,
+   "end": 516.54,
+   "text": " the, call the, call the, call the ambulance.",
+   "avg_logprob": -0.31415729522705077,
+   "no_speech_prob": 0.0026146064046770334,
+   "compression_ratio": 1.2547169811320755
+  },
+  {
+   "start": 517.78,
+   "end": 547.58,
+   "text": " Police. Oh my God. Help. What? Dad? What's your daddy's name? Mom. What is it?",
+   "avg_logprob": -0.37617322376796175,
+   "no_speech_prob": 0.0024407131131738424,
+   "compression_ratio": 1.0129870129870129
+  },
+  {
+   "start": 550.7,
+   "end": 557.64,
+   "text": " What's dad's name? Paul. What's, what's your daddy's name? Okay. Baby Lance is here",
+   "avg_logprob": -0.9463755289713541,
+   "no_speech_prob": 0.003403234062716365,
+   "compression_ratio": 2.2941176470588234
+  },
+  {
+   "start": 557.64,
+   "end": 568.52,
+   "text": " now. Stay on the phone with me. Oh, no. Jee, Jee, Jee. Oh, Jee. Stay on the phone and see",
+   "avg_logprob": -0.9463755289713541,
+   "no_speech_prob": 0.003403234062716365,
+   "compression_ratio": 2.2941176470588234
+  },
+  {
+   "start": 568.52,
+   "end": 577.74,
+   "text": " if they get inside. Sorry dad, sorry. Dad gonna help me. Help. Jee. Jee. Jee. Jee. Oh,",
+   "avg_logprob": -0.9463755289713541,
+   "no_speech_prob": 0.003403234062716365,
+   "compression_ratio": 2.2941176470588234
+  },
+  {
+   "start": 577.74,
+   "end": 577.74,
+   "text": "",
+   "avg_logprob": -0.9463755289713541,
+   "no_speech_prob": 0.003403234062716365,
+   "compression_ratio": 2.2941176470588234
+  },
+  {
+   "start": 577.74,
+   "end": 577.76,
+   "text": " laughing? Help. Jee, Jee, Jee. Kill them. Help. Uh, Jee, Jee. Oh, Jee, Jee. Oh, Jee",
+   "avg_logprob": -0.9463755289713541,
+   "no_speech_prob": 0.003403234062716365,
+   "compression_ratio": 2.2941176470588234
+  },
+  {
+   "start": 580.14,
+   "end": 581.54,
+   "text": " Seven.",
+   "avg_logprob": -0.8238950729370117,
+   "no_speech_prob": 0.12671852111816406,
+   "compression_ratio": 0.9777777777777777
+  },
+  {
+   "start": 584.64,
+   "end": 586.74,
+   "text": " Are they coming inside?",
+   "avg_logprob": -0.8238950729370117,
+   "no_speech_prob": 0.12671852111816406,
+   "compression_ratio": 0.9777777777777777
+  },
+  {
+   "start": 594.3000000000001,
+   "end": 595.7,
+   "text": " Hello?",
+   "avg_logprob": -0.8238950729370117,
+   "no_speech_prob": 0.12671852111816406,
+   "compression_ratio": 0.9777777777777777
+  },
+  {
+   "start": 599.1,
+   "end": 600.5,
+   "text": " Hello?",
+   "avg_logprob": -0.8238950729370117,
+   "no_speech_prob": 0.12671852111816406,
+   "compression_ratio": 0.9777777777777777
+  },
+  {
+   "start": 620.7,
+   "end": 623.78,
+   "text": " Open the door.",
+   "avg_logprob": -0.44853309222630094,
+   "no_speech_prob": 0.00573407206684351,
+   "compression_ratio": 0.6363636363636364
+  }
+ ],
+ "mots": [
+  [
+   0.0,
+   0.34,
+   " Help.",
+   0.2304791510105133
+  ],
+  [
+   1.3,
+   2.04,
+   " 911,",
+   0.902826189994812
+  ],
+  [
+   2.34,
+   2.64,
+   " where's",
+   0.8825395405292511
+  ],
+  [
+   2.64,
+   2.74,
+   " your",
+   0.9964525699615479
+  ],
+  [
+   2.74,
+   3.12,
+   " emergency?",
+   0.9924439787864685
+  ],
+  [
+   5.5,
+   6.24,
+   " I",
+   0.9885764718055725
+  ],
+  [
+   6.24,
+   6.54,
+   " need",
+   0.9991390705108643
+  ],
+  [
+   6.54,
+   6.8,
+   " some",
+   0.9909616112709045
+  ],
+  [
+   6.8,
+   7.16,
+   " help.",
+   0.9991724491119385
+  ],
+  [
+   8.74,
+   9.48,
+   " What's",
+   0.9945022463798523
+  ],
+  [
+   9.48,
+   9.62,
+   " going",
+   0.9992668032646179
+  ],
+  [
+   9.62,
+   10.04,
+   " on?",
+   0.9978446960449219
+  ],
+  [
+   10.8,
+   11.46,
+   " Mommy",
+   0.9329706430435181
+  ],
+  [
+   11.46,
+   11.9,
+   " hurts.",
+   0.7209996581077576
+  ],
+  [
+   13.86,
+   14.6,
+   " Do",
+   0.9891393780708313
+  ],
+  [
+   14.6,
+   14.7,
+   " you",
+   0.9983318448066711
+  ],
+  [
+   14.7,
+   14.78,
+   " know",
+   0.9991381168365479
+  ],
+  [
+   14.78,
+   14.92,
+   " your",
+   0.9958248138427734
+  ],
+  [
+   14.92,
+   15.22,
+   " address?",
+   0.9995928406715393
+  ],
+  [
+   15.92,
+   16.66,
+   " Yeah.",
+   0.7709851861000061
+  ],
+  [
+   17.72,
+   18.46,
+   " What's",
+   0.9941006302833557
+  ],
+  [
+   18.46,
+   18.54,
+   " your",
+   0.9980509281158447
+  ],
+  [
+   18.54,
+   18.84,
+   " address?",
+   0.9997642636299133
+  ],
+  [
+   30.0,
+   30.72,
+   " Your",
+   0.5608003735542297
+  ],
+  [
+   30.72,
+   31.04,
+   " arm",
+   0.9972853660583496
+  ],
+  [
+   31.04,
+   31.36,
+   " hurts?",
+   0.9741820693016052
+  ],
+  [
+   31.98,
+   32.72,
+   " Yeah.",
+   0.7872782945632935
+  ],
+  [
+   33.3,
+   34.04,
+   " No.",
+   0.23347969353199005
+  ],
+  [
+   34.26,
+   34.48,
+   " What",
+   0.09732870012521744
+  ],
+  [
+   34.48,
+   34.56,
+   " happened?",
+   0.9736856818199158
+  ],
+  [
+   37.3,
+   38.04,
+   " Okay,",
+   0.9010016918182373
+  ],
+  [
+   38.1,
+   38.26,
+   " what",
+   0.9990401864051819
+  ],
+  [
+   38.26,
+   38.66,
+   " happened?",
+   0.9965060949325562
+  ],
+  [
+   42.02,
+   42.76,
+   " Hello?",
+   0.9875575304031372
+  ],
+  [
+   48.6,
+   49.34,
+   " Hello,",
+   0.9761691689491272
+  ],
+  [
+   49.5,
+   49.72,
+   " what",
+   0.9992327690124512
+  ],
+  [
+   49.72,
+   50.22,
+   " happened?",
+   0.9999575614929199
+  ],
+  [
+   51.86,
+   52.6,
+   " Mommy",
+   0.9801968336105347
+  ],
+  [
+   52.6,
+   52.9,
+   " got",
+   0.9994730353355408
+  ],
+  [
+   52.9,
+   53.48,
+   " hurt.",
+   0.9998317956924438
+  ],
+  [
+   54.370000000000005,
+   54.74,
+   " How",
+   0.9969030022621155
+  ],
+  [
+   54.74,
+   54.92,
+   " did",
+   0.9996936321258545
+  ],
+  [
+   54.92,
+   55.08,
+   " she",
+   0.9924167394638062
+  ],
+  [
+   55.08,
+   55.3,
+   " get",
+   0.9998946189880371
+  ],
+  [
+   55.3,
+   55.62,
+   " hurt?",
+   0.9999558925628662
+  ],
+  [
+   57.38,
+   58.12,
+   " The",
+   0.5705662965774536
+  ],
+  [
+   58.12,
+   58.54,
+   " thing",
+   0.24534575641155243
+  ],
+  [
+   58.54,
+   58.9,
+   " got",
+   0.9461238980293274
+  ],
+  [
+   58.9,
+   59.14,
+   " me.",
+   0.3687918186187744
+  ],
+  [
+   60.26,
+   61.0,
+   " Mommy",
+   0.0008223679033108056
+  ],
+  [
+   61.0,
+   61.52,
+   " fell",
+   0.5055608749389648
+  ],
+  [
+   61.52,
+   62.12,
+   " down.",
+   0.995989978313446
+  ],
+  [
+   63.410000000000004,
+   63.78,
+   " She",
+   0.9378812909126282
+  ],
+  [
+   63.78,
+   64.18,
+   " fell?",
+   0.9978653788566589
+  ],
+  [
+   64.72,
+   65.46,
+   " Yeah.",
+   0.9696276783943176
+  ],
+  [
+   66.66000000000001,
+   67.4,
+   " Where'd",
+   0.9193838834762573
+  ],
+  [
+   67.4,
+   67.44,
+   " she",
+   0.9988065958023071
+  ],
+  [
+   67.44,
+   67.76,
+   " fall",
+   0.9994099140167236
+  ],
+  [
+   67.76,
+   68.06,
+   " at?",
+   0.9985010623931885
+  ],
+  [
+   68.76,
+   69.5,
+   " Right",
+   0.9820027351379395
+  ],
+  [
+   69.5,
+   70.28,
+   " here.",
+   0.9989277720451355
+  ],
+  [
+   73.56,
+   74.3,
+   " Can",
+   0.9798356294631958
+  ],
+  [
+   74.3,
+   74.52,
+   " I",
+   0.9996404647827148
+  ],
+  [
+   74.52,
+   74.76,
+   " talk",
+   0.9997914433479309
+  ],
+  [
+   74.76,
+   75.0,
+   " to",
+   0.9991647005081177
+  ],
+  [
+   75.0,
+   75.18,
+   " her?",
+   0.9994901418685913
+  ],
+  [
+   75.76,
+   76.5,
+   " Yeah.",
+   0.9809918999671936
+  ],
+  [
+   78.96000000000001,
+   79.7,
+   " Yeah.",
+   0.010263628326356411
+  ],
+  [
+   86.64000000000001,
+   87.38000000000001,
+   " Ma",
+   0.7889643907546997
+  ],
+  [
+   87.38000000000001,
+   88.12,
+   "'am,",
+   0.9998894929885864
+  ],
+  [
+   88.14,
+   88.34,
+   " what's",
+   0.9997465312480927
+  ],
+  [
+   88.34,
+   88.48,
+   " going",
+   0.9999715089797974
+  ],
+  [
+   88.48,
+   88.8,
+   " on?",
+   0.9999696016311646
+  ],
+  [
+   90.0,
+   90.08,
+   " She's",
+   0.13915009793709032
+  ],
+  [
+   90.08,
+   90.08,
+   " like,",
+   0.01399984210729599
+  ],
+  [
+   90.08,
+   90.08,
+   " uh,",
+   0.002292791148647666
+  ],
+  [
+   90.28,
+   90.96,
+   " okay,",
+   0.024598266929388046
+  ],
+  [
+   91.6,
+   93.8,
+   " in",
+   0.00015657214680686593
+  ],
+  [
+   93.8,
+   97.74,
+   " a",
+   0.16536374390125275
+  ],
+  [
+   97.74,
+   101.14,
+   " good",
+   0.0032838191837072372
+  ],
+  [
+   101.14,
+   101.14,
+   " way.",
+   0.2982389032840729
+  ],
+  [
+   101.14,
+   102.8,
+   " You",
+   0.0035690320655703545
+  ],
+  [
+   102.8,
+   102.98,
+   " know",
+   0.19361524283885956
+  ],
+  [
+   102.98,
+   103.5,
+   " just",
+   0.0011077361414209008
+  ],
+  [
+   103.5,
+   103.5,
+   " like",
+   0.10807432234287262
+  ],
+  [
+   103.5,
+   103.5,
+   " to",
+   0.010060068219900131
+  ],
+  [
+   103.5,
+   103.5,
+   " go",
+   0.03160746023058891
+  ],
+  [
+   103.5,
+   103.5,
+   " head",
+   0.0003980737819802016
+  ],
+  [
+   103.5,
+   103.5,
+   " over",
+   0.09764561057090759
+  ],
+  [
+   103.5,
+   103.5,
+   " and",
+   0.04407448321580887
+  ],
+  [
+   103.5,
+   103.5,
+   " aşk",
+   5.0503427928561e-07
+  ],
+  [
+   103.5,
+   106.54,
+   " it?",
+   0.012886435724794865
+  ],
+  [
+   107.92,
+   107.96,
+   " When",
+   0.004675921518355608
+  ],
+  [
+   107.96,
+   108.32,
+   " I",
+   0.2454192340373993
+  ],
+  [
+   108.32,
+   108.8,
+   " say",
+   0.027151869609951973
+  ],
+  [
+   108.8,
+   110.08,
+   " your",
+   0.0041241832077503204
+  ],
+  [
+   110.08,
+   111.16,
+   " mom",
+   0.03558362275362015
+  ],
+  [
+   111.16,
+   111.16,
+   " like",
+   0.00533792981877923
+  ],
+  [
+   111.16,
+   111.16,
+   " that.",
+   0.0769328624010086
+  ],
+  [
+   111.32,
+   112.68,
+   " You",
+   0.06189033016562462
+  ],
+  [
+   112.68,
+   113.04,
+   " areツ",
+   0.0067074197474426
+  ],
+  [
+   113.04,
+   115.06,
+   " You",
+   0.03015776164829731
+  ],
+  [
+   115.06,
+   115.18,
+   " are",
+   0.3223194181919098
+  ],
+  [
+   115.18,
+   115.48,
+   " when?",
+   0.0017870793817564845
+  ],
+  [
+   119.70000000000002,
+   120.4,
+   " Hello?",
+   0.9098488688468933
+  ],
+  [
+   123.48000000000002,
+   124.18,
+   " Hello?",
+   0.9550427794456482
+  ],
+  [
+   124.88,
+   125.58,
+   " I'm",
+   0.737202376127243
+  ],
+  [
+   125.58,
+   125.84,
+   " being",
+   0.9680898785591125
+  ],
+  [
+   125.84,
+   126.52,
+   " healthier.",
+   0.9432973265647888
+  ],
+  [
+   127.88000000000002,
+   128.58,
+   " Okay.",
+   0.9827637672424316
+  ],
+  [
+   128.82,
+   129.52,
+   " Sweetie,",
+   0.9634664356708527
+  ],
+  [
+   129.52,
+   129.62,
+   " are",
+   0.9998407363891602
+  ],
+  [
+   129.62,
+   129.7,
+   " you",
+   0.9999822378158569
+  ],
+  [
+   129.7,
+   129.84,
+   " on",
+   0.9998940229415894
+  ],
+  [
+   129.84,
+   129.9,
+   " the",
+   0.9999707937240601
+  ],
+  [
+   129.9,
+   130.18,
+   " phone?",
+   0.9999505281448364
+  ],
+  [
+   130.84,
+   131.54,
+   " Yes.",
+   0.7003254890441895
+  ],
+  [
+   132.52,
+   133.22,
+   " Okay.",
+   0.9958372116088867
+  ],
+  [
+   133.3,
+   133.42,
+   " How",
+   0.9928529858589172
+  ],
+  [
+   133.42,
+   133.66,
+   " old",
+   0.999915599822998
+  ],
+  [
+   133.66,
+   133.76,
+   " are",
+   0.9999382495880127
+  ],
+  [
+   133.76,
+   133.94,
+   " you?",
+   0.99997878074646
+  ],
+  [
+   135.70000000000002,
+   136.4,
+   " Seven.",
+   0.9521127939224243
+  ],
+  [
+   137.98000000000002,
+   138.68,
+   " What's",
+   0.9919357299804688
+  ],
+  [
+   138.68,
+   138.74,
+   " your",
+   0.9998582601547241
+  ],
+  [
+   138.74,
+   139.02,
+   " name?",
+   0.9999151229858398
+  ],
+  [
+   141.74,
+   142.44,
+   " Okay.",
+   0.9847988486289978
+  ],
+  [
+   142.52,
+   142.9,
+   " Is",
+   0.9484087228775024
+  ],
+  [
+   142.9,
+   143.22,
+   " Mommy",
+   0.6470717787742615
+  ],
+  [
+   143.22,
+   143.64,
+   " bleeding?",
+   0.9997923970222473
+  ],
+  [
+   144.44,
+   145.14,
+   " Yes.",
+   0.5151255130767822
+  ],
+  [
+   146.11999999999998,
+   146.7,
+   " Where's",
+   0.7755811214447021
+  ],
+  [
+   146.7,
+   146.78,
+   " she",
+   0.9971363544464111
+  ],
+  [
+   146.78,
+   147.08,
+   " bleeding",
+   0.9960635304450989
+  ],
+  [
+   147.08,
+   147.36,
+   " at?",
+   0.9892123937606812
+  ],
+  [
+   149.32,
+   149.9,
+   " Right",
+   0.9117093086242676
+  ],
+  [
+   149.9,
+   150.3,
+   " there",
+   0.9803328514099121
+  ],
+  [
+   150.3,
+   150.68,
+   " next",
+   0.9324448704719543
+  ],
+  [
+   150.68,
+   151.32,
+   " to",
+   0.994411289691925
+  ],
+  [
+   151.32,
+   151.46,
+   " the",
+   0.973139762878418
+  ],
+  [
+   151.46,
+   152.18,
+   " window.",
+   0.9986231327056885
+  ],
+  [
+   153.72,
+   154.3,
+   " Is",
+   0.9978783130645752
+  ],
+  [
+   154.3,
+   154.52,
+   " she",
+   0.9997127652168274
+  ],
+  [
+   154.52,
+   154.78,
+   " bleeding",
+   0.9995352029800415
+  ],
+  [
+   154.78,
+   154.98,
+   " on",
+   0.9995772242546082
+  ],
+  [
+   154.98,
+   155.08,
+   " her",
+   0.9997678399085999
+  ],
+  [
+   155.08,
+   155.4,
+   " head?",
+   0.9998308420181274
+  ],
+  [
+   156.42,
+   157.0,
+   " Yes.",
+   0.16775038838386536
+  ],
+  [
+   158.82,
+   159.4,
+   " What'd",
+   0.8734178245067596
+  ],
+  [
+   159.4,
+   159.5,
+   " she",
+   0.9927892088890076
+  ],
+  [
+   159.5,
+   159.76,
+   " fall",
+   0.9996507167816162
+  ],
+  [
+   159.76,
+   160.12,
+   " on?",
+   0.9997864365577698
+  ],
+  [
+   162.08,
+   162.66,
+   " Next",
+   0.7819961309432983
+  ],
+  [
+   162.66,
+   163.22,
+   " to",
+   0.9999046325683594
+  ],
+  [
+   163.22,
+   163.34,
+   " the",
+   0.9998897314071655
+  ],
+  [
+   163.34,
+   163.76,
+   " dog.",
+   0.9994077682495117
+  ],
+  [
+   164.84,
+   165.42,
+   " Did",
+   0.9891295433044434
+  ],
+  [
+   165.42,
+   165.56,
+   " she",
+   0.9998273253440857
+  ],
+  [
+   165.56,
+   165.92,
+   " trip",
+   0.9992668032646179
+  ],
+  [
+   165.92,
+   166.16,
+   " over",
+   0.9996856451034546
+  ],
+  [
+   166.16,
+   166.34,
+   " the",
+   0.9996495246887207
+  ],
+  [
+   166.34,
+   166.66,
+   " dog?",
+   0.9998749494552612
+  ],
+  [
+   167.98,
+   168.56,
+   " Yes.",
+   0.47358793020248413
+  ],
+  [
+   170.0,
+   170.58,
+   " Okay.",
+   0.9306881427764893
+  ],
+  [
+   170.68,
+   171.26,
+   " Can",
+   0.9887568354606628
+  ],
+  [
+   171.26,
+   171.44,
+   " you",
+   0.9999618530273438
+  ],
+  [
+   171.44,
+   171.64,
+   " stay",
+   0.9886330962181091
+  ],
+  [
+   171.64,
+   171.86,
+   " on",
+   0.9997822642326355
+  ],
+  [
+   171.86,
+   171.96,
+   " the",
+   0.9999641180038452
+  ],
+  [
+   171.96,
+   172.22,
+   " phone",
+   0.9997257590293884
+  ],
+  [
+   172.22,
+   172.4,
+   " with",
+   0.999466598033905
+  ],
+  [
+   172.4,
+   172.6,
+   " me",
+   0.999729335308075
+  ],
+  [
+   172.6,
+   172.74,
+   " and",
+   0.998298704624176
+  ],
+  [
+   172.74,
+   172.9,
+   " get",
+   0.9969977140426636
+  ],
+  [
+   172.9,
+   173.1,
+   " Mommy",
+   0.8125393986701965
+  ],
+  [
+   173.1,
+   173.28,
+   " a",
+   0.9995703101158142
+  ],
+  [
+   173.28,
+   173.54,
+   " towel?",
+   0.9998101592063904
+  ],
+  [
+   179.57999999999998,
+   180.78,
+   " Yes.",
+   0.0002833368198480457
+  ],
+  [
+   191.04000000000002,
+   192.24,
+   " Mom,",
+   0.000940789352171123
+  ],
+  [
+   192.24,
+   193.44,
+   " I'm",
+   0.20359235629439354
+  ],
+  [
+   193.44,
+   193.44,
+   " wrong.",
+   0.0007040041964501143
+  ],
+  [
+   195.04000000000002,
+   196.24,
+   " VItal",
+   0.22796652813667606
+  ],
+  [
+   196.24,
+   197.02,
+   " Moreover.",
+   4.570025339489803e-06
+  ],
+  [
+   197.06,
+   197.06,
+   " Yes",
+   0.07408028095960617
+  ],
+  [
+   197.06,
+   200.38,
+   ".고",
+   0.30954433035998363
+  ],
+  [
+   200.38,
+   200.58,
+   " you",
+   0.6391064524650574
+  ],
+  [
+   200.58,
+   200.92,
+   " were",
+   0.009380485862493515
+  ],
+  [
+   200.92,
+   201.22,
+   " once",
+   0.0005794084281660616
+  ],
+  [
+   201.22,
+   201.34,
+   " a",
+   0.1691480576992035
+  ],
+  [
+   201.34,
+   201.44,
+   " child,",
+   0.04389767348766327
+  ],
+  [
+   201.44,
+   201.44,
+   " you",
+   0.21263182163238525
+  ],
+  [
+   201.44,
+   201.44,
+   " could",
+   0.07087097316980362
+  ],
+  [
+   201.44,
+   201.44,
+   " all",
+   0.0022760573774576187
+  ],
+  [
+   201.44,
+   201.44,
+   " of",
+   0.03065827302634716
+  ],
+  [
+   201.44,
+   201.44,
+   " the",
+   0.09059981256723404
+  ],
+  [
+   201.44,
+   201.92,
+   " settings",
+   0.0002300568448845297
+  ],
+  [
+   201.92,
+   201.92,
+   " in",
+   0.06224783882498741
+  ],
+  [
+   201.92,
+   201.92,
+   " that",
+   0.018898889422416687
+  ],
+  [
+   201.92,
+   201.92,
+   " name",
+   0.001725494279526174
+  ],
+  [
+   201.92,
+   202.04,
+   " is",
+   0.013936900533735752
+  ],
+  [
+   202.04,
+   203.36,
+   " to",
+   0.012931570410728455
+  ],
+  [
+   203.36,
+   203.96,
+   " appear",
+   0.0005957391113042831
+  ],
+  [
+   203.96,
+   203.96,
+   " as",
+   0.071864552795887
+  ],
+  [
+   203.96,
+   203.96,
+   " монo,",
+   0.01640327132929542
+  ],
+  [
+   203.96,
+   203.96,
+   " nally",
+   0.0005954311309324112
+  ],
+  [
+   203.96,
+   204.38,
+   " and",
+   0.11428403854370117
+  ],
+  [
+   204.38,
+   205.46,
+   " nurna",
+   0.00620947217491145
+  ],
+  [
+   205.46,
+   205.46,
+   ".mondney",
+   0.0693864261871795
+  ],
+  [
+   205.46,
+   205.46,
+   ".com.",
+   0.26572589576244354
+  ],
+  [
+   206.04000000000002,
+   206.52,
+   " Okay.",
+   0.8297455310821533
+  ],
+  [
+   206.9,
+   207.38,
+   " Is",
+   0.9810600876808167
+  ],
+  [
+   207.38,
+   207.56,
+   " it",
+   0.9994114637374878
+  ],
+  [
+   207.56,
+   207.7,
+   " just",
+   0.999614953994751
+  ],
+  [
+   207.7,
+   207.88,
+   " you",
+   0.9999202489852905
+  ],
+  [
+   207.88,
+   207.98,
+   " and",
+   0.9971945285797119
+  ],
+  [
+   207.98,
+   208.22,
+   " mommy",
+   0.3660888969898224
+  ],
+  [
+   208.22,
+   208.44,
+   " there?",
+   0.9995521903038025
+  ],
+  [
+   209.72,
+   210.2,
+   " Yeah.",
+   0.670731782913208
+  ],
+  [
+   213.44,
+   213.92,
+   " Is",
+   0.9786441922187805
+  ],
+  [
+   213.92,
+   214.2,
+   " she",
+   0.999809205532074
+  ],
+  [
+   214.2,
+   214.48,
+   " bleeding",
+   0.999220609664917
+  ],
+  [
+   214.48,
+   214.8,
+   " anywhere",
+   0.999247670173645
+  ],
+  [
+   214.8,
+   215.32,
+   " else?",
+   0.999868631362915
+  ],
+  [
+   216.08,
+   216.56,
+   " Yeah.",
+   0.7584999799728394
+  ],
+  [
+   220.4,
+   220.88,
+   " You're",
+   0.7980344593524933
+  ],
+  [
+   220.88,
+   221.12,
+   " at...",
+   0.7877887785434723
+  ],
+  [
+   224.20000000000002,
+   224.68,
+   " You're",
+   0.8518710136413574
+  ],
+  [
+   224.68,
+   224.9,
+   " at...",
+   0.999544233083725
+  ],
+  [
+   227.72,
+   228.2,
+   " Yeah.",
+   0.8139594197273254
+  ],
+  [
+   230.36,
+   230.84,
+   " Okay.",
+   0.9551219940185547
+  ],
+  [
+   230.92,
+   231.38,
+   " Okay.",
+   0.06720642745494843
+  ],
+  [
+   232.48000000000002,
+   232.96,
+   " Stay",
+   0.9912081956863403
+  ],
+  [
+   232.96,
+   233.18,
+   " on",
+   0.9999896287918091
+  ],
+  [
+   233.18,
+   233.26,
+   " the",
+   0.9999918937683105
+  ],
+  [
+   233.26,
+   233.46,
+   " phone",
+   0.9996681213378906
+  ],
+  [
+   233.46,
+   233.62,
+   " with",
+   0.9999698400497437
+  ],
+  [
+   233.62,
+   233.76,
+   " me,",
+   0.9999954700469971
+  ],
+  [
+   233.78,
+   233.96,
+   " okay?",
+   0.9999426603317261
+  ],
+  [
+   238.32,
+   239.16,
+   " Do",
+   0.4761402904987335
+  ],
+  [
+   239.16,
+   239.48,
+   " you",
+   0.9978048205375671
+  ],
+  [
+   239.48,
+   239.56,
+   " know",
+   0.9970730543136597
+  ],
+  [
+   239.56,
+   239.7,
+   " how",
+   0.9959359169006348
+  ],
+  [
+   239.7,
+   239.88,
+   " old",
+   0.9979653358459473
+  ],
+  [
+   239.88,
+   240.02,
+   " your",
+   0.9898563623428345
+  ],
+  [
+   240.02,
+   240.2,
+   " mommy",
+   0.9143893718719482
+  ],
+  [
+   240.2,
+   240.44,
+   " is?",
+   0.9974281191825867
+  ],
+  [
+   241.64,
+   242.48,
+   " That's",
+   0.5124332569539547
+  ],
+  [
+   242.48,
+   242.6,
+   " his",
+   0.5287060737609863
+  ],
+  [
+   242.6,
+   243.0,
+   " mom.",
+   0.889685332775116
+  ],
+  [
+   250.42,
+   251.26,
+   " Can",
+   0.8361455798149109
+  ],
+  [
+   251.26,
+   252.1,
+   " you",
+   0.9988604784011841
+  ],
+  [
+   252.1,
+   255.2,
+   " hear",
+   0.9992955923080444
+  ],
+  [
+   255.2,
+   255.36,
+   " me?",
+   0.9990642666816711
+  ],
+  [
+   255.78,
+   256.44,
+   " Yeah.",
+   0.9411311745643616
+  ],
+  [
+   257.56,
+   257.98,
+   " Is",
+   0.8996769785881042
+  ],
+  [
+   257.98,
+   258.22,
+   " she",
+   0.9983673691749573
+  ],
+  [
+   258.22,
+   258.54,
+   " bleeding",
+   0.9973174929618835
+  ],
+  [
+   258.54,
+   258.84,
+   " anywhere",
+   0.997489333152771
+  ],
+  [
+   258.84,
+   259.3,
+   " else?",
+   0.9997143149375916
+  ],
+  [
+   260.82000000000005,
+   261.66,
+   " Her",
+   0.5803696513175964
+  ],
+  [
+   261.66,
+   262.28,
+   " head's",
+   0.6885251402854919
+  ],
+  [
+   262.28,
+   262.96,
+   " right",
+   0.9994731545448303
+  ],
+  [
+   262.96,
+   263.5,
+   " here.",
+   0.997021496295929
+  ],
+  [
+   265.48,
+   265.8,
+   " Where's",
+   0.554420605301857
+  ],
+  [
+   265.8,
+   265.94,
+   " right",
+   0.9734036922454834
+  ],
+  [
+   265.94,
+   266.24,
+   " here?",
+   0.9935785531997681
+  ],
+  [
+   266.28,
+   266.42,
+   " On",
+   0.9857666492462158
+  ],
+  [
+   266.42,
+   266.54,
+   " her",
+   0.9885862469673157
+  ],
+  [
+   266.54,
+   266.76,
+   " head",
+   0.9994694590568542
+  ],
+  [
+   266.76,
+   266.92,
+   " and",
+   0.9564169645309448
+  ],
+  [
+   266.92,
+   267.12,
+   " where?",
+   0.9990276098251343
+  ],
+  [
+   273.22,
+   273.78,
+   " Yeah.",
+   0.4930430054664612
+  ],
+  [
+   274.8,
+   275.36,
+   " She's",
+   0.9454789459705353
+  ],
+  [
+   275.36,
+   275.92,
+   " bleeding",
+   0.009113266132771969
+  ],
+  [
+   275.92,
+   276.36,
+   " now.",
+   0.996075451374054
+  ],
+  [
+   277.34,
+   277.9,
+   " Just",
+   0.9792399406433105
+  ],
+  [
+   277.9,
+   278.14,
+   " on",
+   0.9998113512992859
+  ],
+  [
+   278.14,
+   278.28,
+   " her",
+   0.9998527765274048
+  ],
+  [
+   278.28,
+   278.58,
+   " head?",
+   0.9999431371688843
+  ],
+  [
+   279.2,
+   279.76,
+   " Yeah.",
+   0.9241818189620972
+  ],
+  [
+   280.64,
+   281.2,
+   " Okay.",
+   0.9514586925506592
+  ],
+  [
+   281.34,
+   281.9,
+   " Can",
+   0.991859495639801
+  ],
+  [
+   281.9,
+   282.1,
+   " you",
+   0.9999710321426392
+  ],
+  [
+   282.1,
+   282.34,
+   " unlock",
+   0.9993441700935364
+  ],
+  [
+   282.34,
+   282.62,
+   " the",
+   0.999843955039978
+  ],
+  [
+   282.62,
+   282.9,
+   " door?",
+   0.9998587369918823
+  ],
+  [
+   284.52,
+   285.08,
+   " I",
+   0.9702863693237305
+  ],
+  [
+   285.08,
+   285.46,
+   " already",
+   0.9988729357719421
+  ],
+  [
+   285.46,
+   285.96,
+   " did.",
+   0.9965290427207947
+  ],
+  [
+   286.9,
+   287.46,
+   " Okay.",
+   0.9439736008644104
+  ],
+  [
+   287.5,
+   287.84,
+   " Okay.",
+   0.0548352487385273
+  ],
+  [
+   289.8,
+   290.36,
+   " Just",
+   0.9911541938781738
+  ],
+  [
+   290.36,
+   290.62,
+   " stay",
+   0.9997981190681458
+  ],
+  [
+   290.62,
+   290.74,
+   " on",
+   0.9999791383743286
+  ],
+  [
+   290.74,
+   290.84,
+   " the",
+   0.9999889135360718
+  ],
+  [
+   290.84,
+   291.02,
+   " phone",
+   0.9999494552612305
+  ],
+  [
+   291.02,
+   291.18,
+   " with",
+   0.999656081199646
+  ],
+  [
+   291.18,
+   291.32,
+   " me",
+   0.9999560117721558
+  ],
+  [
+   291.32,
+   291.52,
+   " until",
+   0.9997362494468689
+  ],
+  [
+   291.52,
+   291.66,
+   " the",
+   0.9999790191650391
+  ],
+  [
+   291.66,
+   292.04,
+   " ambulance",
+   0.9999709129333496
+  ],
+  [
+   292.04,
+   292.36,
+   " gets",
+   0.9999428987503052
+  ],
+  [
+   292.36,
+   292.62,
+   " there,",
+   0.9998745918273926
+  ],
+  [
+   292.66,
+   292.84,
+   " okay?",
+   0.9999105930328369
+  ],
+  [
+   294.44,
+   295.0,
+   " What",
+   0.5428345799446106
+  ],
+  [
+   295.0,
+   295.16,
+   " kind",
+   0.9994146823883057
+  ],
+  [
+   295.16,
+   295.32,
+   " of",
+   0.9998737573623657
+  ],
+  [
+   295.32,
+   295.46,
+   " dog...",
+   0.2751251980662346
+  ],
+  [
+   295.48,
+   295.48,
+   " What",
+   0.08604348450899124
+  ],
+  [
+   295.48,
+   295.48,
+   " kind",
+   0.2605506479740143
+  ],
+  [
+   295.48,
+   295.48,
+   " of",
+   0.9957101345062256
+  ],
+  [
+   295.48,
+   295.48,
+   " dog",
+   0.9706224203109741
+  ],
+  [
+   295.48,
+   295.68,
+   " do",
+   0.9819729328155518
+  ],
+  [
+   295.68,
+   295.8,
+   " you",
+   0.9958219528198242
+  ],
+  [
+   295.8,
+   296.06,
+   " have?",
+   0.992752194404602
+  ],
+  [
+   297.48999999999995,
+   297.84,
+   " Apollo.",
+   0.7387402653694153
+  ],
+  [
+   299.86,
+   300.56,
+   " Is",
+   0.9313181638717651
+  ],
+  [
+   300.56,
+   300.7,
+   " he",
+   0.997269332408905
+  ],
+  [
+   300.7,
+   301.04,
+   " mean?",
+   0.9939985275268555
+  ],
+  [
+   301.90000000000003,
+   302.6,
+   " Yeah.",
+   0.43851757049560547
+  ],
+  [
+   303.86,
+   304.56,
+   " Can",
+   0.9824657440185547
+  ],
+  [
+   304.56,
+   304.72,
+   " you",
+   0.9990587830543518
+  ],
+  [
+   304.72,
+   304.86,
+   " put",
+   0.9987726807594299
+  ],
+  [
+   304.86,
+   305.04,
+   " the",
+   0.9969167709350586
+  ],
+  [
+   305.04,
+   305.28,
+   " dog",
+   0.9987289309501648
+  ],
+  [
+   305.28,
+   305.44,
+   " in",
+   0.9979720711708069
+  ],
+  [
+   305.44,
+   305.52,
+   " the",
+   0.9972335696220398
+  ],
+  [
+   305.52,
+   305.86,
+   " room?",
+   0.9991017580032349
+  ],
+  [
+   306.78000000000003,
+   307.48,
+   " Okay.",
+   0.6137152910232544
+  ],
+  [
+   307.92999999999995,
+   308.28,
+   " Come",
+   0.9581303000450134
+  ],
+  [
+   308.28,
+   308.62,
+   " on,",
+   0.9946470856666565
+  ],
+  [
+   308.62,
+   308.98,
+   " Apollo.",
+   0.9847686290740967
+  ],
+  [
+   311.5,
+   312.2,
+   " Come",
+   0.8729327917098999
+  ],
+  [
+   312.2,
+   312.7,
+   " on.",
+   0.9676449298858643
+  ],
+  [
+   320.38,
+   321.08,
+   " Come",
+   0.9154790639877319
+  ],
+  [
+   321.08,
+   321.78,
+   " on,",
+   0.9358384609222412
+  ],
+  [
+   321.96,
+   322.3,
+   " puppy.",
+   0.8479779362678528
+  ],
+  [
+   323.25,
+   323.6,
+   " Come",
+   0.9898459911346436
+  ],
+  [
+   323.6,
+   324.22,
+   " on.",
+   0.9972553849220276
+  ],
+  [
+   325.48,
+   325.66,
+   " Okay.",
+   0.0837225615978241
+  ],
+  [
+   326.26,
+   326.64,
+   " I'll",
+   0.37110085785388947
+  ],
+  [
+   326.64,
+   326.94,
+   " step",
+   0.9840393662452698
+  ],
+  [
+   326.94,
+   327.44,
+   " over",
+   0.9678550958633423
+  ],
+  [
+   327.44,
+   327.78,
+   " mom.",
+   0.4417230188846588
+  ],
+  [
+   328.74,
+   329.5,
+   " Okay.",
+   0.3958686292171478
+  ],
+  [
+   344.58000000000004,
+   345.34000000000003,
+   " Did",
+   0.6246019005775452
+  ],
+  [
+   345.34000000000003,
+   346.1,
+   " you",
+   0.9989259839057922
+  ],
+  [
+   346.1,
+   346.3,
+   " put",
+   0.9917927384376526
+  ],
+  [
+   346.3,
+   346.38,
+   " the",
+   0.9989666938781738
+  ],
+  [
+   346.38,
+   346.7,
+   " puppy",
+   0.9990015625953674
+  ],
+  [
+   346.7,
+   346.94,
+   " up?",
+   0.999218225479126
+  ],
+  [
+   347.74,
+   348.34,
+   " I",
+   0.9205932021141052
+  ],
+  [
+   348.34,
+   348.72,
+   " already",
+   0.9913449287414551
+  ],
+  [
+   348.72,
+   349.1,
+   " did.",
+   0.9973915815353394
+  ],
+  [
+   349.7,
+   350.46,
+   " Okay.",
+   0.978346586227417
+  ],
+  [
+   351.92,
+   352.68,
+   " Is",
+   0.9211068153381348
+  ],
+  [
+   352.68,
+   352.96,
+   " she",
+   0.9994122982025146
+  ],
+  [
+   352.96,
+   353.1,
+   " in",
+   0.9994757771492004
+  ],
+  [
+   353.1,
+   353.2,
+   " the",
+   0.9991887211799622
+  ],
+  [
+   353.2,
+   353.5,
+   " living",
+   0.9997292160987854
+  ],
+  [
+   353.5,
+   353.86,
+   " room?",
+   0.9997984766960144
+  ],
+  [
+   356.26,
+   356.82,
+   " No.",
+   0.3955018222332001
+  ],
+  [
+   357.48,
+   358.04,
+   " Is",
+   0.777380108833313
+  ],
+  [
+   358.04,
+   358.2,
+   " she",
+   0.9065465331077576
+  ],
+  [
+   358.2,
+   358.36,
+   " in",
+   0.9964535236358643
+  ],
+  [
+   358.36,
+   358.38,
+   " the",
+   0.9991195797920227
+  ],
+  [
+   358.38,
+   358.64,
+   " kitchen?",
+   0.9953383207321167
+  ],
+  [
+   359.74,
+   360.3,
+   " And,",
+   0.24563784897327423
+  ],
+  [
+   360.3,
+   360.86,
+   " uh...",
+   0.8309330344200134
+  ],
+  [
+   362.66,
+   363.22,
+   " Where's",
+   0.968673974275589
+  ],
+  [
+   363.22,
+   363.22,
+   " your",
+   0.9996482133865356
+  ],
+  [
+   363.22,
+   363.6,
+   " mommy?",
+   0.9857912063598633
+  ],
+  [
+   363.72,
+   364.08,
+   " Where's",
+   0.9876544773578644
+  ],
+  [
+   364.08,
+   364.12,
+   " your",
+   0.9997565150260925
+  ],
+  [
+   364.12,
+   364.4,
+   " mommy",
+   0.9998313188552856
+  ],
+  [
+   364.4,
+   364.62,
+   " at?",
+   0.9982752799987793
+  ],
+  [
+   365.3,
+   365.86,
+   " Right",
+   0.9720045328140259
+  ],
+  [
+   365.86,
+   366.26,
+   " there.",
+   0.9995555281639099
+  ],
+  [
+   367.76,
+   368.32,
+   " Is",
+   0.9973108768463135
+  ],
+  [
+   368.32,
+   368.5,
+   " she",
+   0.9998939037322998
+  ],
+  [
+   368.5,
+   368.6,
+   " in",
+   0.9998844861984253
+  ],
+  [
+   368.6,
+   368.68,
+   " the",
+   0.9999701976776123
+  ],
+  [
+   368.68,
+   368.9,
+   " living",
+   0.9999172687530518
+  ],
+  [
+   368.9,
+   369.18,
+   " room?",
+   0.9999203681945801
+  ],
+  [
+   369.22,
+   369.36,
+   " Is",
+   0.9980816841125488
+  ],
+  [
+   369.36,
+   369.44,
+   " your",
+   0.9991939663887024
+  ],
+  [
+   369.44,
+   369.68,
+   " mommy",
+   0.9996660947799683
+  ],
+  [
+   369.68,
+   369.84,
+   " in",
+   0.9998877048492432
+  ],
+  [
+   369.84,
+   369.9,
+   " the",
+   0.9999735355377197
+  ],
+  [
+   369.9,
+   370.08,
+   " living",
+   0.9998860359191895
+  ],
+  [
+   370.08,
+   370.36,
+   " room?",
+   0.9999831914901733
+  ],
+  [
+   370.86,
+   371.42,
+   " No.",
+   0.9939665794372559
+  ],
+  [
+   372.06,
+   372.62,
+   " Is",
+   0.996483564376831
+  ],
+  [
+   372.62,
+   372.82,
+   " your",
+   0.9985359907150269
+  ],
+  [
+   372.82,
+   373.08,
+   " mommy",
+   0.9998494386672974
+  ],
+  [
+   373.08,
+   373.22,
+   " in",
+   0.999923586845398
+  ],
+  [
+   373.22,
+   373.3,
+   " the",
+   0.9999769926071167
+  ],
+  [
+   373.3,
+   373.54,
+   " kitchen?",
+   0.9999372959136963
+  ],
+  [
+   376.38,
+   376.94,
+   " Yes.",
+   0.877547562122345
+  ],
+  [
+   378.02,
+   378.58,
+   " Okay.",
+   0.9380032420158386
+  ],
+  [
+   379.64,
+   380.2,
+   " Tell",
+   0.9459376335144043
+  ],
+  [
+   380.2,
+   380.32,
+   " her",
+   0.9994242191314697
+  ],
+  [
+   380.32,
+   380.44,
+   " the",
+   0.9994945526123047
+  ],
+  [
+   380.44,
+   380.8,
+   " ambulance",
+   0.9996533393859863
+  ],
+  [
+   380.8,
+   381.12,
+   " is",
+   0.9998438358306885
+  ],
+  [
+   381.12,
+   381.44,
+   " coming.",
+   0.9999383687973022
+  ],
+  [
+   381.66,
+   381.96,
+   " Stop",
+   0.8597856760025024
+  ],
+  [
+   381.96,
+   382.26,
+   " it,",
+   0.9993584752082825
+  ],
+  [
+   382.26,
+   382.64,
+   " mommy.",
+   0.8383800983428955
+  ],
+  [
+   383.28,
+   383.84,
+   " Okay.",
+   0.05710672587156296
+  ],
+  [
+   383.86,
+   384.28,
+   " Stop",
+   0.4407065212726593
+  ],
+  [
+   384.28,
+   384.58,
+   " it.",
+   0.9670734405517578
+  ],
+  [
+   390.02,
+   390.58,
+   " Tell",
+   0.8296669125556946
+  ],
+  [
+   390.58,
+   391.08,
+   " mommy",
+   0.5092884302139282
+  ],
+  [
+   391.08,
+   391.3,
+   " that",
+   0.9955515265464783
+  ],
+  [
+   391.3,
+   391.46,
+   " the",
+   0.9980596899986267
+  ],
+  [
+   391.46,
+   391.84,
+   " ambulance",
+   0.9989702701568604
+  ],
+  [
+   391.84,
+   392.12,
+   " is",
+   0.9986085295677185
+  ],
+  [
+   392.12,
+   392.44,
+   " coming.",
+   0.9998111128807068
+  ],
+  [
+   393.58,
+   394.14,
+   " The",
+   0.4343329668045044
+  ],
+  [
+   394.14,
+   394.64,
+   " ambulance",
+   0.9944009184837341
+  ],
+  [
+   394.64,
+   395.14,
+   " is",
+   0.8187621831893921
+  ],
+  [
+   395.14,
+   395.48,
+   " coming",
+   0.9777024984359741
+  ],
+  [
+   395.48,
+   395.92,
+   " over.",
+   0.9715006351470947
+  ],
+  [
+   400.98,
+   401.54,
+   " Does",
+   0.9665372967720032
+  ],
+  [
+   401.54,
+   401.72,
+   " she",
+   0.9989712238311768
+  ],
+  [
+   401.72,
+   401.9,
+   " still",
+   0.9992584586143494
+  ],
+  [
+   401.9,
+   402.12,
+   " have",
+   0.9997521042823792
+  ],
+  [
+   402.12,
+   402.26,
+   " the",
+   0.9950557947158813
+  ],
+  [
+   402.26,
+   402.54,
+   " towel",
+   0.9981132745742798
+  ],
+  [
+   402.54,
+   402.8,
+   " on",
+   0.998925507068634
+  ],
+  [
+   402.8,
+   402.94,
+   " her",
+   0.9986691474914551
+  ],
+  [
+   402.94,
+   403.2,
+   " head?",
+   0.9993981122970581
+  ],
+  [
+   403.92,
+   404.48,
+   " Yeah.",
+   0.8293663859367371
+  ],
+  [
+   405.54,
+   406.1,
+   " Okay.",
+   0.9305764436721802
+  ],
+  [
+   406.82,
+   407.38,
+   " Can",
+   0.9664158821105957
+  ],
+  [
+   407.38,
+   407.54,
+   " you",
+   0.999869704246521
+  ],
+  [
+   407.54,
+   407.7,
+   " see",
+   0.9994701743125916
+  ],
+  [
+   407.7,
+   407.86,
+   " the",
+   0.9996300935745239
+  ],
+  [
+   407.86,
+   408.08,
+   " blood",
+   0.9996553659439087
+  ],
+  [
+   408.08,
+   408.24,
+   " on",
+   0.9993510842323303
+  ],
+  [
+   408.24,
+   408.38,
+   " the",
+   0.9997724890708923
+  ],
+  [
+   408.38,
+   408.66,
+   " towel?",
+   0.9996218681335449
+  ],
+  [
+   411.78,
+   412.5,
+   " I",
+   0.653805673122406
+  ],
+  [
+   412.5,
+   413.0,
+   " already",
+   0.637289822101593
+  ],
+  [
+   413.0,
+   413.58,
+   " did.",
+   0.9830499291419983
+  ],
+  [
+   414.3,
+   415.02,
+   " I",
+   0.8740741610527039
+  ],
+  [
+   415.02,
+   415.28,
+   " know,",
+   0.9954383969306946
+  ],
+  [
+   415.36,
+   415.56,
+   " but",
+   0.9863955974578857
+  ],
+  [
+   415.56,
+   415.7,
+   " can",
+   0.44599291682243347
+  ],
+  [
+   415.7,
+   415.96,
+   " you...",
+   0.5487660132348537
+  ],
+  [
+   415.96,
+   416.1,
+   " Is",
+   0.40547484159469604
+  ],
+  [
+   416.1,
+   416.32,
+   " the",
+   0.9933428764343262
+  ],
+  [
+   416.32,
+   416.58,
+   " blood",
+   0.9987145662307739
+  ],
+  [
+   416.58,
+   416.76,
+   " on",
+   0.9991163611412048
+  ],
+  [
+   416.76,
+   416.88,
+   " the",
+   0.9994456171989441
+  ],
+  [
+   416.88,
+   417.24,
+   " towel?",
+   0.9986574649810791
+  ],
+  [
+   419.74,
+   420.46,
+   " No.",
+   0.5491031408309937
+  ],
+  [
+   421.70000000000005,
+   422.42,
+   " No.",
+   0.4730988144874573
+  ],
+  [
+   422.76,
+   423.02,
+   " No.",
+   0.8011093139648438
+  ],
+  [
+   423.02,
+   423.74,
+   " No.",
+   0.8989601731300354
+  ],
+  [
+   425.64,
+   426.36,
+   " No.",
+   0.9310685992240906
+  ],
+  [
+   427.5,
+   428.22,
+   " No.",
+   0.9558831453323364
+  ],
+  [
+   430.42,
+   431.14,
+   " No.",
+   0.9718238115310669
+  ],
+  [
+   431.14,
+   431.2,
+   " No.",
+   0.9796208739280701
+  ],
+  [
+   431.84,
+   432.56,
+   " No.",
+   0.9835402369499207
+  ],
+  [
+   432.72,
+   432.76,
+   " No.",
+   0.9851755499839783
+  ],
+  [
+   432.98,
+   433.7,
+   " No.",
+   0.9859493374824524
+  ],
+  [
+   433.7,
+   434.54,
+   " They're",
+   0.9140768349170685
+  ],
+  [
+   434.54,
+   434.54,
+   " so",
+   0.00019153243920300156
+  ],
+  [
+   434.54,
+   434.7,
+   " sad.",
+   0.018820930272340775
+  ],
+  [
+   446.42,
+   447.06,
+   " She",
+   0.0009385034791193902
+  ],
+  [
+   447.06,
+   447.7,
+   " needs",
+   0.0023449657019227743
+  ],
+  [
+   447.7,
+   447.8,
+   " somebody",
+   0.011825445108115673
+  ],
+  [
+   447.8,
+   447.8,
+   " else's",
+   0.07104771584272385
+  ],
+  [
+   447.8,
+   447.8,
+   " help.",
+   0.32380741834640503
+  ],
+  [
+   447.8,
+   447.8,
+   " We",
+   0.0184615571051836
+  ],
+  [
+   447.8,
+   447.8,
+   " need",
+   0.13789695501327515
+  ],
+  [
+   447.8,
+   447.9,
+   " someone",
+   0.3114173114299774
+  ],
+  [
+   447.9,
+   450.36,
+   " else's",
+   0.6130721867084503
+  ],
+  [
+   450.36,
+   450.9,
+   " help.",
+   0.920596718788147
+  ],
+  [
+   451.2,
+   451.76,
+   " You",
+   0.042647987604141235
+  ],
+  [
+   451.76,
+   452.28,
+   " need",
+   0.15792256593704224
+  ],
+  [
+   452.28,
+   452.6,
+   " someone",
+   0.004974766728992108
+  ],
+  [
+   452.6,
+   452.86,
+   " else's",
+   0.8987003564834595
+  ],
+  [
+   452.86,
+   453.3,
+   " help.",
+   0.9561819434165955
+  ],
+  [
+   454.48,
+   455.12,
+   " No.",
+   0.01680987887084484
+  ],
+  [
+   455.12,
+   455.12,
+   " Oh,",
+   0.010719838552176952
+  ],
+  [
+   455.12,
+   455.12,
+   " she",
+   0.02221941202878952
+  ],
+  [
+   455.12,
+   455.2,
+   " was",
+   0.006653324700891972
+  ],
+  [
+   455.2,
+   455.34,
+   " born",
+   0.00858600065112114
+  ],
+  [
+   455.34,
+   455.34,
+   " again.",
+   0.06691189855337143
+  ],
+  [
+   455.34,
+   455.34,
+   " We",
+   0.016307024285197258
+  ],
+  [
+   455.34,
+   455.34,
+   " need",
+   0.4877452850341797
+  ],
+  [
+   455.34,
+   455.34,
+   " someone",
+   0.4965944290161133
+  ],
+  [
+   455.34,
+   455.34,
+   " to",
+   0.030975252389907837
+  ],
+  [
+   455.34,
+   455.34,
+   " wake",
+   0.0005192257231101394
+  ],
+  [
+   455.34,
+   456.06,
+   " her",
+   0.7354811429977417
+  ],
+  [
+   456.06,
+   456.06,
+   " up.",
+   0.9005675911903381
+  ],
+  [
+   461.24,
+   461.88,
+   " You",
+   0.029755568131804466
+  ],
+  [
+   461.88,
+   462.08,
+   " have",
+   0.024885844439268112
+  ],
+  [
+   462.08,
+   462.26,
+   " to",
+   0.8037120699882507
+  ],
+  [
+   462.26,
+   462.28,
+   " go.",
+   0.041417982429265976
+  ],
+  [
+   462.28,
+   462.44,
+   " laughing?",
+   0.013490798883140087
+  ],
+  [
+   464.22,
+   464.98,
+   " Fish.",
+   0.8825361728668213
+  ],
+  [
+   470.18,
+   470.94,
+   " Who?",
+   0.9725711345672607
+  ],
+  [
+   472.56,
+   473.32,
+   " Fish.",
+   0.9966973066329956
+  ],
+  [
+   474.12,
+   474.88,
+   " Fish?",
+   0.980574369430542
+  ],
+  [
+   475.44,
+   476.2,
+   " Yeah.",
+   0.8368624448776245
+  ],
+  [
+   476.56,
+   477.32,
+   " Who's",
+   0.9916318356990814
+  ],
+  [
+   477.32,
+   477.46,
+   " that?",
+   0.9975032210350037
+  ],
+  [
+   482.48,
+   483.24,
+   " Who's",
+   0.9740079641342163
+  ],
+  [
+   483.24,
+   483.32,
+   " that?",
+   0.9960035681724548
+  ],
+  [
+   486.06,
+   486.82,
+   " Is",
+   0.9730349183082581
+  ],
+  [
+   486.82,
+   487.06,
+   " there",
+   0.9991300702095032
+  ],
+  [
+   487.06,
+   487.34,
+   " somebody",
+   0.9984173774719238
+  ],
+  [
+   487.34,
+   487.58,
+   " else",
+   0.999723494052887
+  ],
+  [
+   487.58,
+   487.78,
+   " there",
+   0.9995742440223694
+  ],
+  [
+   487.78,
+   487.9,
+   " with",
+   0.14819109439849854
+  ],
+  [
+   487.9,
+   488.22,
+   " you?",
+   0.9676867127418518
+  ],
+  [
+   488.6,
+   489.56,
+   " Yeah.",
+   0.38938307762145996
+  ],
+  [
+   489.8,
+   490.76,
+   " Who?",
+   0.9900590777397156
+  ],
+  [
+   492.02,
+   492.98,
+   " Police.",
+   0.9695582389831543
+  ],
+  [
+   495.02,
+   495.98,
+   " Who's",
+   0.9692793190479279
+  ],
+  [
+   495.98,
+   496.46,
+   " laughing?",
+   0.9985989928245544
+  ],
+  [
+   499.26,
+   500.22,
+   " My",
+   0.8291860818862915
+  ],
+  [
+   500.22,
+   500.68,
+   " mommy.",
+   0.9721344113349915
+  ],
+  [
+   507.56,
+   508.52,
+   " Your",
+   0.9460058808326721
+  ],
+  [
+   508.52,
+   509.0,
+   " front",
+   0.9997836947441101
+  ],
+  [
+   509.0,
+   509.2,
+   " door",
+   0.9824622869491577
+  ],
+  [
+   509.2,
+   509.36,
+   " is",
+   0.9705914258956909
+  ],
+  [
+   509.36,
+   509.56,
+   " unlocked.",
+   0.990743100643158
+  ],
+  [
+   511.66,
+   512.62,
+   " Call",
+   0.9323472380638123
+  ],
+  [
+   512.62,
+   512.82,
+   " the,",
+   0.6953974366188049
+  ],
+  [
+   512.82,
+   513.66,
+   " call",
+   0.9942080974578857
+  ],
+  [
+   513.66,
+   513.94,
+   " the,",
+   0.9950762391090393
+  ],
+  [
+   514.04,
+   514.78,
+   " call",
+   0.9973179697990417
+  ],
+  [
+   514.78,
+   514.94,
+   " the,",
+   0.9660453200340271
+  ],
+  [
+   515.12,
+   515.94,
+   " call",
+   0.9942322373390198
+  ],
+  [
+   515.94,
+   516.22,
+   " the",
+   0.9895085096359253
+  ],
+  [
+   516.22,
+   516.54,
+   " ambulance.",
+   0.04815477877855301
+  ],
+  [
+   517.78,
+   517.78,
+   " Police.",
+   4.300867294659838e-05
+  ],
+  [
+   517.96,
+   518.56,
+   " Oh",
+   0.2306285947561264
+  ],
+  [
+   518.56,
+   523.02,
+   " my",
+   0.3267669081687927
+  ],
+  [
+   523.02,
+   527.16,
+   " God.",
+   0.575715184211731
+  ],
+  [
+   528.62,
+   529.84,
+   " Help.",
+   0.14711594581604004
+  ],
+  [
+   535.48,
+   536.7,
+   " What?",
+   0.6116165518760681
+  ],
+  [
+   539.16,
+   540.38,
+   " Dad?",
+   0.5703973174095154
+  ],
+  [
+   541.72,
+   542.94,
+   " What's",
+   0.8700501024723053
+  ],
+  [
+   542.94,
+   543.0,
+   " your",
+   0.9985015392303467
+  ],
+  [
+   543.0,
+   543.36,
+   " daddy's",
+   0.9859192371368408
+  ],
+  [
+   543.36,
+   543.6,
+   " name?",
+   0.9998652935028076
+  ],
+  [
+   544.22,
+   545.1,
+   " Mom.",
+   0.7584857940673828
+  ],
+  [
+   546.12,
+   547.34,
+   " What",
+   0.9871987700462341
+  ],
+  [
+   547.34,
+   547.5,
+   " is",
+   0.9990034699440002
+  ],
+  [
+   547.5,
+   547.58,
+   " it?",
+   0.9946988821029663
+  ],
+  [
+   550.7,
+   551.34,
+   " What's",
+   0.7965960800647736
+  ],
+  [
+   551.34,
+   551.34,
+   " dad's",
+   0.26228667913619574
+  ],
+  [
+   551.34,
+   551.34,
+   " name?",
+   0.9305954575538635
+  ],
+  [
+   551.34,
+   551.34,
+   " Paul.",
+   2.412688081676606e-05
+  ],
+  [
+   551.34,
+   551.84,
+   " What's,",
+   0.5424299612641335
+  ],
+  [
+   551.9,
+   552.6,
+   " what's",
+   0.9774605631828308
+  ],
+  [
+   552.6,
+   552.62,
+   " your",
+   0.9793606400489807
+  ],
+  [
+   552.62,
+   553.04,
+   " daddy's",
+   0.9561255574226379
+  ],
+  [
+   553.04,
+   553.3,
+   " name?",
+   0.9936098456382751
+  ],
+  [
+   554.52,
+   555.16,
+   " Okay.",
+   0.7039262056350708
+  ],
+  [
+   555.92,
+   556.56,
+   " Baby",
+   0.5366843938827515
+  ],
+  [
+   556.56,
+   557.14,
+   " Lance",
+   0.8236179947853088
+  ],
+  [
+   557.14,
+   557.3,
+   " is",
+   0.9531919956207275
+  ],
+  [
+   557.3,
+   557.64,
+   " here",
+   0.9949678778648376
+  ],
+  [
+   557.64,
+   558.06,
+   " now.",
+   0.9838082194328308
+  ],
+  [
+   559.26,
+   559.9,
+   " Stay",
+   0.7623242139816284
+  ],
+  [
+   559.9,
+   560.14,
+   " on",
+   0.9966235160827637
+  ],
+  [
+   560.14,
+   560.22,
+   " the",
+   0.9980735778808594
+  ],
+  [
+   560.22,
+   560.46,
+   " phone",
+   0.9980474710464478
+  ],
+  [
+   560.46,
+   560.62,
+   " with",
+   0.9900352358818054
+  ],
+  [
+   560.62,
+   560.76,
+   " me.",
+   0.9908932447433472
+  ],
+  [
+   561.0,
+   561.08,
+   " Oh,",
+   0.5682777762413025
+  ],
+  [
+   561.08,
+   561.16,
+   " no.",
+   0.9508892297744751
+  ],
+  [
+   561.7,
+   562.34,
+   " Jee,",
+   0.12376486056018621
+  ],
+  [
+   562.48,
+   563.84,
+   " Jee,",
+   0.6508217602968216
+  ],
+  [
+   564.82,
+   565.46,
+   " Jee.",
+   0.7728468179702759
+  ],
+  [
+   565.94,
+   566.58,
+   " Oh,",
+   0.6076775789260864
+  ],
+  [
+   566.58,
+   566.92,
+   " Jee.",
+   0.921074241399765
+  ],
+  [
+   566.92,
+   567.22,
+   " Stay",
+   0.6537705659866333
+  ],
+  [
+   567.22,
+   567.86,
+   " on",
+   0.6771230101585388
+  ],
+  [
+   567.86,
+   568.0,
+   " the",
+   0.9791529774665833
+  ],
+  [
+   568.0,
+   568.26,
+   " phone",
+   0.998619556427002
+  ],
+  [
+   568.26,
+   568.46,
+   " and",
+   0.19793610274791718
+  ],
+  [
+   568.46,
+   568.52,
+   " see",
+   0.026230106130242348
+  ],
+  [
+   568.52,
+   568.66,
+   " if",
+   0.6392634510993958
+  ],
+  [
+   568.66,
+   568.78,
+   " they",
+   0.5416719317436218
+  ],
+  [
+   568.78,
+   568.88,
+   " get",
+   0.6444892287254333
+  ],
+  [
+   568.88,
+   569.12,
+   " inside.",
+   0.797434389591217
+  ],
+  [
+   569.54,
+   569.56,
+   " Sorry",
+   0.2208864390850067
+  ],
+  [
+   569.56,
+   569.56,
+   " dad,",
+   0.007454040460288525
+  ],
+  [
+   569.56,
+   569.56,
+   " sorry.",
+   0.6221427917480469
+  ],
+  [
+   569.84,
+   570.48,
+   " Dad",
+   0.009490790776908398
+  ],
+  [
+   570.48,
+   570.86,
+   " gonna",
+   0.05174066126346588
+  ],
+  [
+   570.86,
+   571.14,
+   " help",
+   0.4405411183834076
+  ],
+  [
+   571.14,
+   571.56,
+   " me.",
+   0.7891035676002502
+  ],
+  [
+   573.86,
+   574.5,
+   " Help.",
+   0.2509540617465973
+  ],
+  [
+   575.06,
+   575.7,
+   " Jee.",
+   0.9673925042152405
+  ],
+  [
+   576.96,
+   577.6,
+   " Jee.",
+   0.9667119979858398
+  ],
+  [
+   577.6,
+   577.6,
+   " Jee.",
+   0.8255745768547058
+  ],
+  [
+   577.6,
+   577.74,
+   " Jee.",
+   0.8615642488002777
+  ],
+  [
+   577.74,
+   577.74,
+   " Oh,",
+   0.050797078758478165
+  ],
+  [
+   577.74,
+   577.74,
+   " laughing?",
+   0.0037178504280745983
+  ],
+  [
+   577.74,
+   577.74,
+   " Help.",
+   0.03017154335975647
+  ],
+  [
+   577.74,
+   577.74,
+   " Jee,",
+   0.6971612572669983
+  ],
+  [
+   577.74,
+   577.74,
+   " Jee,",
+   0.9550790190696716
+  ],
+  [
+   577.74,
+   577.74,
+   " Jee.",
+   0.9802334606647491
+  ],
+  [
+   577.74,
+   577.74,
+   " Kill",
+   0.00010424952051835135
+  ],
+  [
+   577.74,
+   577.74,
+   " them.",
+   0.12166588008403778
+  ],
+  [
+   577.74,
+   577.74,
+   " Help.",
+   0.14829063415527344
+  ],
+  [
+   577.74,
+   577.74,
+   " Uh,",
+   0.0015741877723485231
+  ],
+  [
+   577.74,
+   577.74,
+   " Jee,",
+   0.8749757707118988
+  ],
+  [
+   577.74,
+   577.74,
+   " Jee.",
+   0.968131810426712
+  ],
+  [
+   577.74,
+   577.74,
+   " Oh,",
+   0.14676034450531006
+  ],
+  [
+   577.74,
+   577.74,
+   " Jee,",
+   0.9559260606765747
+  ],
+  [
+   577.74,
+   577.74,
+   " Jee.",
+   0.9783540964126587
+  ],
+  [
+   577.74,
+   577.76,
+   " Oh,",
+   0.2102489024400711
+  ],
+  [
+   577.76,
+   577.76,
+   " Jee",
+   0.9664698541164398
+  ],
+  [
+   580.14,
+   581.54,
+   " Seven.",
+   0.4421826899051666
+  ],
+  [
+   584.64,
+   586.04,
+   " Are",
+   0.8957107663154602
+  ],
+  [
+   586.04,
+   586.24,
+   " they",
+   0.9978047013282776
+  ],
+  [
+   586.24,
+   586.42,
+   " coming",
+   0.9979962706565857
+  ],
+  [
+   586.42,
+   586.74,
+   " inside?",
+   0.9971517324447632
+  ],
+  [
+   594.3000000000001,
+   595.7,
+   " Hello?",
+   0.9461294412612915
+  ],
+  [
+   599.1,
+   600.5,
+   " Hello?",
+   0.8099107146263123
+  ],
+  [
+   620.7,
+   622.1,
+   " Open",
+   0.26523756980895996
+  ],
+  [
+   622.1,
+   623.5,
+   " the",
+   0.9929854273796082
+  ],
+  [
+   623.5,
+   623.78,
+   " door.",
+   0.9935992956161499
+  ]
+ ]
+}
