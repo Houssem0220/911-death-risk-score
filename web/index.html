@@ -353,9 +353,13 @@ function courbe(j) {
   const deg = noeud("linearGradient", { id: "deg", gradientUnits: "userSpaceOnUse", x1: 0, x2: 0, y1: Y(0), y2: Y(1) });
   for (const [o, c] of [[0, "--bas"], [p1, "--bas"], [p1, "--moyen"], [p2, "--moyen"], [p2, "--haut"], [1, "--haut"]]) deg.append(noeud("stop", { offset: o, "stop-color": `var(${c})` }));
   defs.append(deg); s.append(defs);
+  // étiquette en haut de sa zone, ou en bas si la courbe passe dessus au début de l'appel
+  const proches = E.filter(e => X(val(e)) < g + 70).map(e => Y(e.score));
+  const libre = y => proches.every(p => p < y - 17 || p > y + 7);
   for (const [a, z, c, nom] of [[0, p1, "--bas", "bas"], [p1, p2, "--moyen", "moyen"], [p2, 1, "--haut", "élevé"]]) {
     s.append(noeud("rect", { x: g, width: L - g - d, y: Y(z), height: Y(a) - Y(z), fill: `var(${c})`, "fill-opacity": .07 }));
-    s.append(noeud("text", { x: g + 6, y: Y(z) + 14, class: "zone", fill: `var(${c})`, style: `fill: var(${c})` }, nom));
+    const y = [Y(z) + 14, Y(a) - 6].find(libre);
+    if (y !== undefined) s.append(noeud("text", { x: g + 6, y, class: "zone", fill: `var(${c})`, style: `fill: var(${c})` }, nom));
   }
   for (const p of [0, .5, 1]) s.append(noeud("text", { x: g - 8, y: Y(p) + 4, "text-anchor": "end" }, String(p).replace(".", ",")));
   const pas = (temps ? [15, 30, 60, 120, 300, 600, 900, 1800, 3600] : [20, 50, 100, 200, 500, 1000, 2000, 5000]).find(p => xmax / p <= (L < 500 ? 5 : 8)) || xmax;

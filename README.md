@@ -1,8 +1,12 @@
 # Score de risque pour un appel d'urgence
 
 À partir d'un enregistrement ou d'une transcription en anglais, le programme donne un score entre 0 et 1 : à quel point
-l'appel ressemble à ceux du jeu Kaggle qui sont liés à un décès. Il liste aussi les faits repérés dans le texte
-(« la victime ne respire pas », « blessé par balle ») avec l'instant où ils sont dits, et ce qui doit rendre prudent.
+l'appel ressemble à ceux du jeu Kaggle qui sont liés à un décès. Il signale aussi ce qui doit rendre prudent
+(texte très court, autre langue, répétitions de Whisper).
+
+<p align="center"><img src="docs/captures/page_pendant_appel.png" width="820" alt="La page locale pendant l'analyse de call_133 : score provisoire 0,94 à 2:50 et courbe du score toutes les 10 s"></p>
+<p align="center"><em>La page locale sur un vrai appel du jeu (<code>call_133</code>, 6 min 24 s), sur processeur, pendant la
+transcription. Le score passe dans la zone élevée vers 1:20.</em></p>
 
 | | AUC hors pli [IC 95 %] |
 |---|---|
@@ -96,7 +100,8 @@ Maquette : appel en cours, 2 min 10          risque : rang 8 sur 10 parmi les ap
                              (chaque fait renvoie au passage, à réécouter)
 ```
 
-Avant tout usage réel, trois vérifications : chaque fait est-il juste (annotation par deux personnes) ? Aide-t-il à
+Le programme livré ne les affiche pas encore : lues une à une, les réponses de JEV sont trop peu fiables (voir
+Limites). Avant tout usage réel, trois vérifications : chaque fait est-il juste (annotation par deux personnes) ? Aide-t-il à
 décider (étude hors ligne avec des régulateurs) ? Aide-t-il en vrai (déploiement silencieux, puis essai) ?
 
 ## Page web locale
@@ -110,6 +115,14 @@ transcription. Le score provisoire et sa courbe avancent pendant la transcriptio
 d'appel (réglable : 5 s, 30 s ou 1 min) ; un clic sur la courbe ou sur une phrase fait écouter le passage. Sous
 Windows, `lancer_site.bat` fait la même chose.
 
+<p align="center"><img src="docs/captures/page_appel_termine_page_entiere.png" width="820" alt="La page entière à la fin de l'analyse de call_133 : score complet 0,96, courbe du score et transcription horodatée"></p>
+<p align="center"><em>Le même appel à la fin : score complet 0,96, plus haut que 98 % des appels du jeu, après 4 min de
+calcul sur processeur. Sous la courbe, la transcription horodatée ; un clic sur une phrase fait écouter le passage.</em></p>
+
+<p align="center"><img src="docs/captures/page_pendant_appel_sombre.png" width="820" alt="La page en mode sombre pendant l'analyse de call_133 : score provisoire 0,94 à 2:50, zones de risque bas, moyen et élevé"></p>
+<p align="center"><em>En mode sombre, pendant l'appel : score provisoire 0,94 à 2:50, avec les zones de risque bas, moyen et
+élevé sur la courbe.</em></p>
+
 La page n'est accessible que depuis l'ordinateur qui la lance. L'enregistrement déposé est effacé à la fin de
 l'analyse, ou au lancement suivant si le programme est fermé avant.
 
@@ -119,10 +132,10 @@ Mesures sur CPU, avec 4 cœurs :
 |---|---|---|
 | Whisper small (par défaut) | 53 s pour un appel de 1 min 27 s | 0,776 |
 | Whisper base | plus rapide, non chronométré | 0,748 |
-| Whisper small, avec les faits | 2 min 30 s pour un texte collé de 900 mots, chargement du modèle compris | 0,802 |
+| Whisper small, score complet (harrier + JEV) | 2 min 30 s pour un texte collé de 900 mots, chargement du modèle compris | 0,802 |
 
-Prévoir 6 Go de mémoire libre. La courbe vient toujours du mode léger ; quand on demande les faits, le score final est
-celui du mode complet et peut donc s'écarter un peu du dernier point.
+Prévoir 6 Go de mémoire libre. La courbe vient toujours du mode léger ; avec « Score complet » (coché par défaut), le
+score final est celui du mode complet et peut donc s'écarter un peu du dernier point.
 
 ## En ligne de commande
 
@@ -141,10 +154,6 @@ call_133.mp3 : 6:24 min, 906 mots, mode complet (Whisper large-v3, transcrit en 
   Appel du jeu reconnu (call_133) : noté par un modèle qui n'a pas appris cet événement.
   SCORE 0,95   plus haut que 95 % des 700 appels du jeu
   Si 5 % des appels étaient liés à un décès, ce score correspondrait à un risque de 41,3 % (hypothèse, non vérifiée sur de vrais appels).
-  Type le plus probable : violence
-  Faits repérés dans le texte, à vérifier :
-    - quelqu'un est dit mort   (dès 1:30)
-    - blessé par balle   (dès 0:30)
   Au fil de l'appel :
      0:30     55 mots   0,32  #############
      1:00    129 mots   0,34  ##############
@@ -163,14 +172,15 @@ plus rapide.
 | `complet` (par défaut avec un GPU) | Whisper large-v3, puis harrier 0.6B et 16 questions posées à UltraBERT-JEV | GPU | 0,815 [0,784 ; 0,841] |
 | `leger` (par défaut sans GPU) | Whisper small, puis harrier 0.6B | CPU | 0,776 [0,742 ; 0,806] |
 
-Le mode léger ne donne pas les faits. Son AUC a été mesurée avec un réglage de Whisper small un peu différent de celui
+**Modèle retenu : le mode complet (harrier + UltraBERT-JEV).** Dans la sélection imbriquée sur les 25 plis, cette
+combinaison a été choisie dans 22 plis sur 25. Le mode léger est la solution de repli sans GPU. Son AUC a été mesurée avec un réglage de Whisper small un peu différent de celui
 du programme (horodatage des mots, reprise du texte précédent, calcul sur GPU).
 
 ## Comment le score est calculé
 
 1. **Transcription** avec Whisper, dans les réglages de la transcription fournie avec le jeu.
 2. **Deux modèles gelés** lisent le texte : harrier en fait un vecteur, UltraBERT-JEV répond à 16 questions fermées
-   (« la victime respire-t-elle ? »).
+   (« la victime respire-t-elle ? »). Ses réponses servent au score ; elles ne sont pas affichées (voir Limites).
 3. **Deux régressions logistiques** apprises sur les 700 appels, dont on additionne les log-cotes.
 4. **Calibration** (Platt) sur des prédictions faites sans avoir appris l'appel.
 
@@ -207,14 +217,16 @@ les mp3), et donne pour chaque chiffre de la présentation la commande et le fic
   des appels français ou ordinaires.
 - **Étiquette.** « Lié à un décès » vient des métadonnées du jeu. L'issue est connue après l'appel et n'est pas toujours
   prévisible en l'écoutant.
-- **Faits.** Ils sont une aide à la relecture, pas une information sûre. Sur 64 appels annotés, environ un fait affiché
-  sur trois est faux (32 %). Beaucoup de faits graves sont manqués : le programme repère 32 % des victimes qui ne
-  respirent pas, 33 % des victimes inconscientes et 43 % des décès annoncés. **Un fait absent de la liste n'est pas
-  exclu.** Ces trois taux reposent sur 7 à 13 cas chacun. Sous 40 mots ou dans une autre langue que l'anglais, les faits
-  ne sont pas affichés.
+- **Réponses de JEV non affichées.** Lues une à une, les réponses aux 16 questions ne sont pas fiables : sur 64 appels
+  annotés, environ une réponse « oui » sur trois était fausse (32 %), et le modèle ne repérait que 32 % des victimes qui
+  ne respirent pas, 33 % des victimes inconscientes et 43 % des décès annoncés (7 à 13 cas chacun). Prises ensemble par
+  la régression, elles améliorent pourtant le score (0,801 pour harrier seul, 0,822 avec JEV, sur la transcription
+  fournie). Le programme s'en sert donc pour le score et ne les montre pas. Sous 40 mots ou dans une autre langue que
+  l'anglais, le score complet n'est pas calculé : le programme donne celui de harrier seul.
 - **Annotation.** Les 64 appels ont été annotés à l'aveugle (sans l'issue, le titre ni le score), selon des règles
   écrites avant la lecture (`data/annotations/GUIDE.md`) ; leur empreinte a été enregistrée avant l'ouverture des
-  étiquettes. Il n'y a qu'une annotation, sans seconde lecture : les taux sur les faits mesurent l'accord avec elle.
+  étiquettes. Il n'y a qu'une annotation, sans seconde lecture : les taux ci-dessus mesurent l'accord avec elle, pas avec
+  un consensus de plusieurs annotateurs.
 - **Suivi pendant l'appel.** `--suivi` rejoue un appel déjà transcrit en entier. En direct, la transcription du dernier
   passage pourrait être un peu différente.
 - **Whisper hésite.** Sur un passage difficile, il tire des mots au hasard. Le tirage est fixé : sur la même machine, le
@@ -229,7 +241,7 @@ les mp3), et donne pour chaque chiffre de la présentation la commande et le fic
 |---|---|
 | `score_appel.py` | le programme |
 | `serveur.py`, `web/index.html`, `lancer_site.bat` | la page web locale |
-| `modele/` | régressions, calibration, seuils des faits, AUC mesurées (2,7 Mo) |
+| `modele/` | régressions, calibration, AUC mesurées (2,7 Mo) |
 | `reproduire.py` | refait le tableau principal |
 | `reproduire_tout.py`, `REPRODUIRE.md` | refait tous les chiffres, et explique comment |
 | `src/` | un script par étape ; `commun.py` : données, plis groupés par événement, AUC et intervalles |
@@ -239,3 +251,4 @@ les mp3), et donne pour chaque chiffre de la présentation la commande et le fic
 | `data/` | transcriptions fournies, données dérivées, annotations |
 | `resultats_publies/` | nos sorties, pour comparer |
 | `docs/images/`, `src/figures_readme.py` | les figures de ce fichier, et le script qui trace les graphiques |
+| `docs/captures/` | captures de la page locale sur `call_133` : pendant l'appel, à la fin, page entière, mode sombre |
