@@ -1,0 +1,40 @@
+Réglage fin de gte-modernbert-base contre la version gelée + régression (5 plis de la répétition 0)
+
+=== 100 premiers mots ; époques retenues : [1, 1, 2, 2, 2, 2, 2, 2, 2, 3, 3, 4, 4, 4, 4] ; tronqués à 8 192 tokens : 0
+  gelé + régression, tout le pli d'entraînement        AUC 0.717 [0.676, 0.754]
+  gelé + régression, même partie que le réglé          AUC 0.716 [0.676, 0.752]
+  réglé, graine 0                                      AUC 0.717 [0.678, 0.754]   écart vs gelé -0.000 [-0.029, +0.029]
+  réglé, graine 1                                      AUC 0.682 [0.641, 0.720]   écart vs gelé -0.036 [-0.070, -0.002]
+  réglé, graine 2                                      AUC 0.718 [0.680, 0.757]   écart vs gelé +0.001 [-0.029, +0.034]
+  réglé, moyenne des 3 graines                         AUC 0.725 [0.685, 0.762]   écart vs gelé +0.008 [-0.019, +0.034]
+  réglé, graine 0, dernière époque                     AUC 0.709 [0.672, 0.745]   écart vs gelé -0.008 [-0.036, +0.020]
+  réglé, graine 1, dernière époque                     AUC 0.676 [0.637, 0.716]   écart vs gelé -0.041 [-0.073, -0.010]
+  réglé, graine 2, dernière époque                     AUC 0.726 [0.685, 0.762]   écart vs gelé +0.009 [-0.019, +0.035]
+  dispersion entre graines : 0.682 à 0.718 (écart-type 0.017)
+  temps GPU moyen par entraînement : 23 s ; mémoire max 4.8 Go
+
+=== 200 premiers mots ; époques retenues : [1, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 5, 5, 6] ; tronqués à 8 192 tokens : 0
+  gelé + régression, tout le pli d'entraînement        AUC 0.747 [0.708, 0.783]
+  gelé + régression, même partie que le réglé          AUC 0.732 [0.693, 0.771]
+  réglé, graine 0                                      AUC 0.735 [0.697, 0.773]   écart vs gelé -0.012 [-0.039, +0.013]
+  réglé, graine 1                                      AUC 0.683 [0.641, 0.721]   écart vs gelé -0.064 [-0.094, -0.032]
+  réglé, graine 2                                      AUC 0.710 [0.669, 0.750]   écart vs gelé -0.037 [-0.065, -0.010]
+  réglé, moyenne des 3 graines                         AUC 0.734 [0.696, 0.771]   écart vs gelé -0.013 [-0.034, +0.009]
+  réglé, graine 0, dernière époque                     AUC 0.738 [0.701, 0.773]   écart vs gelé -0.009 [-0.034, +0.016]
+  réglé, graine 1, dernière époque                     AUC 0.703 [0.663, 0.740]   écart vs gelé -0.044 [-0.071, -0.018]
+  réglé, graine 2, dernière époque                     AUC 0.726 [0.686, 0.762]   écart vs gelé -0.021 [-0.047, +0.006]
+  dispersion entre graines : 0.683 à 0.735 (écart-type 0.021)
+  temps GPU moyen par entraînement : 33 s ; mémoire max 7.2 Go
+
+=== Appel complet ; époques retenues : [2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 5, 5] ; tronqués à 8 192 tokens : 4
+  gelé + régression, tout le pli d'entraînement        AUC 0.765 [0.729, 0.799]
+  gelé + régression, même partie que le réglé          AUC 0.763 [0.726, 0.797]
+  réglé, graine 0                                      AUC 0.754 [0.717, 0.789]   écart vs gelé -0.011 [-0.039, +0.015]
+  réglé, graine 1                                      AUC 0.731 [0.694, 0.766]   écart vs gelé -0.034 [-0.064, -0.003]
+  réglé, graine 2                                      AUC 0.743 [0.705, 0.780]   écart vs gelé -0.021 [-0.046, +0.002]
+  réglé, moyenne des 3 graines                         AUC 0.767 [0.729, 0.802]   écart vs gelé +0.002 [-0.022, +0.025]
+  réglé, graine 0, dernière époque                     AUC 0.770 [0.734, 0.804]   écart vs gelé +0.005 [-0.022, +0.029]
+  réglé, graine 1, dernière époque                     AUC 0.746 [0.707, 0.783]   écart vs gelé -0.019 [-0.047, +0.010]
+  réglé, graine 2, dernière époque                     AUC 0.747 [0.708, 0.783]   écart vs gelé -0.018 [-0.044, +0.006]
+  dispersion entre graines : 0.731 à 0.754 (écart-type 0.009)
+  temps GPU moyen par entraînement : 343 s ; mémoire max 7.2 Go

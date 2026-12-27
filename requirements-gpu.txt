@@ -1,0 +1,22 @@
+# Niveau 2 : recalcul depuis les enregistrements et les transcriptions (tous les réseaux de neurones).
+# Python 3.12, Linux conseillé, carte NVIDIA avec CUDA 12 (le CPU marche aussi, en beaucoup plus lent).
+# Ce sont les versions de nos calculs. Installer d'abord requirements.txt.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchaudio==2.11.0+cu128
+transformers==5.27.1
+sentence-transformers==6.3.0
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==2.8.0
+hf-xet==1.8.2
+faster-whisper==1.2.1
+ctranslate2==4.7.1
+av==13.1.0
+soundfile==0.14.0
+soxr==1.2.0
+librosa==0.11.0
+opensmile==2.6.0
+pyarrow==17.0.0
+jiwer==4.0.0
+openai-whisper==20250625

@@ -1,0 +1,57 @@
+appels sans audio : ['call_239']
+
+=== 30 s d'audio, texte BERT 100 mots : AUC 0.733 [0.695, 0.768]
+AST (AudioSet)       seul 0.506 | texte + correction 0.725 gain -0.008 [-0.015, -0.001] | intra -0.003 | pas de correction choisie dans 10/25 plis
+CLAP (questions)     seul 0.487 | texte + correction 0.727 gain -0.006 [-0.011, -0.001] | intra -0.006 | pas de correction choisie dans 15/25 plis
+voix et pauses       seul 0.498 | texte + correction 0.727 gain -0.006 [-0.012, -0.001] | intra -0.006 | pas de correction choisie dans 7/25 plis
+tous les signaux     seul 0.519 | texte + correction 0.724 gain -0.009 [-0.016, -0.002] | intra -0.008 | pas de correction choisie dans 12/25 plis
+   rho avec le résidu du texte -0.115 [-0.192, -0.036]  AST max Snoring
+   rho avec le résidu du texte -0.089 [-0.157, -0.012]  AST max Breathing
+   rho avec le résidu du texte -0.082 [-0.143, -0.005]  AST moy Breathing
+   rho avec le résidu du texte -0.081 [-0.149, +0.005]  AST moy Snoring
+   rho avec le résidu du texte -0.072 [-0.132, +0.006]  AST max Wheeze
+   rho avec le résidu du texte -0.069 [-0.141, +0.001]  AST max Speech
+   rho avec le résidu du texte -0.069 [-0.135, +0.005]  CLAP moy a calm conversation on the phone
+   rho avec le résidu du texte +0.068 [-0.019, +0.156]  voix fin - début
+   rho avec le résidu du texte -0.066 [-0.122, +0.016]  AST moy Wheeze
+   rho avec le résidu du texte +0.063 [-0.006, +0.134]  CLAP max gunfire and shots
+   rho avec le résidu du texte -0.063 [-0.143, +0.026]  CLAP moy snoring or gurgling breathing
+   rho avec le résidu du texte -0.062 [-0.131, +0.015]  pauses > 3 s par minute
+
+=== 60 s d'audio, texte BERT 100 mots : AUC 0.733 [0.695, 0.768]
+AST (AudioSet)       seul 0.494 | texte + correction 0.723 gain -0.010 [-0.018, -0.003] | intra -0.005 | pas de correction choisie dans 8/25 plis
+CLAP (questions)     seul 0.485 | texte + correction 0.729 gain -0.004 [-0.008, -0.001] | intra -0.005 | pas de correction choisie dans 18/25 plis
+voix et pauses       seul 0.459 | texte + correction 0.732 gain -0.001 [-0.002, -0.000] | intra -0.002 | pas de correction choisie dans 22/25 plis
+tous les signaux     seul 0.479 | texte + correction 0.727 gain -0.006 [-0.012, -0.002] | intra -0.007 | pas de correction choisie dans 13/25 plis
+   rho avec le résidu du texte -0.099 [-0.171, -0.019]  AST max Snoring
+   rho avec le résidu du texte -0.094 [-0.156, -0.018]  AST moy Breathing
+   rho avec le résidu du texte -0.093 [-0.169, -0.000]  AST moy Snoring
+   rho avec le résidu du texte -0.069 [-0.125, +0.010]  AST moy Television
+   rho avec le résidu du texte +0.068 [-0.006, +0.137]  CLAP max gunfire and shots
+   rho avec le résidu du texte -0.066 [-0.128, +0.016]  AST moy Wheeze
+   rho avec le résidu du texte -0.063 [-0.140, +0.009]  AST max Breathing
+   rho avec le résidu du texte +0.060 [-0.023, +0.137]  CLAP max a man yelling angrily
+   rho avec le résidu du texte +0.059 [-0.012, +0.124]  CLAP max a gunshot
+   rho avec le résidu du texte +0.052 [-0.027, +0.126]  CLAP moy a man yelling angrily
+   rho avec le résidu du texte -0.051 [-0.118, +0.019]  AST moy Dog
+   rho avec le résidu du texte -0.051 [-0.128, +0.027]  hauteur médiane (log)
+
+=== 90 s d'audio, texte BERT 200 mots : AUC 0.758 [0.719, 0.794]
+AST (AudioSet)       seul 0.489 | texte + correction 0.752 gain -0.006 [-0.012, -0.001] | intra -0.006 | pas de correction choisie dans 9/25 plis
+CLAP (questions)     seul 0.510 | texte + correction 0.752 gain -0.006 [-0.012, -0.000] | intra -0.014 | pas de correction choisie dans 10/25 plis
+voix et pauses       seul 0.460 | texte + correction 0.754 gain -0.004 [-0.006, -0.001] | intra -0.004 | pas de correction choisie dans 17/25 plis
+tous les signaux     seul 0.491 | texte + correction 0.750 gain -0.008 [-0.014, -0.002] | intra -0.013 | pas de correction choisie dans 10/25 plis
+   rho avec le résidu du texte +0.099 [+0.020, +0.172]  CLAP max a gunshot
+   rho avec le résidu du texte +0.096 [+0.017, +0.162]  CLAP max gunfire and shots
+   rho avec le résidu du texte -0.095 [-0.164, +0.006]  AST moy Snoring
+   rho avec le résidu du texte +0.091 [+0.021, +0.158]  CLAP max banging on a door
+   rho avec le résidu du texte -0.090 [-0.158, -0.013]  AST moy Breathing
+   rho avec le résidu du texte -0.085 [-0.163, -0.010]  AST max Snoring
+   rho avec le résidu du texte -0.077 [-0.133, +0.012]  AST moy Television
+   rho avec le résidu du texte -0.064 [-0.136, +0.007]  AST moy Wheeze
+   rho avec le résidu du texte +0.063 [-0.014, +0.141]  CLAP max fire crackling
+   rho avec le résidu du texte -0.063 [-0.128, +0.022]  AST moy Dog
+   rho avec le résidu du texte -0.062 [-0.124, +0.014]  AST moy Speech
+   rho avec le résidu du texte +0.060 [-0.025, +0.145]  CLAP max a man yelling angrily
+écrit sons_residuel.npz
+

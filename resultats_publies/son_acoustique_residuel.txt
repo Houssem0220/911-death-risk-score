@@ -1,0 +1,12 @@
+=== texte de notre Whisper : AUC 0.815 [0.785, 0.841]
+  + WavLM        AUC 0.815 [0.785, 0.840]  gain +0.000 [-0.001, +0.001]  ; pas de correction choisie dans 10/25 plis
+  + 5 familles   AUC 0.816 [0.785, 0.841]  gain +0.001 [-0.002, +0.004]  ; pas de correction choisie dans 7/25 plis
+  + 9 familles   AUC 0.816 [0.786, 0.842]  gain +0.002 [-0.002, +0.005]  ; pas de correction choisie dans 5/25 plis
+=== texte fourni : AUC 0.822 [0.791, 0.847]
+  + WavLM        AUC 0.822 [0.791, 0.848]  gain +0.000 [-0.001, +0.001]  ; pas de correction choisie dans 14/25 plis
+  + 5 familles   AUC 0.823 [0.792, 0.849]  gain +0.001 [-0.002, +0.004]  ; pas de correction choisie dans 7/25 plis
+  + 9 familles   AUC 0.824 [0.793, 0.850]  gain +0.002 [-0.002, +0.006]  ; pas de correction choisie dans 5/25 plis
+=== élève audio (son vers harrier) : AUC 0.752 [0.716, 0.786]
+  + WavLM        AUC 0.762 [0.726, 0.796]  gain +0.011 [-0.002, +0.024]  ; pas de correction choisie dans 0/25 plis
+  + 5 familles   AUC 0.765 [0.730, 0.798]  gain +0.014 [+0.001, +0.028]  ; pas de correction choisie dans 0/25 plis
+  + 9 familles   AUC 0.769 [0.734, 0.802]  gain +0.017 [+0.002, +0.032]  ; pas de correction choisie dans 0/25 plis

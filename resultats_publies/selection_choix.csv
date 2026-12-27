@@ -1,0 +1,76 @@
+lecture,pli,choisi,auc_interne
+100 premiers mots,0,harrier sans consigne,0.74326553051127
+100 premiers mots,1,"UltraBERT-JEV, 44 questions",0.723659792467132
+100 premiers mots,2,harrier + UltraBERT-JEV 16,0.7520098948670377
+100 premiers mots,3,harrier 0.6B,0.7541563634450466
+100 premiers mots,4,harrier sans consigne,0.7309035181236673
+100 premiers mots,5,"UltraBERT-JEV, 44 questions",0.7510162601626016
+100 premiers mots,6,"UltraBERT-JEV, 44 questions",0.7460009502692431
+100 premiers mots,7,harrier sans consigne,0.7315337936806863
+100 premiers mots,8,harrier sans consigne,0.7230825958702064
+100 premiers mots,9,UltraBERT-JEV 16 + TF-IDF,0.7487778595458369
+100 premiers mots,10,harrier sans consigne,0.75358750888649
+100 premiers mots,11,harrier 0.6B,0.724926136963174
+100 premiers mots,12,harrier + UltraBERT-JEV 16,0.7301512038354143
+100 premiers mots,13,harrier sans consigne,0.7447587442056468
+100 premiers mots,14,harrier + UltraBERT-JEV 16,0.7247921440261866
+100 premiers mots,15,gte-modernbert (grille du notebook 03),0.7462846982644235
+100 premiers mots,16,"UltraBERT-JEV, 44 questions",0.7491033837517542
+100 premiers mots,17,gte-modernbert (grille du notebook 02),0.7532736318407959
+100 premiers mots,18,"UltraBERT-JEV, 36 questions",0.7360474308300395
+100 premiers mots,19,harrier + UltraBERT-JEV 16,0.7275966879781993
+100 premiers mots,20,gte-modernbert (grille du notebook 02),0.7481534834992142
+100 premiers mots,21,harrier + UltraBERT-JEV 16,0.7511813079232477
+100 premiers mots,22,harrier sans consigne,0.7291818895293769
+100 premiers mots,23,"UltraBERT-JEV, 44 questions",0.7526336477987421
+100 premiers mots,24,"UltraBERT-JEV, 44 questions",0.7291832448439151
+200 premiers mots,0,harrier + UltraBERT-JEV 16,0.7649284012670489
+200 premiers mots,1,harrier + UltraBERT-JEV 16,0.7606706918633523
+200 premiers mots,2,harrier + UltraBERT-JEV 16,0.7805234279398413
+200 premiers mots,3,harrier + UltraBERT-JEV 16,0.7854080075761561
+200 premiers mots,4,harrier 0.6B,0.7631929637526652
+200 premiers mots,5,"UltraBERT-JEV, 36 questions",0.7576153521275473
+200 premiers mots,6,gte-modernbert (grille du notebook 02),0.7587108013937283
+200 premiers mots,7,harrier 0.6B,0.7634050010462441
+200 premiers mots,8,harrier + UltraBERT-JEV 16,0.7608117361989044
+200 premiers mots,9,harrier 0.6B,0.7679772918418839
+200 premiers mots,10,harrier + UltraBERT-JEV 16,0.7790752784433502
+200 premiers mots,11,harrier 0.6B,0.755605676901973
+200 premiers mots,12,harrier + UltraBERT-JEV 16,0.7609451556819978
+200 premiers mots,13,harrier + UltraBERT-JEV 16,0.7773651495996627
+200 premiers mots,14,harrier + UltraBERT-JEV 16,0.7697152209492635
+200 premiers mots,15,harrier + UltraBERT-JEV 16,0.7798816411018523
+200 premiers mots,16,harrier + UltraBERT-JEV 16,0.7933624408753054
+200 premiers mots,17,harrier + UltraBERT-JEV 16,0.771290215588723
+200 premiers mots,18,harrier + UltraBERT-JEV 16,0.7706060606060607
+200 premiers mots,19,harrier + UltraBERT-JEV 16,0.7574415679698145
+200 premiers mots,20,harrier + UltraBERT-JEV 16,0.7739654269250917
+200 premiers mots,21,harrier + UltraBERT-JEV 16,0.7755253883305051
+200 premiers mots,22,harrier + UltraBERT-JEV 16,0.7616302671104977
+200 premiers mots,23,harrier + UltraBERT-JEV 16,0.7737421383647798
+200 premiers mots,24,harrier + UltraBERT-JEV 16,0.7707580521022215
+Appel complet,0,harrier + UltraBERT-JEV 16,0.8051257886332104
+Appel complet,1,harrier + UltraBERT-JEV 16,0.7970542878799758
+Appel complet,2,harrier + UltraBERT-JEV 16,0.8186423505572441
+Appel complet,3,harrier + UltraBERT-JEV 16,0.8151865102330721
+Appel complet,4,harrier + UltraBERT-JEV 16,0.8114339019189767
+Appel complet,5,"UltraBERT-JEV, 36 questions",0.8098273677541971
+Appel complet,6,harrier + UltraBERT-JEV 16,0.8150934431422237
+Appel complet,7,harrier + UltraBERT-JEV 16,0.8054116970077423
+Appel complet,8,UltraBERT-JEV 16 + TF-IDF,0.8000026337968816
+Appel complet,9,harrier + UltraBERT-JEV 16,0.8083342094196806
+Appel complet,10,harrier + UltraBERT-JEV 16,0.8204929039732485
+Appel complet,11,harrier + UltraBERT-JEV 16,0.8052521895114488
+Appel complet,12,harrier + UltraBERT-JEV 16,0.8071360834518729
+Appel complet,13,harrier + UltraBERT-JEV 16,0.8144095027391489
+Appel complet,14,harrier + UltraBERT-JEV 16,0.8043076923076923
+Appel complet,15,harrier + UltraBERT-JEV 16,0.8035932275356934
+Appel complet,16,harrier + UltraBERT-JEV 16,0.8275897915692083
+Appel complet,17,harrier + UltraBERT-JEV 16,0.8118076285240464
+Appel complet,18,harrier + UltraBERT-JEV 16,0.8142028985507246
+Appel complet,19,harrier + UltraBERT-JEV 16,0.8045802326800127
+Appel complet,20,harrier + UltraBERT-JEV 16,0.8088135149292824
+Appel complet,21,harrier + UltraBERT-JEV 16,0.8177391985380498
+Appel complet,22,harrier + UltraBERT-JEV 16,0.8110199994587427
+Appel complet,23,UltraBERT-JEV 16 + TF-IDF,0.8169287211740042
+Appel complet,24,harrier + UltraBERT-JEV 16,0.8090454883441827

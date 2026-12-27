@@ -1,0 +1,263 @@
+élève : cosinus avec harrier sur les fenêtres des appels jamais entendus, par pli : 0.940, 0.944, 0.942, 0.945, 0.944 ; R² : 0.361, 0.399, 0.385, 0.409, 0.402
+=== fournie, m100
+  TF-IDF                   AUC 0.669 [0.630, 0.705]
+  harrier                  AUC 0.735 [0.699, 0.769]
+  JEV16                    AUC 0.713 [0.675, 0.748]
+  harrier + JEV16          AUC 0.738 [0.701, 0.771]
+=== fournie, m200
+  TF-IDF                   AUC 0.711 [0.673, 0.743]
+  harrier                  AUC 0.781 [0.746, 0.813]
+  JEV16                    AUC 0.733 [0.695, 0.767]
+  harrier + JEV16          AUC 0.778 [0.745, 0.809]
+=== fournie, complet
+  TF-IDF                   AUC 0.757 [0.723, 0.792]
+  harrier                  AUC 0.801 [0.767, 0.828]
+  JEV16                    AUC 0.790 [0.757, 0.820]
+  harrier + JEV16          AUC 0.822 [0.791, 0.847]
+=== large-v3, m100
+  TF-IDF                   AUC 0.683 [0.641, 0.718]   écart avec la transcription fournie +0.014 [-0.001, +0.028]
+  harrier                  AUC 0.731 [0.694, 0.765]   écart avec la transcription fournie -0.004 [-0.016, +0.008]
+  JEV16                    AUC 0.708 [0.669, 0.743]   écart avec la transcription fournie -0.006 [-0.018, +0.006]
+  harrier + JEV16          AUC 0.732 [0.695, 0.767]   écart avec la transcription fournie -0.006 [-0.017, +0.005]
+=== large-v3, m200
+  TF-IDF                   AUC 0.723 [0.687, 0.757]   écart avec la transcription fournie +0.012 [-0.002, +0.026]
+  harrier                  AUC 0.770 [0.734, 0.803]   écart avec la transcription fournie -0.011 [-0.024, +0.000]
+  JEV16                    AUC 0.733 [0.696, 0.766]   écart avec la transcription fournie -0.000 [-0.013, +0.012]
+  harrier + JEV16          AUC 0.770 [0.734, 0.803]   écart avec la transcription fournie -0.009 [-0.020, +0.002]
+=== large-v3, complet
+  TF-IDF                   AUC 0.748 [0.713, 0.783]   écart avec la transcription fournie -0.009 [-0.021, +0.002]
+  harrier                  AUC 0.771 [0.734, 0.801]   écart avec la transcription fournie -0.029 [-0.044, -0.014]
+  JEV16                    AUC 0.790 [0.758, 0.821]   écart avec la transcription fournie +0.000 [-0.014, +0.013]
+  harrier + JEV16          AUC 0.804 [0.772, 0.832]   écart avec la transcription fournie -0.018 [-0.031, -0.005]
+=== large-v3, t30
+  TF-IDF                   AUC 0.608 [0.569, 0.644]
+  harrier                  AUC 0.694 [0.654, 0.731]
+  JEV16                    AUC 0.658 [0.616, 0.695]
+  harrier + JEV16          AUC 0.689 [0.649, 0.726]
+=== large-v3, t60
+  TF-IDF                   AUC 0.706 [0.667, 0.740]
+  harrier                  AUC 0.745 [0.707, 0.778]
+  JEV16                    AUC 0.703 [0.664, 0.738]
+  harrier + JEV16          AUC 0.741 [0.703, 0.774]
+=== large-v3, t90
+  TF-IDF                   AUC 0.716 [0.679, 0.748]
+  harrier                  AUC 0.759 [0.723, 0.790]
+  JEV16                    AUC 0.727 [0.690, 0.761]
+  harrier + JEV16          AUC 0.760 [0.723, 0.793]
+=== large-v3, t120
+  TF-IDF                   AUC 0.729 [0.691, 0.763]
+  harrier                  AUC 0.777 [0.742, 0.808]
+  JEV16                    AUC 0.749 [0.715, 0.783]
+  harrier + JEV16          AUC 0.783 [0.749, 0.816]
+=== large-v3, t180
+  TF-IDF                   AUC 0.733 [0.697, 0.767]
+  harrier                  AUC 0.772 [0.736, 0.803]
+  JEV16                    AUC 0.767 [0.733, 0.800]
+  harrier + JEV16          AUC 0.789 [0.756, 0.820]
+=== large-v3, t300
+  TF-IDF                   AUC 0.734 [0.700, 0.769]
+  harrier                  AUC 0.782 [0.747, 0.812]
+  JEV16                    AUC 0.777 [0.742, 0.807]
+  harrier + JEV16          AUC 0.799 [0.767, 0.828]
+=== large-v3-exact, m100
+  TF-IDF                   AUC 0.671 [0.631, 0.706]   écart avec la transcription fournie +0.002 [-0.005, +0.008]
+  harrier                  AUC 0.730 [0.693, 0.765]   écart avec la transcription fournie -0.005 [-0.011, +0.000]
+  JEV16                    AUC 0.708 [0.669, 0.744]   écart avec la transcription fournie -0.005 [-0.011, +0.000]
+  harrier + JEV16          AUC 0.733 [0.695, 0.767]   écart avec la transcription fournie -0.005 [-0.011, -0.001]
+=== large-v3-exact, m200
+  TF-IDF                   AUC 0.714 [0.676, 0.747]   écart avec la transcription fournie +0.003 [-0.003, +0.009]
+  harrier                  AUC 0.773 [0.737, 0.806]   écart avec la transcription fournie -0.008 [-0.016, -0.001]
+  JEV16                    AUC 0.731 [0.692, 0.766]   écart avec la transcription fournie -0.002 [-0.008, +0.004]
+  harrier + JEV16          AUC 0.773 [0.739, 0.804]   écart avec la transcription fournie -0.006 [-0.013, +0.000]
+=== large-v3-exact, complet
+  TF-IDF                   AUC 0.754 [0.719, 0.789]   écart avec la transcription fournie -0.003 [-0.008, +0.001]
+  harrier                  AUC 0.791 [0.757, 0.818]   écart avec la transcription fournie -0.010 [-0.018, -0.002]
+  JEV16                    AUC 0.787 [0.753, 0.817]   écart avec la transcription fournie -0.003 [-0.011, +0.004]
+  harrier + JEV16          AUC 0.815 [0.785, 0.841]   écart avec la transcription fournie -0.007 [-0.015, -0.001]
+=== large-v3-lot, m100
+  TF-IDF                   AUC 0.676 [0.637, 0.711]   écart avec la transcription fournie +0.007 [-0.019, +0.035]
+  harrier                  AUC 0.740 [0.703, 0.774]   écart avec la transcription fournie +0.005 [-0.015, +0.025]
+  JEV16                    AUC 0.705 [0.668, 0.741]   écart avec la transcription fournie -0.008 [-0.030, +0.013]
+  harrier + JEV16          AUC 0.738 [0.702, 0.772]   écart avec la transcription fournie -0.001 [-0.019, +0.018]
+=== large-v3-lot, m200
+  TF-IDF                   AUC 0.681 [0.644, 0.714]   écart avec la transcription fournie -0.030 [-0.056, -0.007]
+  harrier                  AUC 0.756 [0.722, 0.789]   écart avec la transcription fournie -0.025 [-0.043, -0.007]
+  JEV16                    AUC 0.716 [0.679, 0.752]   écart avec la transcription fournie -0.017 [-0.036, +0.002]
+  harrier + JEV16          AUC 0.753 [0.718, 0.786]   écart avec la transcription fournie -0.026 [-0.042, -0.010]
+=== large-v3-lot, complet
+  TF-IDF                   AUC 0.721 [0.686, 0.756]   écart avec la transcription fournie -0.037 [-0.056, -0.017]
+  harrier                  AUC 0.766 [0.735, 0.796]   écart avec la transcription fournie -0.035 [-0.053, -0.016]
+  JEV16                    AUC 0.767 [0.733, 0.799]   écart avec la transcription fournie -0.023 [-0.039, -0.007]
+  harrier + JEV16          AUC 0.791 [0.761, 0.819]   écart avec la transcription fournie -0.031 [-0.046, -0.013]
+=== large-v3-lot, t30
+  TF-IDF                   AUC 0.570 [0.530, 0.610]
+  harrier                  AUC 0.701 [0.663, 0.735]
+  JEV16                    AUC 0.660 [0.620, 0.697]
+  harrier + JEV16          AUC 0.698 [0.659, 0.732]
+=== large-v3-lot, t60
+  TF-IDF                   AUC 0.664 [0.626, 0.700]
+  harrier                  AUC 0.731 [0.695, 0.766]
+  JEV16                    AUC 0.677 [0.639, 0.714]
+  harrier + JEV16          AUC 0.725 [0.688, 0.758]
+=== large-v3-lot, t90
+  TF-IDF                   AUC 0.675 [0.638, 0.709]
+  harrier                  AUC 0.742 [0.708, 0.776]
+  JEV16                    AUC 0.710 [0.671, 0.744]
+  harrier + JEV16          AUC 0.741 [0.706, 0.774]
+=== large-v3-lot, t120
+  TF-IDF                   AUC 0.686 [0.649, 0.721]
+  harrier                  AUC 0.749 [0.714, 0.781]
+  JEV16                    AUC 0.717 [0.681, 0.753]
+  harrier + JEV16          AUC 0.751 [0.717, 0.785]
+=== large-v3-lot, t180
+  TF-IDF                   AUC 0.697 [0.662, 0.736]
+  harrier                  AUC 0.762 [0.728, 0.792]
+  JEV16                    AUC 0.741 [0.704, 0.775]
+  harrier + JEV16          AUC 0.770 [0.736, 0.802]
+=== large-v3-lot, t300
+  TF-IDF                   AUC 0.710 [0.675, 0.747]
+  harrier                  AUC 0.773 [0.741, 0.804]
+  JEV16                    AUC 0.757 [0.722, 0.790]
+  harrier + JEV16          AUC 0.785 [0.751, 0.813]
+=== large-v3-turbo, m100
+  TF-IDF                   AUC 0.662 [0.623, 0.698]   écart avec la transcription fournie -0.007 [-0.027, +0.014]
+  harrier                  AUC 0.721 [0.680, 0.757]   écart avec la transcription fournie -0.014 [-0.028, +0.001]
+  JEV16                    AUC 0.715 [0.676, 0.752]   écart avec la transcription fournie +0.002 [-0.014, +0.019]
+  harrier + JEV16          AUC 0.731 [0.693, 0.767]   écart avec la transcription fournie -0.007 [-0.020, +0.006]
+=== large-v3-turbo, m200
+  TF-IDF                   AUC 0.703 [0.665, 0.737]   écart avec la transcription fournie -0.007 [-0.024, +0.011]
+  harrier                  AUC 0.757 [0.721, 0.790]   écart avec la transcription fournie -0.024 [-0.037, -0.011]
+  JEV16                    AUC 0.741 [0.706, 0.776]   écart avec la transcription fournie +0.008 [-0.009, +0.026]
+  harrier + JEV16          AUC 0.767 [0.733, 0.800]   écart avec la transcription fournie -0.011 [-0.023, +0.002]
+=== large-v3-turbo, complet
+  TF-IDF                   AUC 0.744 [0.709, 0.780]   écart avec la transcription fournie -0.013 [-0.024, -0.002]
+  harrier                  AUC 0.763 [0.727, 0.793]   écart avec la transcription fournie -0.038 [-0.053, -0.022]
+  JEV16                    AUC 0.778 [0.745, 0.810]   écart avec la transcription fournie -0.012 [-0.027, +0.002]
+  harrier + JEV16          AUC 0.793 [0.760, 0.823]   écart avec la transcription fournie -0.029 [-0.042, -0.016]
+=== small, m100
+  TF-IDF                   AUC 0.677 [0.639, 0.713]   écart avec la transcription fournie +0.008 [-0.018, +0.034]
+  harrier                  AUC 0.719 [0.679, 0.752]   écart avec la transcription fournie -0.016 [-0.035, +0.004]
+  JEV16                    AUC 0.695 [0.655, 0.729]   écart avec la transcription fournie -0.019 [-0.040, +0.002]
+  harrier + JEV16          AUC 0.719 [0.681, 0.752]   écart avec la transcription fournie -0.020 [-0.038, -0.001]
+=== small, m200
+  TF-IDF                   AUC 0.706 [0.669, 0.740]   écart avec la transcription fournie -0.005 [-0.025, +0.016]
+  harrier                  AUC 0.756 [0.720, 0.789]   écart avec la transcription fournie -0.025 [-0.041, -0.008]
+  JEV16                    AUC 0.720 [0.682, 0.754]   écart avec la transcription fournie -0.013 [-0.030, +0.004]
+  harrier + JEV16          AUC 0.755 [0.719, 0.786]   écart avec la transcription fournie -0.024 [-0.038, -0.008]
+=== small, complet
+  TF-IDF                   AUC 0.741 [0.707, 0.776]   écart avec la transcription fournie -0.016 [-0.030, -0.001]
+  harrier                  AUC 0.764 [0.728, 0.793]   écart avec la transcription fournie -0.037 [-0.054, -0.021]
+  JEV16                    AUC 0.782 [0.748, 0.814]   écart avec la transcription fournie -0.008 [-0.022, +0.007]
+  harrier + JEV16          AUC 0.797 [0.764, 0.824]   écart avec la transcription fournie -0.025 [-0.039, -0.012]
+=== base, m100
+  TF-IDF                   AUC 0.652 [0.613, 0.690]   écart avec la transcription fournie -0.017 [-0.045, +0.014]
+  harrier                  AUC 0.692 [0.654, 0.727]   écart avec la transcription fournie -0.043 [-0.067, -0.018]
+  JEV16                    AUC 0.667 [0.627, 0.703]   écart avec la transcription fournie -0.047 [-0.073, -0.017]
+  harrier + JEV16          AUC 0.695 [0.657, 0.731]   écart avec la transcription fournie -0.043 [-0.065, -0.018]
+=== base, m200
+  TF-IDF                   AUC 0.701 [0.663, 0.735]   écart avec la transcription fournie -0.010 [-0.034, +0.015]
+  harrier                  AUC 0.711 [0.673, 0.745]   écart avec la transcription fournie -0.070 [-0.090, -0.048]
+  JEV16                    AUC 0.690 [0.650, 0.727]   écart avec la transcription fournie -0.043 [-0.064, -0.021]
+  harrier + JEV16          AUC 0.713 [0.675, 0.748]   écart avec la transcription fournie -0.065 [-0.085, -0.045]
+=== base, complet
+  TF-IDF                   AUC 0.723 [0.688, 0.755]   écart avec la transcription fournie -0.034 [-0.051, -0.017]
+  harrier                  AUC 0.731 [0.695, 0.763]   écart avec la transcription fournie -0.069 [-0.089, -0.047]
+  JEV16                    AUC 0.760 [0.725, 0.792]   écart avec la transcription fournie -0.030 [-0.052, -0.008]
+  harrier + JEV16          AUC 0.769 [0.735, 0.799]   écart avec la transcription fournie -0.053 [-0.071, -0.033]
+=== tiny, m100
+  TF-IDF                   AUC 0.648 [0.609, 0.682]   écart avec la transcription fournie -0.021 [-0.054, +0.016]
+  harrier                  AUC 0.691 [0.653, 0.728]   écart avec la transcription fournie -0.043 [-0.071, -0.015]
+  JEV16                    AUC 0.637 [0.596, 0.677]   écart avec la transcription fournie -0.076 [-0.106, -0.043]
+  harrier + JEV16          AUC 0.677 [0.639, 0.716]   écart avec la transcription fournie -0.061 [-0.088, -0.033]
+=== tiny, m200
+  TF-IDF                   AUC 0.668 [0.631, 0.702]   écart avec la transcription fournie -0.042 [-0.071, -0.012]
+  harrier                  AUC 0.712 [0.674, 0.747]   écart avec la transcription fournie -0.069 [-0.094, -0.041]
+  JEV16                    AUC 0.683 [0.643, 0.720]   écart avec la transcription fournie -0.050 [-0.077, -0.022]
+  harrier + JEV16          AUC 0.713 [0.674, 0.748]   écart avec la transcription fournie -0.065 [-0.090, -0.041]
+=== tiny, complet
+  TF-IDF                   AUC 0.711 [0.675, 0.743]   écart avec la transcription fournie -0.046 [-0.069, -0.022]
+  harrier                  AUC 0.736 [0.697, 0.769]   écart avec la transcription fournie -0.064 [-0.089, -0.040]
+  JEV16                    AUC 0.751 [0.716, 0.785]   écart avec la transcription fournie -0.039 [-0.065, -0.013]
+  harrier + JEV16          AUC 0.764 [0.727, 0.797]   écart avec la transcription fournie -0.058 [-0.082, -0.034]
+=== fournie, chaîne DGX, m100
+  TF-IDF                   AUC 0.669 [0.630, 0.705]   écart avec la transcription fournie +0.000 [+0.000, +0.000]
+  harrier                  AUC 0.735 [0.699, 0.769]   écart avec la transcription fournie +0.000 [+0.000, +0.000]
+  JEV16                    AUC 0.714 [0.676, 0.749]   écart avec la transcription fournie +0.000 [-0.000, +0.001]
+  harrier + JEV16          AUC 0.739 [0.701, 0.771]   écart avec la transcription fournie +0.000 [-0.000, +0.001]
+=== fournie, chaîne DGX, m200
+  TF-IDF                   AUC 0.711 [0.673, 0.743]   écart avec la transcription fournie +0.000 [+0.000, +0.000]
+  harrier                  AUC 0.781 [0.746, 0.813]   écart avec la transcription fournie +0.000 [+0.000, +0.000]
+  JEV16                    AUC 0.733 [0.695, 0.767]   écart avec la transcription fournie +0.000 [-0.000, +0.001]
+  harrier + JEV16          AUC 0.779 [0.745, 0.809]   écart avec la transcription fournie +0.000 [-0.000, +0.000]
+=== fournie, chaîne DGX, complet
+  TF-IDF                   AUC 0.757 [0.723, 0.792]   écart avec la transcription fournie +0.000 [+0.000, +0.000]
+  harrier                  AUC 0.801 [0.767, 0.828]   écart avec la transcription fournie +0.000 [+0.000, +0.000]
+  JEV16                    AUC 0.791 [0.758, 0.821]   écart avec la transcription fournie +0.001 [+0.000, +0.001]
+  harrier + JEV16          AUC 0.822 [0.792, 0.848]   écart avec la transcription fournie +0.000 [+0.000, +0.001]
+=== encodeur, complet
+  moyenne et écart-type    AUC 0.625 [0.589, 0.662]   écart avec la transcription fournie -0.176 [-0.213, -0.134]
+=== fenêtres texte, complet
+  harrier                  AUC 0.763 [0.728, 0.795]   écart avec la transcription fournie -0.038 [-0.057, -0.017]
+=== fenêtres texte, t30
+  harrier                  AUC 0.695 [0.655, 0.731]
+=== fenêtres texte, t60
+  harrier                  AUC 0.746 [0.710, 0.780]
+=== fenêtres texte, t90
+  harrier                  AUC 0.764 [0.729, 0.797]
+=== fenêtres texte, t120
+  harrier                  AUC 0.770 [0.738, 0.802]
+=== fenêtres texte, t180
+  harrier                  AUC 0.776 [0.742, 0.807]
+=== fenêtres texte, t300
+  harrier                  AUC 0.770 [0.735, 0.800]
+=== élève audio, complet
+  harrier                  AUC 0.752 [0.716, 0.786]   écart avec la transcription fournie -0.049 [-0.071, -0.025]
+=== élève audio, t30
+  harrier                  AUC 0.680 [0.641, 0.717]
+=== élève audio, t60
+  harrier                  AUC 0.730 [0.692, 0.764]
+=== élève audio, t90
+  harrier                  AUC 0.736 [0.700, 0.771]
+=== élève audio, t120
+  harrier                  AUC 0.747 [0.711, 0.782]
+=== élève audio, t180
+  harrier                  AUC 0.756 [0.719, 0.790]
+=== élève audio, t300
+  harrier                  AUC 0.755 [0.719, 0.790]
+=== contrôle : mêmes appels calculés sur Modal et sur le DGX (cosinus harrier, ou écart max des réponses JEV)
+  m100 call_10 : 1.000000, même texte : True
+  m100 call_158 : 1.000000, même texte : True
+  m200 call_10 : 1.000000, même texte : True
+  m200 call_158 : 1.000000, même texte : True
+  complet call_10 : 1.000000, même texte : True
+  complet call_158 : 1.000000, même texte : True
+  t30 call_10 : 1.000000, même texte : True
+  t30 call_158 : 1.000000, même texte : True
+  t60 call_10 : 1.000000, même texte : True
+  t60 call_158 : 1.000000, même texte : True
+  t90 call_10 : 1.000000, même texte : True
+  t90 call_158 : 1.000000, même texte : True
+  t120 call_10 : 1.000000, même texte : True
+  t120 call_158 : 1.000000, même texte : True
+  t180 call_10 : 1.000000, même texte : True
+  t180 call_158 : 1.000000, même texte : True
+  t300 call_10 : 1.000000, même texte : True
+  t300 call_158 : 1.000000, même texte : True
+  jev_m100 call_10 : 0.000004
+  jev_m100 call_158 : 0.000004
+  jev_m200 call_10 : 0.000006
+  jev_m200 call_158 : 0.002058
+  jev_complet call_10 : 0.000006
+  jev_complet call_158 : 0.000004
+  jev_t30 call_10 : 0.000004
+  jev_t30 call_158 : 0.001517
+  jev_t60 call_10 : 0.005180
+  jev_t60 call_158 : 0.002366
+  jev_t90 call_10 : 0.000006
+  jev_t90 call_158 : 0.000004
+  jev_t120 call_10 : 0.000006
+  jev_t120 call_158 : 0.000004
+  jev_t180 call_10 : 0.000006
+  jev_t180 call_158 : 0.000004
+  jev_t300 call_10 : 0.000006
+  jev_t300 call_158 : 0.000004
