@@ -1,0 +1,69 @@
+{
+ "large-v3": {
+  "wer_fournie": 0.2236730621756643,
+  "wer_large-v3": 0.0,
+  "mots": 687206
+ },
+ "large-v3-turbo": {
+  "wer_fournie": 0.24348052682912302,
+  "wer_large-v3": 0.23777745305764594,
+  "mots": 682513
+ },
+ "small": {
+  "wer_fournie": 0.2957613931637295,
+  "wer_large-v3": 0.29607510776649376,
+  "mots": 642174
+ },
+ "base": {
+  "wer_fournie": 0.4130188440433912,
+  "wer_large-v3": 0.41314239789581353,
+  "mots": 652869
+ },
+ "tiny": {
+  "wer_fournie": 0.5368653816086306,
+  "wer_large-v3": 0.532679184627749,
+  "mots": 626193
+ },
+ "fournie": {
+  "mots": 672031
+ },
+ "direct_t30": {
+  "appels": 188,
+  "wer_coupe": 0.06535585710329549,
+  "mots_coupe": 10839,
+  "mots_seul": 10900
+ },
+ "direct_t60": {
+  "appels": 188,
+  "wer_coupe": 0.05878750765462339,
+  "mots_coupe": 22888,
+  "mots_seul": 22925
+ },
+ "direct_t120": {
+  "appels": 187,
+  "wer_coupe": 0.07566257890374274,
+  "mots_coupe": 47143,
+  "mots_seul": 47444
+ },
+ "direct_t300": {
+  "appels": 184,
+  "wer_coupe": 0.11903910348116356,
+  "mots_coupe": 117965,
+  "mots_seul": 118468
+ },
+ "large-v3-lot": {
+  "wer_fournie": 0.37210992234556595,
+  "mots": 462692
+ },
+ "recette_exacte": {
+  "appels": 43,
+  "mots_fournis": 25602,
+  "wer_exacte_fournie": 0.118724850568426,
+  "wer_notre_passage_fournie": 0.27761065749892566,
+  "wer_lot_fournie": 0.4816189397194984,
+  "appels_identiques": 25
+ },
+ "large-v3_boucles": 10,
+ "large-v3-lot_boucles": 4,
+ "fournie_boucles": 3
+}
