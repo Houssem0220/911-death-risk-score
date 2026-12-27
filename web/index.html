@@ -8,135 +8,176 @@
 <style>
 :root {
   color-scheme: light;
-  --page: #f4f4f2; --surface: #ffffff; --texte: #191919; --texte-2: #5f5f5f; --trait: #dcdcd8; --grille: #ececea;
-  --serie: #257de0; --serie-fond: #e6f0fc; --avis: #fff4dc; --avis-trait: #e3b341;
+  --page: #f2f3f5; --surface: #ffffff; --texte: #16181d; --texte-2: #5d6470; --trait: #dde0e5; --grille: #eceef1;
+  --serie: #2f6fd8; --serie-fond: #e8f0fc;
+  --bas: #1f9d6b; --moyen: #df9416; --haut: #d9363e; --rassurant: #1f9d6b; --info: #2f6fd8;
+  --bas-fond: #e3f5ec; --moyen-fond: #fdf1dc; --haut-fond: #fde6e7;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --page: #101010; --surface: #191919; --texte: #efefef; --texte-2: #a6a6a6; --trait: #383838; --grille: #2a2a2a;
-    --serie: #338ced; --serie-fond: #16283c; --avis: #2e2611; --avis-trait: #a8801f;
+    --page: #0e1014; --surface: #171a20; --texte: #eef0f3; --texte-2: #a3a9b4; --trait: #2c313a; --grille: #232830;
+    --serie: #5b97ee; --serie-fond: #18263b;
+    --bas: #3cc48a; --moyen: #f0b43c; --haut: #f25c63; --rassurant: #3cc48a; --info: #5b97ee;
+    --bas-fond: #13291f; --moyen-fond: #2e2410; --haut-fond: #331517;
   }
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--page); color: var(--texte); font: 16px/1.5 system-ui, "Segoe UI", sans-serif; }
-main { max-width: 920px; margin: 0 auto; padding: 32px 20px 48px; display: grid; gap: 20px; }
+main { max-width: 980px; margin: 0 auto; padding: 28px 20px 48px; display: grid; gap: 18px; }
 main > *, .carte > * { min-width: 0; }
-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 20px; }
-h1 { font-size: 24px; line-height: 1.25; margin: 0; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 20px; }
+h1 { font-size: 24px; line-height: 1.25; margin: 0; display: flex; align-items: center; gap: 10px; }
+h1 .logo { width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; background: var(--haut); color: #fff; font-size: 19px; }
 h2 { font-size: 16px; margin: 0; }
 .doux { color: var(--texte-2); font-size: 14px; }
-.carte { background: var(--surface); border: 1px solid var(--trait); border-radius: 10px; padding: 20px; display: grid; gap: 14px; }
+.etat-serveur { font-size: 14px; color: var(--texte-2); display: flex; align-items: center; gap: 8px; }
+.etat-serveur::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--moyen); }
+.etat-serveur.ok::before { background: var(--bas); }
+.etat-serveur.ko::before { background: var(--haut); }
+.carte { background: var(--surface); border: 1px solid var(--trait); border-radius: 14px; padding: 20px; display: grid; gap: 14px; box-shadow: 0 1px 2px rgb(0 0 0 / .04); }
 button, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
 :focus-visible { outline: 2px solid var(--serie); outline-offset: 2px; }
 .onglets { display: flex; gap: 20px; border-bottom: 1px solid var(--trait); }
 .onglets button { background: none; border: 0; border-bottom: 2px solid transparent; padding: 0 0 8px; color: var(--texte-2); }
 .onglets button[aria-selected="true"] { color: var(--texte); border-color: var(--serie); font-weight: 600; }
-.depot { display: grid; place-items: center; text-align: center; gap: 2px; min-height: 124px; padding: 16px; border: 1.5px dashed var(--trait); border-radius: 8px; cursor: pointer; overflow-wrap: anywhere; }
+.depot { display: grid; place-items: center; text-align: center; gap: 2px; min-height: 110px; padding: 16px; border: 1.5px dashed var(--trait); border-radius: 10px; cursor: pointer; overflow-wrap: anywhere; transition: background .2s, border-color .2s; }
 .depot:hover, .depot.dessus { border-color: var(--serie); background: var(--serie-fond); }
 .depot:focus-within { outline: 2px solid var(--serie); outline-offset: 2px; }
 .depot input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-textarea { width: 100%; min-height: 160px; padding: 12px; border: 1px solid var(--trait); border-radius: 8px; background: var(--surface); resize: vertical; }
-.options { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; }
+textarea { width: 100%; min-height: 150px; padding: 12px; border: 1px solid var(--trait); border-radius: 10px; background: var(--surface); resize: vertical; }
+.options { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; }
 .options label { display: flex; gap: 8px; align-items: center; }
-select { padding: 6px 8px; border: 1px solid var(--trait); border-radius: 6px; background: var(--surface); }
-input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--serie); }
-.principal { background: var(--texte); color: var(--surface); border: 0; border-radius: 8px; padding: 9px 20px; font-weight: 600; }
-.principal:disabled { opacity: .4; cursor: default; }
-.secondaire { background: none; border: 1px solid var(--trait); border-radius: 8px; padding: 6px 14px; }
+select { padding: 6px 8px; border: 1px solid var(--trait); border-radius: 8px; background: var(--surface); }
+input[type="checkbox"] { width: 17px; height: 17px; accent-color: var(--serie); }
+.principal { background: var(--serie); color: #fff; border: 0; border-radius: 10px; padding: 10px 26px; font-weight: 600; box-shadow: 0 2px 6px rgb(47 111 216 / .3); }
+.principal:disabled { opacity: .4; cursor: default; box-shadow: none; }
+.secondaire { background: none; border: 1px solid var(--trait); border-radius: 8px; padding: 5px 14px; }
 .ligne { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between; align-items: center; }
 .nom { font-weight: 600; overflow-wrap: anywhere; }
 progress { width: 100%; height: 6px; appearance: none; border: 0; border-radius: 3px; overflow: hidden; background: var(--serie-fond); }
 progress::-webkit-progress-bar { background: var(--serie-fond); }
-progress::-webkit-progress-value { background: var(--serie); }
+progress::-webkit-progress-value { background: var(--serie); transition: width .4s; }
 progress::-moz-progress-bar { background: var(--serie); }
-.score { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; }
-.valeur { font-size: 60px; line-height: 1; font-weight: 600; }
-.score p { margin: 0; flex: 1 1 320px; }
-.avis { margin: 0; padding: 10px 14px; background: var(--avis); border: 1px solid var(--avis-trait); border-radius: 8px; }
-.trace { position: relative; }
-svg { display: block; width: 100%; overflow: visible; }
-svg text { fill: var(--texte-2); font-size: 12px; font-variant-numeric: tabular-nums; }
-svg .fin { fill: var(--texte); font-size: 14px; font-weight: 600; }
-.bulle { position: absolute; top: 0; pointer-events: none; background: var(--surface); border: 1px solid var(--trait); border-radius: 6px; padding: 6px 10px; font-size: 13px; line-height: 1.35; white-space: nowrap; box-shadow: 0 2px 8px rgb(0 0 0 / .12); }
-.bulle b { display: block; font-size: 16px; }
+
+/* Tableau de bord : jauge à gauche, faits à droite */
+.tableau { display: grid; grid-template-columns: 190px 1fr; gap: 20px 28px; align-items: center; }
+.jauge { position: relative; width: 190px; height: 170px; border-radius: 50%; }
+.jauge svg { width: 190px; height: 190px; }
+.jauge .fond { stroke: var(--grille); }
+.jauge .arc { transition: stroke-dasharray .7s ease, stroke .4s; }
+.jauge .centre { position: absolute; inset: 0 0 18px; display: grid; place-content: center; text-align: center; }
+.jauge .valeur { font-size: 46px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.jauge .niveau { margin-top: 6px; font-weight: 700; font-size: 15px; padding: 2px 12px; border-radius: 99px; justify-self: center; }
+.niv-bas { color: var(--bas); background: var(--bas-fond); }
+.niv-moyen { color: var(--moyen); background: var(--moyen-fond); }
+.niv-haut { color: var(--haut); background: var(--haut-fond); }
+.droite { display: grid; gap: 12px; align-content: center; }
+.lecture { margin: 0; color: var(--texte-2); font-size: 14px; }
+
+.avis { margin: 0; padding: 8px 12px; background: var(--moyen-fond); border-radius: 8px; font-size: 14px; }
+
 audio { width: 100%; }
-summary { cursor: pointer; }
-table { border-collapse: collapse; margin-top: 10px; font-size: 14px; font-variant-numeric: tabular-nums; }
+summary { cursor: pointer; color: var(--texte-2); font-size: 14px; }
+details[open] summary { margin-bottom: 8px; }
+.savoir { font-size: 14px; color: var(--texte-2); display: grid; gap: 6px; }
+.savoir ul { margin: 0; padding-left: 18px; }
+
+/* Courbe */
+.trace { position: relative; }
+.trace svg { display: block; width: 100%; overflow: visible; }
+svg text { fill: var(--texte-2); font-size: 12px; font-variant-numeric: tabular-nums; }
+svg .fin { fill: var(--texte); font-size: 15px; font-weight: 700; }
+svg .zone { font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.bulle { position: absolute; top: 0; pointer-events: none; background: var(--surface); border: 1px solid var(--trait); border-radius: 8px; padding: 7px 11px; font-size: 13px; line-height: 1.4; box-shadow: 0 4px 14px rgb(0 0 0 / .14); max-width: 260px; z-index: 2; }
+.bulle b { display: block; font-size: 17px; }
+table { border-collapse: collapse; margin-top: 4px; font-size: 14px; font-variant-numeric: tabular-nums; }
 th, td { text-align: right; padding: 4px 18px 4px 0; border-bottom: 1px solid var(--grille); font-weight: 400; }
 th { color: var(--texte-2); }
-.faits { list-style: none; margin: 0; padding: 0; }
-.faits li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 20px; padding: 7px 0; border-bottom: 1px solid var(--grille); }
-.faits li:last-child { border: 0; }
+
+/* Transcription */
 .dit { max-height: 380px; overflow-y: auto; display: grid; gap: 2px; }
-.dit button { display: grid; grid-template-columns: 52px 1fr; gap: 8px; text-align: left; background: none; border: 0; border-radius: 6px; padding: 4px 6px; }
+.dit button { display: grid; grid-template-columns: 52px 1fr auto; gap: 8px; text-align: left; background: none; border: 0; border-radius: 8px; padding: 4px 6px; align-items: start; }
 .dit button:hover, .dit button.joue { background: var(--serie-fond); }
 .dit time { color: var(--texte-2); font-size: 14px; font-variant-numeric: tabular-nums; }
+.dit .badges { font-size: 16px; letter-spacing: 2px; }
 .dit p { margin: 0; white-space: pre-wrap; }
-@media (max-width: 560px) { main { padding: 20px 16px 32px; } .carte { padding: 16px; } .valeur { font-size: 48px; } }
+footer { font-size: 13px; color: var(--texte-2); }
+@media (max-width: 640px) {
+  main { padding: 18px 14px 32px; } .carte { padding: 16px; }
+  .tableau { grid-template-columns: 1fr; justify-items: center; } .droite { justify-items: center; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
 <main>
   <header>
-    <h1>Score d'un appel d'urgence</h1>
-    <span class="doux" id="serveur" role="status">Connexion au programme</span>
+    <h1><span class="logo" aria-hidden="true">✚</span>Score d'un appel d'urgence</h1>
+    <span class="etat-serveur" id="serveur" role="status">Connexion au programme</span>
   </header>
 
   <form class="carte" id="formulaire">
     <div class="onglets" role="tablist">
-      <button type="button" role="tab" id="onglet-son" aria-controls="zone-son" aria-selected="true">Enregistrement</button>
-      <button type="button" role="tab" id="onglet-texte" aria-controls="zone-texte" aria-selected="false">Transcription</button>
+      <button type="button" role="tab" id="onglet-son" aria-controls="zone-son" aria-selected="true">🎧 Enregistrement</button>
+      <button type="button" role="tab" id="onglet-texte" aria-controls="zone-texte" aria-selected="false">📝 Transcription</button>
     </div>
     <div id="zone-son" role="tabpanel" aria-labelledby="onglet-son">
       <label class="depot" id="depot">
         <input type="file" id="fichier" accept="audio/*,.mp3,.wav,.m4a,.ogg,.flac">
         <span id="choisi"><b>Déposer un enregistrement</b> ou cliquer pour le choisir</span>
-        <span class="doux">Appel en anglais, mp3, wav ou m4a. Il reste sur cet ordinateur.</span>
+        <span class="doux">Appel en anglais. Il reste sur cet ordinateur.</span>
       </label>
     </div>
     <div id="zone-texte" role="tabpanel" aria-labelledby="onglet-texte" hidden>
       <textarea id="texte" aria-label="Transcription de l'appel, en anglais" placeholder="Coller ici la transcription de l'appel, en anglais"></textarea>
     </div>
-    <div class="options">
-      <label id="choix-whisper">Transcription
-        <select id="whisper"><option value="small">précise (Whisper small)</option><option value="base">rapide (Whisper base)</option></select>
-      </label>
-      <label><input type="checkbox" id="faits"> Chercher aussi les faits (plus long)</label>
-      <label><input type="checkbox" id="en_cours"> L'appel n'est pas terminé</label>
-    </div>
     <div class="ligne">
-      <span class="doux" id="precision"></span>
+      <div class="options">
+        <label title="harrier + UltraBERT-JEV : meilleur modèle de l'étude, environ 2 min de plus sur processeur"><input type="checkbox" id="faits" checked> Score complet (harrier + JEV)</label>
+        <label id="choix-pas">Un point toutes les
+          <select id="pas"><option value="5">5 s</option><option value="10" selected>10 s</option><option value="30">30 s</option><option value="60">1 min</option></select>
+        </label>
+        <label id="choix-whisper">Transcription
+          <select id="whisper"><option value="small">précise</option><option value="base">rapide</option></select>
+        </label>
+        <label><input type="checkbox" id="en_cours"> Appel pas terminé</label>
+      </div>
       <button class="principal" id="lancer" disabled>Analyser</button>
     </div>
   </form>
 
-  <section class="carte" id="suivi" hidden aria-live="polite">
-    <div class="ligne"><span class="nom" id="nom"></span><span class="ligne"><span class="doux" id="etat"></span><button type="button" class="secondaire" id="arreter">Arrêter</button></span></div>
+  <section class="carte" id="suivi" hidden>
+    <div class="ligne"><span class="nom" id="nom"></span><span class="ligne"><span class="doux" id="etat" role="status"></span><button type="button" class="secondaire" id="arreter">Arrêter</button></span></div>
     <progress id="avance" max="1" value="0" aria-label="Avancement de la transcription"></progress>
-    <div id="avis" style="display:grid;gap:8px" hidden></div>
-    <div class="score" id="score" hidden><span class="valeur" id="valeur"></span><p id="lecture"></p></div>
+    <div class="tableau" id="tableau" hidden>
+      <div class="jauge" id="jauge">
+        <svg viewBox="0 0 190 190" aria-hidden="true">
+          <circle class="fond" cx="95" cy="95" r="76" fill="none" stroke-width="16" stroke-linecap="round" transform="rotate(135 95 95)"></circle>
+          <circle class="arc" id="arc" cx="95" cy="95" r="76" fill="none" stroke-width="16" stroke-linecap="round" transform="rotate(135 95 95)"></circle>
+        </svg>
+        <div class="centre"><span class="valeur" id="valeur"></span><span class="niveau" id="niveau"></span></div>
+      </div>
+      <div class="droite">
+        <p class="lecture" id="lecture"></p>
+      </div>
+    </div>
     <audio id="lecteur" controls hidden></audio>
+    <div id="avis" style="display:grid;gap:6px" hidden></div>
+    <details id="savoir" hidden><summary>À savoir sur ce score</summary><div class="savoir" id="savoir-texte"></div></details>
   </section>
 
   <section class="carte" id="courbe" hidden>
-    <div><h2>Score au fil de l'appel</h2><span class="doux" id="sous-titre"></span></div>
+    <div class="ligne"><h2>Le score au fil de l'appel</h2><span class="doux" id="sous-titre"></span></div>
     <div class="trace" id="trace"></div>
     <details><summary>Voir les valeurs</summary><table><thead><tr><th scope="col" id="col-temps">Temps</th><th scope="col">Mots</th><th scope="col">Score</th></tr></thead><tbody id="valeurs"></tbody></table></details>
   </section>
 
-  <section class="carte" id="carte-faits" hidden>
-    <div><h2>Faits repérés dans le texte, à vérifier</h2><span class="doux" id="type"></span></div>
-    <ul class="faits" id="reperes"></ul>
-    <details><summary>Faits non repérés, sans être exclus</summary><ul class="faits" id="absents"></ul></details>
-    <span class="doux"><span id="faux"></span>Le pourcentage est la part des cas que le programme retrouve, mesurée sur 64 appels annotés. Certains taux reposent sur très peu de cas.</span>
-  </section>
-
   <section class="carte" id="carte-dit" hidden><h2>Transcription</h2><div class="dit" id="dit"></div></section>
 
-  <footer class="doux">Le score classe des appels, ce n'est pas une probabilité de décès. Il vient d'appels américains en anglais, dont 59 % sont liés à un décès. Démonstration, à ne pas utiliser pour décider d'un envoi de secours.</footer>
+  <footer>Le score classe des appels, ce n'est pas une probabilité de décès. Démonstration, à ne pas utiliser pour décider d'un envoi de secours.</footer>
 </main>
 
 <script>
@@ -145,7 +186,15 @@ const fr = (x, d = 2) => x.toFixed(d).replace(".", ",");
 const pc = x => Math.round(100 * x) + " %";
 const mn = s => Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
 const el = (n, texte, classe) => { const e = document.createElement(n); if (texte != null) e.textContent = texte; if (classe) e.className = classe; return e; };
-let mode = "son", son = null, analyse = null, dernier = null, minuteur = null, infos = null, debutTr = null, choisi = null;
+const noeud = (n, a, texte) => { const e = document.createElementNS(SVG, n); for (const k in a) e.setAttribute(k, a[k]); if (texte != null) e.textContent = texte; return e; };
+let mode = "son", son = null, analyse = null, dernier = null, minuteur = null, infos = null, debutTr = null, choisi = null, geo = null;
+
+const NIVEAUX = { bas: ["Score bas", "var(--bas)"], moyen: ["Score moyen", "var(--moyen)"], haut: ["Score élevé", "var(--haut)"] };
+
+function niveau(score, m = "leger") {
+  const p = infos?.paliers?.[m] || [1 / 3, 2 / 3];
+  return score < p[0] ? "bas" : score < p[1] ? "moyen" : "haut";
+}
 
 async function demander(url, options = {}) {
   const r = await fetch(url, { ...options, headers: { "X-Page": "esensia" } });
@@ -155,20 +204,16 @@ async function demander(url, options = {}) {
 }
 
 async function etatServeur() {
+  const e$ = $("serveur");
   try {
     infos = await demander("/infos");
     const e = infos.modeles;
-    $("serveur").textContent = e === "prets" ? "Prêt, sur " + (infos.appareil === "cpu" ? "processeur" : "carte graphique")
-      : e === "chargement" ? "Chargement des modèles (plus long la première fois)" : e;
-    precision();
-    if (e === "chargement") setTimeout(etatServeur, 1500);
-  } catch { $("serveur").textContent = "Programme arrêté. Relancer python serveur.py"; setTimeout(etatServeur, 3000); }
-}
-
-function precision() {
-  if (!infos) return;
-  const a = infos.auc[($("faits").checked ? "complet" : "leger") + "|" + $("whisper").value];
-  $("precision").textContent = mode === "son" && a && !$("en_cours").checked ? `AUC mesurée avec ce réglage : ${fr(a[0])} (1 = classement parfait, 0,5 = hasard)` : "";
+    const f = infos.faits || "prets", fOk = f === "prets";
+    e$.textContent = e === "prets" ? "Prêt, sur " + (infos.appareil === "cpu" ? "processeur" : "carte graphique") + (fOk ? "" : f.startsWith("erreur") ? " · score complet indisponible" : " · score complet en chargement")
+      : e === "chargement" ? "Chargement des modèles" : e;
+    e$.className = "etat-serveur " + (e === "prets" && fOk ? "ok" : e === "chargement" || e === "prets" ? "" : "ko");
+    if (e === "chargement" || (e === "prets" && !fOk && !f.startsWith("erreur"))) setTimeout(etatServeur, 1500);
+  } catch { e$.textContent = "Programme arrêté : relancer lancer_site.bat"; e$.className = "etat-serveur ko"; setTimeout(etatServeur, 3000); }
 }
 
 function pret() { $("lancer").disabled = mode === "son" ? !son : !$("texte").value.trim(); }
@@ -176,18 +221,17 @@ function pret() { $("lancer").disabled = mode === "son" ? !son : !$("texte").val
 function onglet(m) {
   mode = m;
   for (const x of ["son", "texte"]) { $("onglet-" + x).setAttribute("aria-selected", x === m); $("zone-" + x).hidden = x !== m; }
-  $("choix-whisper").hidden = m !== "son";
-  pret(); precision();
+  $("choix-whisper").hidden = $("choix-pas").hidden = m !== "son";
+  pret();
 }
 $("onglet-son").onclick = () => onglet("son");
 $("onglet-texte").onclick = () => onglet("texte");
 $("texte").oninput = pret;
-for (const x of ["whisper", "faits", "en_cours"]) $(x).onchange = precision;
 
 function prendre(f) {
   if (!f) return;
   son = f;
-  $("choisi").replaceChildren(el("b", f.name), ` (${fr(f.size / 1048576, 1)} Mo)`);
+  $("choisi").replaceChildren("🎧 ", el("b", f.name), ` (${fr(f.size / 1048576, 1)} Mo)`);
   pret();
 }
 $("fichier").onchange = e => prendre(e.target.files[0]);
@@ -200,14 +244,15 @@ for (const t of ["dragover", "drop", "dragleave"]) $("depot").addEventListener(t
 $("formulaire").onsubmit = async e => {
   e.preventDefault();
   $("lancer").disabled = true;
-  const q = new URLSearchParams({ genre: mode, nom: mode === "son" ? son.name : "Transcription collée", whisper: $("whisper").value, faits: +$("faits").checked, en_cours: +$("en_cours").checked });
+  const q = new URLSearchParams({ genre: mode, nom: mode === "son" ? son.name : "Transcription collée", whisper: $("whisper").value, pas: $("pas").value, faits: +$("faits").checked, en_cours: +$("en_cours").checked });
   const lecteur = $("lecteur");
   if (lecteur.src) { lecteur.pause(); URL.revokeObjectURL(lecteur.src); lecteur.removeAttribute("src"); }
   lecteur.hidden = mode !== "son";
   if (mode === "son") lecteur.src = URL.createObjectURL(son);
-  for (const x of ["score", "avis", "courbe", "carte-faits", "carte-dit"]) $(x).hidden = true;
-  $("dit").replaceChildren(); $("suivi").hidden = false; $("nom").textContent = q.get("nom"); $("etat").textContent = "Envoi au programme";
-  dernier = null; debutTr = null; choisi = null; $("avance").hidden = false; $("avance").value = 0;
+  for (const x of ["tableau", "avis", "courbe", "carte-dit", "savoir"]) $(x).hidden = true;
+  $("dit").replaceChildren();
+  $("suivi").hidden = false; $("nom").textContent = q.get("nom"); $("etat").textContent = "Envoi au programme";
+  dernier = null; debutTr = null; choisi = null; geo = null; $("avance").hidden = false; $("avance").value = 0;
   try {
     analyse = (await demander("/analyser?" + q, { method: "POST", body: mode === "son" ? son : $("texte").value })).id;
     suivre();
@@ -235,37 +280,48 @@ function afficher(j) {
   const encours = !["fini", "erreur", "arret"].includes(j.etat);
   $("arreter").hidden = !encours || j.etat === "faits";
   $("etat").textContent = { attente: "En attente", preparation: j.message || "Préparation", score: "Calcul du score", faits: j.message, erreur: j.message, arret: j.message,
-    fini: `Terminé en ${j.calcul_s > 90 ? fr(j.calcul_s / 60, 1) + " min" : Math.round(j.calcul_s) + " s"}`,
+    fini: `✓ Terminé en ${j.calcul_s > 90 ? fr(j.calcul_s / 60, 1) + " min" : Math.round(j.calcul_s) + " s"}`,
     transcription: j.duree ? `Transcription : ${mn(j.lu)} sur ${mn(j.duree)}${j.etat === "transcription" ? reste(j) : ""}` : "" }[j.etat];
   $("avance").hidden = !encours;
   if (j.etat === "transcription") $("avance").value = j.lu / j.duree; else $("avance").removeAttribute("value");
 
-  const avis = j.avertissements.map(a => el("p", a[0].toUpperCase() + a.slice(1) + ".", "avis"));
-  if (j.appel_du_jeu) avis.push(el("span", `Appel du jeu de données reconnu (${j.appel_du_jeu}) : le score vient d'un modèle qui n'a pas appris cet événement.`, "doux"));
+  const avis = j.avertissements.map(a => el("p", "⚠️ " + a[0].toUpperCase() + a.slice(1) + ".", "avis"));
   $("avis").replaceChildren(...avis); $("avis").hidden = !avis.length;
 
-  const e = j.etapes.at(-1), r = j.resultat;
-  $("score").hidden = !e;
-  if (e) {
-    $("valeur").textContent = fr(r ? r.score : e.score);
-    $("lecture").textContent = !r ? `Score provisoire, ${e.secondes != null ? "à " + mn(e.secondes) + " de l'appel" : "après " + e.mots + " mots"}.`
-      : (r.rang == null ? "Appel en cours : score provisoire. " : `Plus haut que ${pc(r.rang)} des 700 appels du jeu de données. `)
-        + `Si 5 % des appels étaient liés à un décès, ce score correspondrait à un risque de ${fr(100 * r.risque, 1)} % (hypothèse, non vérifiée sur de vrais appels).`;
-  }
+  jauge(j); savoir(j);
   $("courbe").hidden = j.etapes.length < 2;
   if (j.etapes.length >= 2) courbe(j);
-  faits(j); dit(j);
+  dit(j);
 }
 
-function faits(j) {
-  $("carte-faits").hidden = !j.faits;
-  if (!j.faits) return;
-  $("type").textContent = "Type d'urgence le plus probable : " + j.type;
-  $("faux").textContent = infos ? `Environ ${pc(infos.faits_faux)} des faits affichés sont faux. ` : "";
-  const li = f => { const x = el("li"); x.append(el("span", f.nom[0].toUpperCase() + f.nom.slice(1)), el("span", `retrouvé dans ${pc(f.retrouves)} des cas (${f.cas} cas)`, "doux")); return x; };
-  const oui = j.faits.filter(f => f.repere).map(li);
-  $("reperes").replaceChildren(...(oui.length ? oui : [el("li", "Aucun")]));
-  $("absents").replaceChildren(...j.faits.filter(f => !f.repere).map(li));
+function jauge(j) {
+  const e = j.etapes.at(-1), r = j.resultat;
+  $("tableau").hidden = !e;
+  if (!e) return;
+  const v = r ? r.score : e.score, n = r ? (r.rang == null ? niveau(v, r.mode) : r.rang < 1 / 3 ? "bas" : r.rang < 2 / 3 ? "moyen" : "haut") : niveau(v);
+  const C = 2 * Math.PI * 76, arc = $("arc");
+  $("jauge").querySelector(".fond").setAttribute("stroke-dasharray", `${.75 * C} ${C}`);
+  arc.setAttribute("stroke-dasharray", `${.75 * C * Math.max(.01, v)} ${C}`);
+  arc.setAttribute("stroke", NIVEAUX[n][1]);
+  $("valeur").textContent = fr(v);
+  $("niveau").textContent = NIVEAUX[n][0]; $("niveau").className = "niveau niv-" + n;
+  $("lecture").textContent = !r ? `Provisoire, ${e.secondes != null ? "à " + mn(e.secondes) + " de l'appel" : "après " + e.mots + " mots"}`
+    : r.rang == null ? "Appel en cours : score provisoire" : `Plus haut que ${pc(r.rang)} des appels du jeu de données`;
+}
+
+function savoir(j) {
+  const r = j.resultat, lignes = [], auc = infos?.auc || {};
+  if (j.appel_du_jeu) lignes.push(`Appel du jeu de données reconnu (${j.appel_du_jeu}) : le score vient d'un modèle qui n'a pas appris cet événement.`);
+  lignes.push("Bas, moyen, élevé : par rapport aux 700 appels du jeu de données (américains, en anglais, dont 59 % liés à un décès).");
+  lignes.push("La courbe vient de harrier seul, assez rapide pour suivre l'appel.");
+  if (r) {
+    const a = auc[r.mode + "|" + j.options.whisper];
+    lignes.push((r.mode === "complet" ? "Score final : harrier + UltraBERT-JEV, le modèle retenu par l'étude." : "Score final : harrier seul (score complet non demandé).")
+      + (a && j.duree != null ? ` AUC mesurée avec ce réglage : ${fr(a[0])}.` : ""));
+    if (r.rang != null) lignes.push(`Si 5 % des appels étaient liés à un décès, ce score correspondrait à un risque de ${fr(100 * r.risque, 1)} % (hypothèse, non vérifiée sur de vrais appels).`);
+  }
+  $("savoir-texte").replaceChildren(...lignes.map(l => el("span", l)));
+  $("savoir").hidden = !j.etapes.length;
 }
 
 function dit(j) {
@@ -282,45 +338,63 @@ function dit(j) {
 
 function aller(t) { const l = $("lecteur"); if (!l.hidden) { l.currentTime = t; l.play(); } }
 
-const noeud = (n, a, texte) => { const e = document.createElementNS(SVG, n); for (const k in a) e.setAttribute(k, a[k]); if (texte != null) e.textContent = texte; return e; };
-let geo = null;
-
 function courbe(j) {
-  const temps = j.duree != null, E = j.etapes, boite = $("trace"), L = Math.max(280, boite.clientWidth), H = 240, g = 34, d = 46, h = 12, b = 26;
+  const temps = j.duree != null, E = j.etapes, boite = $("trace"), L = Math.max(300, boite.clientWidth), H = 260, g = 34, d = 50, h = 14, b = 26;
   const xmax = temps ? j.duree : E.at(-1).mots, val = e => temps ? e.secondes : e.mots;
   const X = v => g + (L - g - d) * v / xmax, Y = p => h + (H - h - b) * (1 - p);
-  $("sous-titre").textContent = "Modèle léger, qui relit tout le début de l'appel à chaque point" + (temps ? ". Cliquer sur la courbe pour écouter ce passage." : ".");
+  const [p1, p2] = infos?.paliers?.leger || [1 / 3, 2 / 3];
+  $("sous-titre").textContent = temps ? `Un point toutes les ${j.options.pas < 60 ? j.options.pas + " s" : "minute"}. Cliquer pour écouter.` : "Un point par début de texte.";
+  const cle = JSON.stringify([L, xmax, E, p1, p2]);
+  if (geo && geo.cle === cle) return;  // rien de nouveau : on ne redessine pas sous le pointeur
+
   const s = noeud("svg", { viewBox: `0 0 ${L} ${H}`, height: H, role: "img", tabindex: 0, "aria-label": `Score au fil de l'appel, de ${fr(E[0].score)} à ${fr(E.at(-1).score)}. Flèches gauche et droite pour lire les points.` });
-  for (const p of [0, .5, 1]) { s.append(noeud("line", { x1: g, x2: L - d, y1: Y(p), y2: Y(p), stroke: "var(--grille)" }), noeud("text", { x: g - 8, y: Y(p) + 4, "text-anchor": "end" }, String(p).replace(".", ","))); }
+  // zones colorées : bas, moyen, élevé
+  const defs = noeud("defs");
+  const deg = noeud("linearGradient", { id: "deg", gradientUnits: "userSpaceOnUse", x1: 0, x2: 0, y1: Y(0), y2: Y(1) });
+  for (const [o, c] of [[0, "--bas"], [p1, "--bas"], [p1, "--moyen"], [p2, "--moyen"], [p2, "--haut"], [1, "--haut"]]) deg.append(noeud("stop", { offset: o, "stop-color": `var(${c})` }));
+  defs.append(deg); s.append(defs);
+  for (const [a, z, c, nom] of [[0, p1, "--bas", "bas"], [p1, p2, "--moyen", "moyen"], [p2, 1, "--haut", "élevé"]]) {
+    s.append(noeud("rect", { x: g, width: L - g - d, y: Y(z), height: Y(a) - Y(z), fill: `var(${c})`, "fill-opacity": .07 }));
+    s.append(noeud("text", { x: g + 6, y: Y(z) + 14, class: "zone", fill: `var(${c})`, style: `fill: var(${c})` }, nom));
+  }
+  for (const p of [0, .5, 1]) s.append(noeud("text", { x: g - 8, y: Y(p) + 4, "text-anchor": "end" }, String(p).replace(".", ",")));
   const pas = (temps ? [15, 30, 60, 120, 300, 600, 900, 1800, 3600] : [20, 50, 100, 200, 500, 1000, 2000, 5000]).find(p => xmax / p <= (L < 500 ? 5 : 8)) || xmax;
   for (let v = 0; v <= xmax; v += pas) s.append(noeud("text", { x: X(v), y: H - 6, "text-anchor": "middle" }, temps ? mn(v) : v === 0 ? "0 mot" : v));
+
   const pts = E.map(e => [X(val(e)), Y(e.score)]), ligne = pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join("");
-  s.append(noeud("path", { d: `${ligne}L${pts.at(-1)[0]} ${Y(0)}L${pts[0][0]} ${Y(0)}Z`, fill: "var(--serie)", "fill-opacity": .1 }),
-    noeud("path", { d: ligne, fill: "none", stroke: "var(--serie)", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
-  const tete = noeud("line", { y1: h, y2: Y(0), stroke: "var(--texte)", "stroke-width": 1, visibility: "hidden" });
-  const croix = noeud("line", { y1: h, y2: Y(0), stroke: "var(--texte-2)", "stroke-width": 1, visibility: "hidden" });
-  const rond = noeud("circle", { r: 5, fill: "var(--serie)", stroke: "var(--surface)", "stroke-width": 2, visibility: "hidden" });
-  s.append(tete, croix, noeud("circle", { cx: pts.at(-1)[0], cy: pts.at(-1)[1], r: 5, fill: "var(--serie)", stroke: "var(--surface)", "stroke-width": 2 }),
-    noeud("text", { x: pts.at(-1)[0] + 10, y: pts.at(-1)[1] + 5, class: "fin" }, fr(E.at(-1).score)), rond);
+  s.append(noeud("path", { d: `${ligne}L${pts.at(-1)[0]} ${Y(0)}L${pts[0][0]} ${Y(0)}Z`, fill: "url(#deg)", "fill-opacity": .16 }),
+    noeud("path", { d: ligne, fill: "none", stroke: "url(#deg)", "stroke-width": 3, "stroke-linejoin": "round", "stroke-linecap": "round" }));
+  const couleur = sc => NIVEAUX[niveau(sc)][1];
+  s.append(...E.slice(0, -1).map((e, i) => noeud("circle", { cx: pts[i][0], cy: pts[i][1], r: 3.5, fill: couleur(e.score), stroke: "var(--surface)", "stroke-width": 1.5 })));
+
+  const tete = noeud("line", { y1: h, y2: Y(0), stroke: "var(--texte)", "stroke-width": 1.5, visibility: "hidden" });
+  const croix = noeud("line", { y1: h, y2: Y(0), stroke: "var(--texte-2)", "stroke-width": 1, "stroke-dasharray": "2 3", visibility: "hidden" });
+  const rond = noeud("circle", { r: 6, stroke: "var(--surface)", "stroke-width": 2, visibility: "hidden" });
+  const dern = E.at(-1);
+  s.append(tete, croix, noeud("circle", { cx: pts.at(-1)[0], cy: pts.at(-1)[1], r: 6, fill: couleur(dern.score), stroke: "var(--surface)", "stroke-width": 2 }),
+    noeud("text", { x: pts.at(-1)[0] + 10, y: pts.at(-1)[1] + 5, class: "fin" }, fr(dern.score)), rond);
   const bulle = el("div", null, "bulle"); bulle.hidden = true;
+  const placer = (x, y) => {
+    bulle.style.left = Math.min(Math.max(0, x > L / 2 ? x - bulle.offsetWidth - 14 : x + 14), L - bulle.offsetWidth) + "px";
+    bulle.style.top = Math.max(0, y) + "px";
+  };
   const montrer = i => {
     choisi = i; const oui = i != null;
     for (const e of [croix, rond]) e.setAttribute("visibility", oui ? "visible" : "hidden");
     bulle.hidden = !oui; if (!oui) return;
-    const [x, y] = pts[i], e = E[i];
-    croix.setAttribute("x1", x); croix.setAttribute("x2", x); rond.setAttribute("cx", x); rond.setAttribute("cy", y);
-    bulle.replaceChildren(el("b", fr(e.score)), (temps ? `à ${mn(e.secondes)}, ` : "après ") + `${e.mots} mots` + (e.regime === "fin" ? ", appel terminé" : ""));
-    bulle.style.left = Math.min(Math.max(0, x > L / 2 ? x - bulle.offsetWidth - 12 : x + 12), L - bulle.offsetWidth) + "px";
-    bulle.style.top = (y > H / 2 ? h : H - b - bulle.offsetHeight - 6) + "px";
+    const [x, y] = pts[i], e = E[i], n = niveau(e.score);
+    croix.setAttribute("x1", x); croix.setAttribute("x2", x); rond.setAttribute("cx", x); rond.setAttribute("cy", y); rond.setAttribute("fill", couleur(e.score));
+    bulle.replaceChildren(el("b", fr(e.score)), el("span", NIVEAUX[n][0], "niv-" + n), el("br"),
+      (temps ? `à ${mn(e.secondes)}, ` : "après ") + `${e.mots} mots` + (e.regime === "fin" ? ", appel terminé" : ""));
+    placer(x, y > H / 2 ? h : H - b - bulle.offsetHeight - 8);
   };
-  const pres = ev => { const x = (ev.clientX - s.getBoundingClientRect().left) * L / s.getBoundingClientRect().width; return pts.reduce((m, p, i) => Math.abs(p[0] - x) < Math.abs(pts[m][0] - x) ? i : m, 0); };
+  const xSouris = ev => (ev.clientX - s.getBoundingClientRect().left) * L / s.getBoundingClientRect().width;
+  const pres = ev => { const x = xSouris(ev); return pts.reduce((m, p, i) => Math.abs(p[0] - x) < Math.abs(pts[m][0] - x) ? i : m, 0); };
   s.onpointermove = ev => montrer(pres(ev));
   s.onpointerleave = s.onblur = () => montrer(null);
-  s.onclick = ev => { if (temps) aller(Math.min(xmax, Math.max(0, ((ev.clientX - s.getBoundingClientRect().left) * L / s.getBoundingClientRect().width - g) / (L - g - d) * xmax))); };
+  s.onclick = ev => { if (temps) aller(Math.min(xmax, Math.max(0, (xSouris(ev) - g) / (L - g - d) * xmax))); };
   s.onkeydown = ev => { const k = { ArrowLeft: -1, ArrowRight: 1 }[ev.key]; if (k) { ev.preventDefault(); montrer(Math.min(E.length - 1, Math.max(0, (choisi ?? (k > 0 ? -1 : E.length)) + k))); } };
   if (temps) s.style.cursor = "pointer";
-  const cle = JSON.stringify([L, xmax, E]);
-  if (geo && geo.cle === cle) return;  // rien de nouveau : on ne redessine pas sous le pointeur
   boite.replaceChildren(s, bulle);
   geo = { cle, tete, X, xmax };
   $("col-temps").hidden = !temps;
@@ -341,7 +415,7 @@ function lire() {
   });
 }
 $("lecteur").ontimeupdate = lire;
-addEventListener("resize", () => dernier && dernier.etapes.length >= 2 && courbe(dernier));
+addEventListener("resize", () => { geo = null; dernier && dernier.etapes.length >= 2 && courbe(dernier); });
 etatServeur();
 </script>
 </body>
