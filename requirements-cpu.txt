@@ -1,0 +1,12 @@
+# Sans GPU : serveur.py et mode léger de score_appel.py. Python 3.12, Linux ou Windows. PyTorch sans CUDA, beaucoup plus léger.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.11.0+cpu
+transformers==5.27.1
+sentence-transformers==6.3.0
+faster-whisper==1.2.1
+ctranslate2==4.7.1
+av==13.1.0
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.2
+scikit-learn==1.5.2

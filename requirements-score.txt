@@ -1,0 +1,13 @@
+# Pour score_appel.py, reproduire.py et src/systeme_entrainer.py. Python 3.12, Linux ou Windows (sur Mac : torch==2.11.0).
+# faster-whisper a besoin de CUDA 12 : c'est la raison de la version cu128 de PyTorch, qui fonctionne aussi sans GPU.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+transformers==5.27.1
+sentence-transformers==6.3.0
+faster-whisper==1.2.1
+ctranslate2==4.7.1
+av==13.1.0
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.2
+scikit-learn==1.5.2

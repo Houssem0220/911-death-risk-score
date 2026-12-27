@@ -1,0 +1,79 @@
+=== mode complet, transcription fournie, tête unique (hors pli)
+        40 : AUC 0.704 [0.666, 0.738]
+       100 : AUC 0.744 [0.708, 0.775]   tête propre à cette lecture 0.738, écart +0.006 [-0.002, +0.013]
+       200 : AUC 0.776 [0.743, 0.807]   tête propre à cette lecture 0.778, écart -0.002 [-0.008, +0.003]
+       400 : AUC 0.796 [0.764, 0.825]
+       800 : AUC 0.803 [0.771, 0.832]   (dont 313 appels encore en cours : 0.806)
+      1600 : AUC 0.801 [0.770, 0.831]   (dont 105 appels encore en cours : 0.752)
+   complet : AUC 0.805 [0.774, 0.833]   tête propre à cette lecture 0.822, écart -0.017 [-0.028, -0.006]
+  système réel, son transcrit par large-v3-exact, m100 : AUC 0.739 [0.702, 0.773]
+  système réel, son transcrit par large-v3-exact, m200 : AUC 0.771 [0.735, 0.803]
+  système réel, son transcrit par large-v3-exact, complet : AUC 0.800 [0.769, 0.828]
+  système réel, son transcrit par large-v3-turbo, m100 : AUC 0.737 [0.700, 0.772]
+  système réel, son transcrit par large-v3-turbo, m200 : AUC 0.768 [0.734, 0.800]
+  système réel, son transcrit par large-v3-turbo, complet : AUC 0.791 [0.759, 0.821]
+  système réel, son transcrit par small, m100 : AUC 0.732 [0.695, 0.764]
+  système réel, son transcrit par small, m200 : AUC 0.760 [0.726, 0.791]
+  système réel, son transcrit par small, complet : AUC 0.791 [0.759, 0.820]
+  système réel, son transcrit par base, m100 : AUC 0.705 [0.669, 0.740]
+  système réel, son transcrit par base, m200 : AUC 0.734 [0.699, 0.769]
+  système réel, son transcrit par base, complet : AUC 0.766 [0.734, 0.797]
+=== mode leger, transcription fournie, tête unique (hors pli)
+        40 : AUC 0.702 [0.665, 0.737]
+       100 : AUC 0.739 [0.704, 0.771]   tête propre à cette lecture 0.735, écart +0.005 [-0.005, +0.014]
+       200 : AUC 0.774 [0.740, 0.806]   tête propre à cette lecture 0.781, écart -0.007 [-0.014, +0.001]
+       400 : AUC 0.783 [0.750, 0.812]
+       800 : AUC 0.780 [0.746, 0.811]   (dont 313 appels encore en cours : 0.790)
+      1600 : AUC 0.775 [0.741, 0.806]   (dont 105 appels encore en cours : 0.750)
+   complet : AUC 0.776 [0.742, 0.807]   tête propre à cette lecture 0.801, écart -0.024 [-0.038, -0.009]
+  système réel, son transcrit par large-v3-exact, m100 : AUC 0.735 [0.699, 0.769]
+  système réel, son transcrit par large-v3-exact, m200 : AUC 0.768 [0.733, 0.800]
+  système réel, son transcrit par large-v3-exact, complet : AUC 0.773 [0.738, 0.805]
+  système réel, son transcrit par large-v3-turbo, m100 : AUC 0.727 [0.691, 0.762]
+  système réel, son transcrit par large-v3-turbo, m200 : AUC 0.760 [0.726, 0.793]
+  système réel, son transcrit par large-v3-turbo, complet : AUC 0.761 [0.726, 0.794]
+  système réel, son transcrit par small, m100 : AUC 0.729 [0.692, 0.764]
+  système réel, son transcrit par small, m200 : AUC 0.758 [0.722, 0.790]
+  système réel, son transcrit par small, complet : AUC 0.761 [0.726, 0.791]
+  système réel, son transcrit par base, m100 : AUC 0.699 [0.661, 0.735]
+  système réel, son transcrit par base, m200 : AUC 0.731 [0.693, 0.767]
+  système réel, son transcrit par base, complet : AUC 0.737 [0.699, 0.770]
+règle (perte d'au plus 0.01) : complet 100 oui, complet 200 oui, complet complet NON, leger 100 oui, leger 200 oui, leger complet NON
+=== pendant l'appel, mode complet : calibration de la tête unique
+  appel complet, calibration par longueur : AUC 0.803 (sans : 0.805), Brier 0.176, ECE 0.035
+  appel complet, calibration unique : AUC 0.800 (sans : 0.805), Brier 0.178, ECE 0.047
+        40 mots (696 appels, 59% de décès) : sans Brier 0.225, ECE 0.099 ; par longueur Brier 0.215, ECE 0.038 ; unique Brier 0.217, ECE 0.055
+       100 mots (682 appels, 59% de décès) : sans Brier 0.208, ECE 0.101 ; par longueur Brier 0.200, ECE 0.036 ; unique Brier 0.200, ECE 0.040
+       200 mots (640 appels, 59% de décès) : sans Brier 0.192, ECE 0.086 ; par longueur Brier 0.187, ECE 0.045 ; unique Brier 0.187, ECE 0.044
+       400 mots (516 appels, 60% de décès) : sans Brier 0.178, ECE 0.075 ; par longueur Brier 0.176, ECE 0.041 ; unique Brier 0.176, ECE 0.043
+     > 400 mots (516 appels, 60% de décès) : sans Brier 0.169, ECE 0.074 ; par longueur Brier 0.169, ECE 0.048 ; unique Brier 0.171, ECE 0.061
+  règle : calibration par longueur
+=== appel terminé, mode complet : tête du rapport
+  log-cotes sans calibration : AUC 0.822, publié 0.822, plus grand écart entre log-cotes 0.0000
+  SCORE FINAL, transcription fournie : AUC 0.819 [0.788, 0.845], Brier 0.169, ECE 0.028
+  SCORE FINAL, son transcrit par base : AUC 0.775 [0.741, 0.804], Brier 0.189, ECE 0.042
+  SCORE FINAL, son transcrit par large-v3-exact : AUC 0.815 [0.784, 0.841], Brier 0.171, ECE 0.029
+  SCORE FINAL, son transcrit par large-v3-turbo : AUC 0.802 [0.769, 0.829], Brier 0.177, ECE 0.040
+  SCORE FINAL, son transcrit par small : AUC 0.802 [0.770, 0.830], Brier 0.178, ECE 0.041
+=== pendant l'appel, mode leger : calibration de la tête unique
+  appel complet, calibration par longueur : AUC 0.774 (sans : 0.776), Brier 0.188, ECE 0.036
+  appel complet, calibration unique : AUC 0.770 (sans : 0.776), Brier 0.191, ECE 0.043
+        40 mots (696 appels, 59% de décès) : sans Brier 0.215, ECE 0.054 ; par longueur Brier 0.216, ECE 0.046 ; unique Brier 0.218, ECE 0.059
+       100 mots (682 appels, 59% de décès) : sans Brier 0.200, ECE 0.047 ; par longueur Brier 0.202, ECE 0.043 ; unique Brier 0.203, ECE 0.047
+       200 mots (640 appels, 59% de décès) : sans Brier 0.186, ECE 0.044 ; par longueur Brier 0.188, ECE 0.038 ; unique Brier 0.188, ECE 0.041
+       400 mots (516 appels, 60% de décès) : sans Brier 0.182, ECE 0.059 ; par longueur Brier 0.182, ECE 0.046 ; unique Brier 0.183, ECE 0.055
+     > 400 mots (516 appels, 60% de décès) : sans Brier 0.186, ECE 0.074 ; par longueur Brier 0.184, ECE 0.050 ; unique Brier 0.187, ECE 0.067
+  règle : calibration par longueur
+=== appel terminé, mode leger : tête du rapport
+  log-cotes sans calibration : AUC 0.801, publié 0.801, plus grand écart entre log-cotes 0.0000
+  SCORE FINAL, transcription fournie : AUC 0.798 [0.765, 0.825], Brier 0.179, ECE 0.037
+  SCORE FINAL, son transcrit par base : AUC 0.748 [0.710, 0.779], Brier 0.201, ECE 0.042
+  SCORE FINAL, son transcrit par large-v3-exact : AUC 0.794 [0.759, 0.822], Brier 0.182, ECE 0.041
+  SCORE FINAL, son transcrit par large-v3-turbo : AUC 0.775 [0.741, 0.805], Brier 0.189, ECE 0.044
+  SCORE FINAL, son transcrit par small : AUC 0.776 [0.742, 0.806], Brier 0.189, ECE 0.046
+=== reconnaissance des appels du jeu (même événement ; autre événement)
+  transcription fournie : (700, 0) sur 700 ; si l'appel n'était pas dans le jeu : 5 fausses
+  son transcrit par base : (676, 0) sur 700
+  son transcrit par large-v3-exact : (700, 0) sur 700
+  son transcrit par large-v3-turbo : (699, 0) sur 700
+  son transcrit par small : (694, 0) sur 700

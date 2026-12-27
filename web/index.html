@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Score d'un appel d'urgence</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  color-scheme: light;
+  --page: #f4f4f2; --surface: #ffffff; --texte: #191919; --texte-2: #5f5f5f; --trait: #dcdcd8; --grille: #ececea;
+  --serie: #257de0; --serie-fond: #e6f0fc; --avis: #fff4dc; --avis-trait: #e3b341;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #101010; --surface: #191919; --texte: #efefef; --texte-2: #a6a6a6; --trait: #383838; --grille: #2a2a2a;
+    --serie: #338ced; --serie-fond: #16283c; --avis: #2e2611; --avis-trait: #a8801f;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--page); color: var(--texte); font: 16px/1.5 system-ui, "Segoe UI", sans-serif; }
+main { max-width: 920px; margin: 0 auto; padding: 32px 20px 48px; display: grid; gap: 20px; }
+main > *, .carte > * { min-width: 0; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 20px; }
+h1 { font-size: 24px; line-height: 1.25; margin: 0; }
+h2 { font-size: 16px; margin: 0; }
+.doux { color: var(--texte-2); font-size: 14px; }
+.carte { background: var(--surface); border: 1px solid var(--trait); border-radius: 10px; padding: 20px; display: grid; gap: 14px; }
+button, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--serie); outline-offset: 2px; }
+.onglets { display: flex; gap: 20px; border-bottom: 1px solid var(--trait); }
+.onglets button { background: none; border: 0; border-bottom: 2px solid transparent; padding: 0 0 8px; color: var(--texte-2); }
+.onglets button[aria-selected="true"] { color: var(--texte); border-color: var(--serie); font-weight: 600; }
+.depot { display: grid; place-items: center; text-align: center; gap: 2px; min-height: 124px; padding: 16px; border: 1.5px dashed var(--trait); border-radius: 8px; cursor: pointer; overflow-wrap: anywhere; }
+.depot:hover, .depot.dessus { border-color: var(--serie); background: var(--serie-fond); }
+.depot:focus-within { outline: 2px solid var(--serie); outline-offset: 2px; }
+.depot input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+textarea { width: 100%; min-height: 160px; padding: 12px; border: 1px solid var(--trait); border-radius: 8px; background: var(--surface); resize: vertical; }
+.options { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; }
+.options label { display: flex; gap: 8px; align-items: center; }
+select { padding: 6px 8px; border: 1px solid var(--trait); border-radius: 6px; background: var(--surface); }
+input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--serie); }
+.principal { background: var(--texte); color: var(--surface); border: 0; border-radius: 8px; padding: 9px 20px; font-weight: 600; }
+.principal:disabled { opacity: .4; cursor: default; }
+.secondaire { background: none; border: 1px solid var(--trait); border-radius: 8px; padding: 6px 14px; }
+.ligne { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between; align-items: center; }
+.nom { font-weight: 600; overflow-wrap: anywhere; }
+progress { width: 100%; height: 6px; appearance: none; border: 0; border-radius: 3px; overflow: hidden; background: var(--serie-fond); }
+progress::-webkit-progress-bar { background: var(--serie-fond); }
+progress::-webkit-progress-value { background: var(--serie); }
+progress::-moz-progress-bar { background: var(--serie); }
+.score { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; }
+.valeur { font-size: 60px; line-height: 1; font-weight: 600; }
+.score p { margin: 0; flex: 1 1 320px; }
+.avis { margin: 0; padding: 10px 14px; background: var(--avis); border: 1px solid var(--avis-trait); border-radius: 8px; }
+.trace { position: relative; }
+svg { display: block; width: 100%; overflow: visible; }
+svg text { fill: var(--texte-2); font-size: 12px; font-variant-numeric: tabular-nums; }
+svg .fin { fill: var(--texte); font-size: 14px; font-weight: 600; }
+.bulle { position: absolute; top: 0; pointer-events: none; background: var(--surface); border: 1px solid var(--trait); border-radius: 6px; padding: 6px 10px; font-size: 13px; line-height: 1.35; white-space: nowrap; box-shadow: 0 2px 8px rgb(0 0 0 / .12); }
+.bulle b { display: block; font-size: 16px; }
+audio { width: 100%; }
+summary { cursor: pointer; }
+table { border-collapse: collapse; margin-top: 10px; font-size: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 4px 18px 4px 0; border-bottom: 1px solid var(--grille); font-weight: 400; }
+th { color: var(--texte-2); }
+.faits { list-style: none; margin: 0; padding: 0; }
+.faits li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 20px; padding: 7px 0; border-bottom: 1px solid var(--grille); }
+.faits li:last-child { border: 0; }
+.dit { max-height: 380px; overflow-y: auto; display: grid; gap: 2px; }
+.dit button { display: grid; grid-template-columns: 52px 1fr; gap: 8px; text-align: left; background: none; border: 0; border-radius: 6px; padding: 4px 6px; }
+.dit button:hover, .dit button.joue { background: var(--serie-fond); }
+.dit time { color: var(--texte-2); font-size: 14px; font-variant-numeric: tabular-nums; }
+.dit p { margin: 0; white-space: pre-wrap; }
+@media (max-width: 560px) { main { padding: 20px 16px 32px; } .carte { padding: 16px; } .valeur { font-size: 48px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Score d'un appel d'urgence</h1>
+    <span class="doux" id="serveur" role="status">Connexion au programme</span>
+  </header>
+
+  <form class="carte" id="formulaire">
+    <div class="onglets" role="tablist">
+      <button type="button" role="tab" id="onglet-son" aria-controls="zone-son" aria-selected="true">Enregistrement</button>
+      <button type="button" role="tab" id="onglet-texte" aria-controls="zone-texte" aria-selected="false">Transcription</button>
+    </div>
+    <div id="zone-son" role="tabpanel" aria-labelledby="onglet-son">
+      <label class="depot" id="depot">
+        <input type="file" id="fichier" accept="audio/*,.mp3,.wav,.m4a,.ogg,.flac">
+        <span id="choisi"><b>Déposer un enregistrement</b> ou cliquer pour le choisir</span>
+        <span class="doux">Appel en anglais, mp3, wav ou m4a. Il reste sur cet ordinateur.</span>
+      </label>
+    </div>
+    <div id="zone-texte" role="tabpanel" aria-labelledby="onglet-texte" hidden>
+      <textarea id="texte" aria-label="Transcription de l'appel, en anglais" placeholder="Coller ici la transcription de l'appel, en anglais"></textarea>
+    </div>
+    <div class="options">
+      <label id="choix-whisper">Transcription
+        <select id="whisper"><option value="small">précise (Whisper small)</option><option value="base">rapide (Whisper base)</option></select>
+      </label>
+      <label><input type="checkbox" id="faits"> Chercher aussi les faits (plus long)</label>
+      <label><input type="checkbox" id="en_cours"> L'appel n'est pas terminé</label>
+    </div>
+    <div class="ligne">
+      <span class="doux" id="precision"></span>
+      <button class="principal" id="lancer" disabled>Analyser</button>
+    </div>
+  </form>
+
+  <section class="carte" id="suivi" hidden aria-live="polite">
+    <div class="ligne"><span class="nom" id="nom"></span><span class="ligne"><span class="doux" id="etat"></span><button type="button" class="secondaire" id="arreter">Arrêter</button></span></div>
+    <progress id="avance" max="1" value="0" aria-label="Avancement de la transcription"></progress>
+    <div id="avis" style="display:grid;gap:8px" hidden></div>
+    <div class="score" id="score" hidden><span class="valeur" id="valeur"></span><p id="lecture"></p></div>
+    <audio id="lecteur" controls hidden></audio>
+  </section>
+
+  <section class="carte" id="courbe" hidden>
+    <div><h2>Score au fil de l'appel</h2><span class="doux" id="sous-titre"></span></div>
+    <div class="trace" id="trace"></div>
+    <details><summary>Voir les valeurs</summary><table><thead><tr><th scope="col" id="col-temps">Temps</th><th scope="col">Mots</th><th scope="col">Score</th></tr></thead><tbody id="valeurs"></tbody></table></details>
+  </section>
+
+  <section class="carte" id="carte-faits" hidden>
+    <div><h2>Faits repérés dans le texte, à vérifier</h2><span class="doux" id="type"></span></div>
+    <ul class="faits" id="reperes"></ul>
+    <details><summary>Faits non repérés, sans être exclus</summary><ul class="faits" id="absents"></ul></details>
+    <span class="doux"><span id="faux"></span>Le pourcentage est la part des cas que le programme retrouve, mesurée sur 64 appels annotés. Certains taux reposent sur très peu de cas.</span>
+  </section>
+
+  <section class="carte" id="carte-dit" hidden><h2>Transcription</h2><div class="dit" id="dit"></div></section>
+
+  <footer class="doux">Le score classe des appels, ce n'est pas une probabilité de décès. Il vient d'appels américains en anglais, dont 59 % sont liés à un décès. Démonstration, à ne pas utiliser pour décider d'un envoi de secours.</footer>
+</main>
+
+<script>
+const $ = id => document.getElementById(id), SVG = "http://www.w3.org/2000/svg";
+const fr = (x, d = 2) => x.toFixed(d).replace(".", ",");
+const pc = x => Math.round(100 * x) + " %";
+const mn = s => Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
+const el = (n, texte, classe) => { const e = document.createElement(n); if (texte != null) e.textContent = texte; if (classe) e.className = classe; return e; };
+let mode = "son", son = null, analyse = null, dernier = null, minuteur = null, infos = null, debutTr = null, choisi = null;
+
+async function demander(url, options = {}) {
+  const r = await fetch(url, { ...options, headers: { "X-Page": "esensia" } });
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.erreur);
+  return j;
+}
+
+async function etatServeur() {
+  try {
+    infos = await demander("/infos");
+    const e = infos.modeles;
+    $("serveur").textContent = e === "prets" ? "Prêt, sur " + (infos.appareil === "cpu" ? "processeur" : "carte graphique")
+      : e === "chargement" ? "Chargement des modèles (plus long la première fois)" : e;
+    precision();
+    if (e === "chargement") setTimeout(etatServeur, 1500);
+  } catch { $("serveur").textContent = "Programme arrêté. Relancer python serveur.py"; setTimeout(etatServeur, 3000); }
+}
+
+function precision() {
+  if (!infos) return;
+  const a = infos.auc[($("faits").checked ? "complet" : "leger") + "|" + $("whisper").value];
+  $("precision").textContent = mode === "son" && a && !$("en_cours").checked ? `AUC mesurée avec ce réglage : ${fr(a[0])} (1 = classement parfait, 0,5 = hasard)` : "";
+}
+
+function pret() { $("lancer").disabled = mode === "son" ? !son : !$("texte").value.trim(); }
+
+function onglet(m) {
+  mode = m;
+  for (const x of ["son", "texte"]) { $("onglet-" + x).setAttribute("aria-selected", x === m); $("zone-" + x).hidden = x !== m; }
+  $("choix-whisper").hidden = m !== "son";
+  pret(); precision();
+}
+$("onglet-son").onclick = () => onglet("son");
+$("onglet-texte").onclick = () => onglet("texte");
+$("texte").oninput = pret;
+for (const x of ["whisper", "faits", "en_cours"]) $(x).onchange = precision;
+
+function prendre(f) {
+  if (!f) return;
+  son = f;
+  $("choisi").replaceChildren(el("b", f.name), ` (${fr(f.size / 1048576, 1)} Mo)`);
+  pret();
+}
+$("fichier").onchange = e => prendre(e.target.files[0]);
+for (const t of ["dragover", "drop", "dragleave"]) $("depot").addEventListener(t, e => {
+  e.preventDefault();
+  $("depot").classList.toggle("dessus", t === "dragover");
+  if (t === "drop") prendre(e.dataTransfer.files[0]);
+});
+
+$("formulaire").onsubmit = async e => {
+  e.preventDefault();
+  $("lancer").disabled = true;
+  const q = new URLSearchParams({ genre: mode, nom: mode === "son" ? son.name : "Transcription collée", whisper: $("whisper").value, faits: +$("faits").checked, en_cours: +$("en_cours").checked });
+  const lecteur = $("lecteur");
+  if (lecteur.src) { lecteur.pause(); URL.revokeObjectURL(lecteur.src); lecteur.removeAttribute("src"); }
+  lecteur.hidden = mode !== "son";
+  if (mode === "son") lecteur.src = URL.createObjectURL(son);
+  for (const x of ["score", "avis", "courbe", "carte-faits", "carte-dit"]) $(x).hidden = true;
+  $("dit").replaceChildren(); $("suivi").hidden = false; $("nom").textContent = q.get("nom"); $("etat").textContent = "Envoi au programme";
+  dernier = null; debutTr = null; choisi = null; $("avance").hidden = false; $("avance").value = 0;
+  try {
+    analyse = (await demander("/analyser?" + q, { method: "POST", body: mode === "son" ? son : $("texte").value })).id;
+    suivre();
+  } catch (x) { $("etat").textContent = x.message; $("avance").hidden = $("arreter").hidden = true; pret(); }
+};
+$("arreter").onclick = () => analyse && demander("/arreter?id=" + analyse, { method: "POST" });
+
+async function suivre() {
+  clearTimeout(minuteur);
+  let j;
+  try { j = await demander("/etat/" + analyse); } catch { $("etat").textContent = "Le programme ne répond plus."; pret(); return; }
+  afficher(j);
+  if (["fini", "erreur", "arret"].includes(j.etat)) pret(); else minuteur = setTimeout(suivre, 700);
+}
+
+function reste(j) {
+  if (debutTr === null) { debutTr = Date.now(); return ""; }
+  if (j.lu < 20) return "";
+  const s = (Date.now() - debutTr) / 1000 / j.lu * (j.duree - j.lu);
+  return s > 90 ? `, encore environ ${Math.round(s / 60)} min` : `, encore environ ${Math.max(5, Math.round(s / 5) * 5)} s`;
+}
+
+function afficher(j) {
+  dernier = j;
+  const encours = !["fini", "erreur", "arret"].includes(j.etat);
+  $("arreter").hidden = !encours || j.etat === "faits";
+  $("etat").textContent = { attente: "En attente", preparation: j.message || "Préparation", score: "Calcul du score", faits: j.message, erreur: j.message, arret: j.message,
+    fini: `Terminé en ${j.calcul_s > 90 ? fr(j.calcul_s / 60, 1) + " min" : Math.round(j.calcul_s) + " s"}`,
+    transcription: j.duree ? `Transcription : ${mn(j.lu)} sur ${mn(j.duree)}${j.etat === "transcription" ? reste(j) : ""}` : "" }[j.etat];
+  $("avance").hidden = !encours;
+  if (j.etat === "transcription") $("avance").value = j.lu / j.duree; else $("avance").removeAttribute("value");
+
+  const avis = j.avertissements.map(a => el("p", a[0].toUpperCase() + a.slice(1) + ".", "avis"));
+  if (j.appel_du_jeu) avis.push(el("span", `Appel du jeu de données reconnu (${j.appel_du_jeu}) : le score vient d'un modèle qui n'a pas appris cet événement.`, "doux"));
+  $("avis").replaceChildren(...avis); $("avis").hidden = !avis.length;
+
+  const e = j.etapes.at(-1), r = j.resultat;
+  $("score").hidden = !e;
+  if (e) {
+    $("valeur").textContent = fr(r ? r.score : e.score);
+    $("lecture").textContent = !r ? `Score provisoire, ${e.secondes != null ? "à " + mn(e.secondes) + " de l'appel" : "après " + e.mots + " mots"}.`
+      : (r.rang == null ? "Appel en cours : score provisoire. " : `Plus haut que ${pc(r.rang)} des 700 appels du jeu de données. `)
+        + `Si 5 % des appels étaient liés à un décès, ce score correspondrait à un risque de ${fr(100 * r.risque, 1)} % (hypothèse, non vérifiée sur de vrais appels).`;
+  }
+  $("courbe").hidden = j.etapes.length < 2;
+  if (j.etapes.length >= 2) courbe(j);
+  faits(j); dit(j);
+}
+
+function faits(j) {
+  $("carte-faits").hidden = !j.faits;
+  if (!j.faits) return;
+  $("type").textContent = "Type d'urgence le plus probable : " + j.type;
+  $("faux").textContent = infos ? `Environ ${pc(infos.faits_faux)} des faits affichés sont faux. ` : "";
+  const li = f => { const x = el("li"); x.append(el("span", f.nom[0].toUpperCase() + f.nom.slice(1)), el("span", `retrouvé dans ${pc(f.retrouves)} des cas (${f.cas} cas)`, "doux")); return x; };
+  const oui = j.faits.filter(f => f.repere).map(li);
+  $("reperes").replaceChildren(...(oui.length ? oui : [el("li", "Aucun")]));
+  $("absents").replaceChildren(...j.faits.filter(f => !f.repere).map(li));
+}
+
+function dit(j) {
+  const boite = $("dit"), enBas = boite.scrollHeight - boite.scrollTop - boite.clientHeight < 40;
+  $("carte-dit").hidden = !j.segments.length && !j.texte;
+  if (!j.segments.length) { if (j.texte && !boite.childElementCount) boite.append(el("p", j.texte)); return; }
+  for (const s of j.segments.slice(boite.childElementCount)) {
+    const b = el("button"); b.type = "button"; b.append(el("time", mn(s.debut)), el("span", s.texte));
+    b.onclick = () => aller(s.debut);
+    boite.append(b);
+  }
+  if (enBas && j.etat === "transcription" && $("lecteur").paused) boite.scrollTop = boite.scrollHeight;
+}
+
+function aller(t) { const l = $("lecteur"); if (!l.hidden) { l.currentTime = t; l.play(); } }
+
+const noeud = (n, a, texte) => { const e = document.createElementNS(SVG, n); for (const k in a) e.setAttribute(k, a[k]); if (texte != null) e.textContent = texte; return e; };
+let geo = null;
+
+function courbe(j) {
+  const temps = j.duree != null, E = j.etapes, boite = $("trace"), L = Math.max(280, boite.clientWidth), H = 240, g = 34, d = 46, h = 12, b = 26;
+  const xmax = temps ? j.duree : E.at(-1).mots, val = e => temps ? e.secondes : e.mots;
+  const X = v => g + (L - g - d) * v / xmax, Y = p => h + (H - h - b) * (1 - p);
+  $("sous-titre").textContent = "Modèle léger, qui relit tout le début de l'appel à chaque point" + (temps ? ". Cliquer sur la courbe pour écouter ce passage." : ".");
+  const s = noeud("svg", { viewBox: `0 0 ${L} ${H}`, height: H, role: "img", tabindex: 0, "aria-label": `Score au fil de l'appel, de ${fr(E[0].score)} à ${fr(E.at(-1).score)}. Flèches gauche et droite pour lire les points.` });
+  for (const p of [0, .5, 1]) { s.append(noeud("line", { x1: g, x2: L - d, y1: Y(p), y2: Y(p), stroke: "var(--grille)" }), noeud("text", { x: g - 8, y: Y(p) + 4, "text-anchor": "end" }, String(p).replace(".", ","))); }
+  const pas = (temps ? [15, 30, 60, 120, 300, 600, 900, 1800, 3600] : [20, 50, 100, 200, 500, 1000, 2000, 5000]).find(p => xmax / p <= (L < 500 ? 5 : 8)) || xmax;
+  for (let v = 0; v <= xmax; v += pas) s.append(noeud("text", { x: X(v), y: H - 6, "text-anchor": "middle" }, temps ? mn(v) : v === 0 ? "0 mot" : v));
+  const pts = E.map(e => [X(val(e)), Y(e.score)]), ligne = pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join("");
+  s.append(noeud("path", { d: `${ligne}L${pts.at(-1)[0]} ${Y(0)}L${pts[0][0]} ${Y(0)}Z`, fill: "var(--serie)", "fill-opacity": .1 }),
+    noeud("path", { d: ligne, fill: "none", stroke: "var(--serie)", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
+  const tete = noeud("line", { y1: h, y2: Y(0), stroke: "var(--texte)", "stroke-width": 1, visibility: "hidden" });
+  const croix = noeud("line", { y1: h, y2: Y(0), stroke: "var(--texte-2)", "stroke-width": 1, visibility: "hidden" });
+  const rond = noeud("circle", { r: 5, fill: "var(--serie)", stroke: "var(--surface)", "stroke-width": 2, visibility: "hidden" });
+  s.append(tete, croix, noeud("circle", { cx: pts.at(-1)[0], cy: pts.at(-1)[1], r: 5, fill: "var(--serie)", stroke: "var(--surface)", "stroke-width": 2 }),
+    noeud("text", { x: pts.at(-1)[0] + 10, y: pts.at(-1)[1] + 5, class: "fin" }, fr(E.at(-1).score)), rond);
+  const bulle = el("div", null, "bulle"); bulle.hidden = true;
+  const montrer = i => {
+    choisi = i; const oui = i != null;
+    for (const e of [croix, rond]) e.setAttribute("visibility", oui ? "visible" : "hidden");
+    bulle.hidden = !oui; if (!oui) return;
+    const [x, y] = pts[i], e = E[i];
+    croix.setAttribute("x1", x); croix.setAttribute("x2", x); rond.setAttribute("cx", x); rond.setAttribute("cy", y);
+    bulle.replaceChildren(el("b", fr(e.score)), (temps ? `à ${mn(e.secondes)}, ` : "après ") + `${e.mots} mots` + (e.regime === "fin" ? ", appel terminé" : ""));
+    bulle.style.left = Math.min(Math.max(0, x > L / 2 ? x - bulle.offsetWidth - 12 : x + 12), L - bulle.offsetWidth) + "px";
+    bulle.style.top = (y > H / 2 ? h : H - b - bulle.offsetHeight - 6) + "px";
+  };
+  const pres = ev => { const x = (ev.clientX - s.getBoundingClientRect().left) * L / s.getBoundingClientRect().width; return pts.reduce((m, p, i) => Math.abs(p[0] - x) < Math.abs(pts[m][0] - x) ? i : m, 0); };
+  s.onpointermove = ev => montrer(pres(ev));
+  s.onpointerleave = s.onblur = () => montrer(null);
+  s.onclick = ev => { if (temps) aller(Math.min(xmax, Math.max(0, ((ev.clientX - s.getBoundingClientRect().left) * L / s.getBoundingClientRect().width - g) / (L - g - d) * xmax))); };
+  s.onkeydown = ev => { const k = { ArrowLeft: -1, ArrowRight: 1 }[ev.key]; if (k) { ev.preventDefault(); montrer(Math.min(E.length - 1, Math.max(0, (choisi ?? (k > 0 ? -1 : E.length)) + k))); } };
+  if (temps) s.style.cursor = "pointer";
+  const cle = JSON.stringify([L, xmax, E]);
+  if (geo && geo.cle === cle) return;  // rien de nouveau : on ne redessine pas sous le pointeur
+  boite.replaceChildren(s, bulle);
+  geo = { cle, tete, X, xmax };
+  $("col-temps").hidden = !temps;
+  $("valeurs").replaceChildren(...E.map(e => { const t = el("tr"); if (temps) t.append(el("td", mn(e.secondes))); t.append(el("td", e.mots), el("td", fr(e.score))); return t; }));
+  if (choisi != null) montrer(Math.min(choisi, E.length - 1));
+  lire();
+}
+
+function lire() {
+  const l = $("lecteur"), t = l.currentTime, actif = !l.hidden && t > 0;
+  if (geo && geo.tete.isConnected) { geo.tete.setAttribute("visibility", actif && dernier?.duree ? "visible" : "hidden"); const x = geo.X(Math.min(t, geo.xmax)); geo.tete.setAttribute("x1", x); geo.tete.setAttribute("x2", x); }
+  if (!dernier) return;
+  const n = actif ? dernier.segments.findLastIndex(s => s.debut <= t) : -1;
+  [...$("dit").children].forEach((b, i) => {
+    const oui = i === n && t <= dernier.segments[n].fin + 1;
+    if (oui && !b.classList.contains("joue") && !l.paused) { const p = $("dit"); if (b.offsetTop - p.offsetTop < p.scrollTop || b.offsetTop - p.offsetTop + b.offsetHeight > p.scrollTop + p.clientHeight) p.scrollTop = b.offsetTop - p.offsetTop - 60; }
+    b.classList.toggle("joue", oui);
+  });
+}
+$("lecteur").ontimeupdate = lire;
+addEventListener("resize", () => dernier && dernier.etapes.length >= 2 && courbe(dernier));
+etatServeur();
+</script>
+</body>
+</html>
