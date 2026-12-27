@@ -1,0 +1,14 @@
+{
+"m100|TF-IDF": 0.671,
+"m100|harrier": 0.73,
+"m100|JEV16": 0.708,
+"m100|harrier + JEV16": 0.733,
+"m200|TF-IDF": 0.714,
+"m200|harrier": 0.773,
+"m200|JEV16": 0.731,
+"m200|harrier + JEV16": 0.773,
+"complet|TF-IDF": 0.754,
+"complet|harrier": 0.791,
+"complet|JEV16": 0.787,
+"complet|harrier + JEV16": 0.815
+}
